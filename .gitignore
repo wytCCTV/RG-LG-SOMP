@@ -1,0 +1,29 @@
+# No Markdown/document files
+*.md
+*.pdf
+
+# No datasets
+*.mat
+/data/
+/results/
+/outputs/
+
+# Python caches
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+*.py[cod]
+.log
+
+# Environments and secrets
+/.venv/
+/venv/
+/.env
+/.env.*
+!.env.example
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

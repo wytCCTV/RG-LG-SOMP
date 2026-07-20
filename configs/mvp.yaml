@@ -1,0 +1,47 @@
+protocol_version: rg_lg_somp_mvp_v2
+seed_list: [13, 29, 47, 71, 101]
+
+ofdm:
+  fs_baseband_hz: 8000
+  nfft: 1024
+  active_subcarriers: 512
+  modulation: qpsk
+  pilot_pattern: dealiased_quasi_comb
+  pilot_indexing: numpy_raw_bins_in_signed_frequency_order
+  pilot_ratios: [0.125, 0.25]
+  monitor_fraction_of_pilots: 0.20
+  temporal_blocks: 4
+
+dictionary:
+  effective_cir_length: 512
+  fractional_oversampling: 4
+  normalize_columns: true
+
+somp:
+  kmax: 8
+  residual_stop: 1.0e-3
+  min_relative_improvement: 1.0e-4
+  max_condition_number: 1.0e8
+
+proposed:
+  local_radius: 4
+  expanded_radius: 12
+  scout_stride: 16
+  scout_offset: 0
+  force_full_period: 8
+  tau_monitor: null       # 只由 calibration 脚本填写
+  tau_scout: null         # 只由 calibration 脚本填写
+  max_expansions: 1
+
+synthetic:
+  snr_db: [0, 5, 10, 15]
+  rho_gain: [0.80, 0.95]
+  path_count_min: 4
+  path_count_max: 8
+  birth_probability: [0.0, 0.05]
+  frames_per_cell_per_seed: 25
+
+timing:
+  warmup_runs: 100
+  measured_runs: 1000
+  cpu_threads: 1
