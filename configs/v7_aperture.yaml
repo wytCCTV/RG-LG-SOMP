@@ -1,0 +1,21 @@
+protocol_version: rg_lg_somp_mvp_v7_aperture
+base_protocol: rg_lg_somp_mvp_v6
+scale:
+  fractional_oversampling: 8
+  local_radius_cells: 8
+  expanded_radius_cells: 24
+  scout_stride: 31
+  scout_offset: 1
+aperture:
+  anchor: q4_full_somp_all_pilot_refit
+  absolute_failure_db: -5.0
+  relative_disaster_db: 3.0
+  anchored_disaster_rule: absolute_or_(delta_same>3_and_delta_anchor>3)
+  rescue_event_kinds:
+  - jump
+  - birth
+  - multi
+calibrated:
+  tau_monitor: 1.36504
+  tau_scout: 1.5
+  calibration_run_id: stage3_v7_tau_calibration_20260726T171729890379Z

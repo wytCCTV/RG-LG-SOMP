@@ -1,46 +1,71 @@
-protocol_version: rg_lg_somp_mvp_v2
-seed_list: [13, 29, 47, 71, 101]
-
+protocol_version: rg_lg_somp_mvp_v6
+seed_list:
+- 17
+- 31
+- 53
+- 73
+- 107
 ofdm:
   fs_baseband_hz: 8000
   nfft: 1024
   active_subcarriers: 512
   modulation: qpsk
-  pilot_pattern: dealiased_quasi_comb
+  pilot_pattern: comb
   pilot_indexing: numpy_raw_bins_in_signed_frequency_order
-  pilot_ratios: [0.125, 0.25]
-  monitor_fraction_of_pilots: 0.20
+  pilot_ratios:
+  - 0.25
+  monitor_fraction_of_pilots: 0.2
   temporal_blocks: 4
-
 dictionary:
-  effective_cir_length: 512
+  effective_cir_length: 204
+  effective_cir_length_status: blue1_single_file_preliminary_pending_blue1_to10
   fractional_oversampling: 4
   normalize_columns: true
-
 somp:
   kmax: 8
-  residual_stop: 1.0e-3
-  min_relative_improvement: 1.0e-4
+  residual_stop: null
+  noise_residual_multiplier: 1.1
+  min_relative_improvement: 0.0001
   max_condition_number: 1.0e8
-
+baseline_health:
+  primary_metric: active_band_frequency_nmse
+  disaster_threshold_db: -5.0
+  max_disaster_rate: 0.05
+  max_p90_oracle_gap_db: 1.5
+  min_mean_support_recall_pm1: 0.9
+  minimum_frames_per_health_stratum: 15
+  stage3_admissibility_core:
+    pilot_ratio: 0.25
+    minimum_snr_db: 15
+    maximum_path_count: 4
+    rho_scope: all_configured
+  far_coherence_exclusion_samples: 4
+  max_far_coherence: 0.4
 proposed:
   local_radius: 4
   expanded_radius: 12
-  scout_stride: 16
-  scout_offset: 0
-  force_full_period: 8
-  tau_monitor: null       # 只由 calibration 脚本填写
-  tau_scout: null         # 只由 calibration 脚本填写
+  scout_stride: 15
+  scout_offset: 1
+  force_full_period: 16
+  tau_monitor: 1.324716
+  tau_scout: 1.5
   max_expansions: 1
-
 synthetic:
-  snr_db: [0, 5, 10, 15]
-  rho_gain: [0.80, 0.95]
+  snr_db:
+  - 0
+  - 5
+  - 10
+  - 15
+  rho_gain:
+  - 0.8
+  - 0.95
   path_count_min: 4
   path_count_max: 8
-  birth_probability: [0.0, 0.05]
+  birth_probability:
+  - 0.0
+  - 0.05
+  stage3_requires_off_grid_truth: true
   frames_per_cell_per_seed: 25
-
 timing:
   warmup_runs: 100
   measured_runs: 1000

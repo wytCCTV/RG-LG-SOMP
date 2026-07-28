@@ -9,7 +9,6 @@ import yaml
 from rglg.signal.dictionary import (
     assert_delay_grid_identifiable,
     build_delay_dictionary,
-    delay_grid,
     delay_grid_alias_period,
     restore_physical_coefficients,
 )
@@ -25,12 +24,35 @@ def test_frozen_mvp_config_is_delay_identifiable():
     config = yaml.safe_load(config_path.read_text("utf-8"))
     ofdm = config["ofdm"]
     dictionary = config["dictionary"]
-    assert config["protocol_version"] == "rg_lg_somp_mvp_v2"
-    assert ofdm["pilot_pattern"] == "dealiased_quasi_comb"
+    assert config["protocol_version"] == "rg_lg_somp_mvp_v6"
+    assert ofdm["pilot_pattern"] == "comb"
+    assert ofdm["pilot_ratios"] == [0.25]
+    assert dictionary["effective_cir_length"] == 204
+    assert (
+        dictionary["effective_cir_length_status"]
+        == "blue1_single_file_preliminary_pending_blue1_to10"
+    )
+    assert config["synthetic"]["snr_db"] == [0, 5, 10, 15]
+    assert (
+        config["synthetic"]["path_count_min"],
+        config["synthetic"]["path_count_max"],
+    ) == (4, 8)
+    assert config["baseline_health"]["stage3_admissibility_core"] == {
+        "pilot_ratio": 0.25,
+        "minimum_snr_db": 15,
+        "maximum_path_count": 4,
+        "rho_scope": "all_configured",
+    }
 
     active = make_active_indices(ofdm["nfft"], ofdm["active_subcarriers"])
     for ratio in ofdm["pilot_ratios"]:
-        pilots = make_pilot_indices(active, ratio, kind=ofdm["pilot_pattern"])
+        pilots = make_pilot_indices(
+            active,
+            ratio,
+            kind=ofdm["pilot_pattern"],
+            seed=ofdm.get("pilot_pattern_seed"),
+        )
+        assert len(pilots) == 128
         fit_positions, monitor_positions = split_fit_monitor_positions(
             len(pilots), ofdm["monitor_fraction_of_pilots"]
         )
@@ -153,47 +175,38 @@ def test_fractional_delays_use_signed_harmonics():
     assert np.allclose(matrix[:, 0], expected, rtol=1e-13, atol=1e-13)
 
 
-@pytest.mark.parametrize(
-    ("pilot_ratio", "old_grid_period", "old_delay_period", "old_alias_shift"),
-    [
-        (0.125, 512, 128.0, 512),
-        (0.25, 1024, 256.0, 1024),
-    ],
-)
-def test_mvp_quasi_comb_removes_strict_comb_aliases(
-    pilot_ratio, old_grid_period, old_delay_period, old_alias_shift
-):
-    """Regression test on the actual N=1024, L=512, q=4 MVP grid."""
-    nfft, n_active, length, oversampling = 1024, 512, 512, 4
+def test_v6_quarter_comb_alias_period_is_outside_l204_window():
+    nfft, n_active, length, oversampling = 1024, 512, 204, 4
     active = make_active_indices(nfft, n_active)
+    pilots = make_pilot_indices(active, 0.25, kind="comb")
 
-    strict_comb = make_pilot_indices(active, pilot_ratio, kind="comb")
-    strict_period = delay_grid_alias_period(strict_comb, nfft, oversampling)
-    assert strict_period == (old_grid_period, old_delay_period)
-    with pytest.raises(ValueError, match="delay-aliased"):
-        assert_delay_grid_identifiable(
-            strict_comb, nfft, oversampling, length
-        )
-
-    pilots = make_pilot_indices(
-        active, pilot_ratio, kind="dealiased_quasi_comb"
-    )
+    assert delay_grid_alias_period(pilots, nfft, oversampling) == (1024, 256.0)
+    assert length * oversampling == 816
     fit_positions, monitor_positions = split_fit_monitor_positions(
         len(pilots), 0.20
     )
     for subset in (pilots, pilots[fit_positions], pilots[monitor_positions]):
-        grid_period, delay_period = assert_delay_grid_identifiable(
-            subset, nfft, oversampling, length
+        assert_delay_grid_identifiable(
+            subset, nfft, oversampling, effective_cir_length=length
         )
-        assert grid_period == nfft * oversampling
-        assert delay_period == float(nfft)
 
-    # Numerically verify that the two columns duplicated by the old pattern
-    # are no longer proportional.  Adjacent q=4 columns remain intentionally
-    # coherent; this check targets exact long-range aliases only.
-    tau = delay_grid(length, oversampling)
-    matrix, _delays, _scales = build_delay_dictionary(
-        pilots, nfft, tau, normalize_columns=True
+
+def test_identifiability_guard_rejects_comb_when_window_crosses_alias():
+    """Keep the generic guard regression without restoring the old MVP grid."""
+    nfft, n_active, oversampling = 1024, 512, 4
+    active = make_active_indices(nfft, n_active)
+    comb = make_pilot_indices(active, 0.25, kind="comb")
+
+    with pytest.raises(ValueError, match="delay-aliased"):
+        assert_delay_grid_identifiable(
+            comb, nfft, oversampling, effective_cir_length=512
+        )
+
+    dealiased = make_pilot_indices(
+        active, 0.25, kind="dealiased_quasi_comb"
     )
-    old_alias_correlation = abs(np.vdot(matrix[:, 0], matrix[:, old_alias_shift]))
-    assert old_alias_correlation < 0.99
+    grid_period, delay_period = assert_delay_grid_identifiable(
+        dealiased, nfft, oversampling, effective_cir_length=512
+    )
+    assert grid_period == nfft * oversampling
+    assert delay_period == float(nfft)

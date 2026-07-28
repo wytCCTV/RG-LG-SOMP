@@ -78,6 +78,46 @@ def assert_delay_grid_identifiable(
     return grid_period, delay_period
 
 
+def map_delays_to_nearest_grid(
+    true_delays: np.ndarray,
+    oversampling: int,
+    grid_size: int,
+) -> tuple[np.ndarray, np.ndarray, int]:
+    """Map continuous delays (samples) to nearest fine-grid indices.
+
+    Implements the frozen `Oracle-nearest-grid-LS` mapping rule: each delay
+    maps to the nearest ``tau_g = g / q`` point; an exact half-cell tie takes
+    the SMALLER index (round-half-down, ``g = ceil(tau*q - 1/2)``); indices
+    are clipped to ``[0, grid_size-1]``.  When several paths map to the same
+    index the duplicate columns are merged and the collision is reported, per
+    the experiment plan (03 §20.1).
+
+    Returns
+    -------
+    per_delay_indices:
+        Fine-grid index for every input delay, order preserved.
+    unique_indices:
+        Sorted unique indices for the merged LS problem.
+    collision_count:
+        ``len(true_delays) - len(unique_indices)``.
+    """
+    oversampling = int(oversampling)
+    grid_size = int(grid_size)
+    if oversampling < 1 or grid_size < 1:
+        raise ValueError("oversampling and grid_size must be positive")
+    delays = np.asarray(true_delays, dtype=float)
+    if delays.ndim != 1 or delays.size == 0:
+        raise ValueError("true_delays must be a non-empty one-dimensional array")
+    if not np.all(np.isfinite(delays)) or np.any(delays < 0.0):
+        raise ValueError("true_delays must be finite and non-negative")
+
+    scaled = delays * oversampling
+    per_delay = np.ceil(scaled - 0.5).astype(int)
+    per_delay = np.clip(per_delay, 0, grid_size - 1)
+    unique_indices = np.unique(per_delay)
+    return per_delay, unique_indices, int(delays.size - unique_indices.size)
+
+
 def restore_physical_coefficients(
     normalized_coefficients: np.ndarray, column_scales: np.ndarray
 ) -> np.ndarray:

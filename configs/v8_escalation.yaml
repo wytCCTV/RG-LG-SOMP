@@ -1,0 +1,17 @@
+protocol_version: rg_lg_somp_mvp_v8_escalation
+base_protocol: rg_lg_somp_mvp_v7_aperture
+semantics:
+  boundary_escalates: false
+  state_noise_multiplier: 1.129133
+aperture:
+  absolute_failure_db: -5.0
+  relative_disaster_db: 3.0
+  anchored_disaster_rule: absolute_or_delta_same>3
+  rescue_event_kinds:
+  - jump
+  - birth
+  - multi
+calibrated:
+  tau_monitor: 1.426098
+  tau_scout: 1.5
+  calibration_run_id: stage3_v8_calibration_20260726T172623050891Z

@@ -56,7 +56,17 @@ def main() -> None:
     oversampling = int(dictionary["fractional_oversampling"])
     length = int(dictionary["effective_cir_length"])
     pattern = ofdm["pilot_pattern"]
+    pattern_seed = ofdm.get("pilot_pattern_seed")
     monitor_fraction = float(ofdm["monitor_fraction_of_pilots"])
+    pilot_ratios = [float(item) for item in ofdm["pilot_ratios"]]
+
+    _require(
+        config["protocol_version"] == "rg_lg_somp_mvp_v6",
+        "Step-1 verification requires the v6 protocol",
+    )
+    _require(pattern == "comb", "v6 requires the literature-aligned comb pilots")
+    _require(pilot_ratios == [0.25], "v6 requires only pilot ratio 1/4")
+    _require(length == 204, "v6 requires the Blue-1 preliminary L=204 window")
 
     active = make_active_indices(nfft, n_active)
     signed_active = fft_bins_to_signed(active, nfft)
@@ -68,9 +78,17 @@ def main() -> None:
     )
 
     pilot_sets: dict[float, np.ndarray] = {}
-    for ratio_value in ofdm["pilot_ratios"]:
-        ratio = float(ratio_value)
-        pilots = make_pilot_indices(active, ratio, kind=pattern)
+    expected_comb_periods = {0.25: (1024, 256.0)}
+    for ratio in pilot_ratios:
+        pilots = make_pilot_indices(
+            active, ratio, kind=pattern, seed=pattern_seed
+        )
+        signed_pilots = fft_bins_to_signed(pilots, nfft)
+        _require(pilots.size == 128, "v6 quarter-rate comb must contain 128 pilots")
+        _require(
+            np.all(np.diff(signed_pilots) == 4),
+            "v6 quarter-rate comb must use four-subcarrier spacing",
+        )
         fit_pos, monitor_pos = split_fit_monitor_positions(
             pilots.size, monitor_fraction
         )
@@ -81,21 +99,27 @@ def main() -> None:
                     subset, nfft, oversampling, length
                 )
             )
-        strict = make_pilot_indices(active, ratio, kind="comb")
-        strict_grid, strict_delay = delay_grid_alias_period(
-            strict, nfft, oversampling
+        comb_grid, comb_delay = delay_grid_alias_period(
+            pilots, nfft, oversampling
         )
-        _require(strict_grid < oversampling * length, "strict-comb regression did not alias")
+        _require(
+            (comb_grid, comb_delay) == expected_comb_periods[ratio],
+            "comb theoretical alias period changed",
+        )
+        _require(
+            comb_grid >= oversampling * length,
+            "comb alias period falls inside the v6 delay window",
+        )
         print(
             f"pilot ratio {ratio:g}: pilots/fit/monitor="
             f"{pilots.size}/{fit_pos.size}/{monitor_pos.size}; "
-            f"safe alias periods={periods}; strict-comb alias="
-            f"{strict_grid} grid ({strict_delay:g} samples) [PASS]"
+            f"spacing=4 subcarriers; safe alias periods={periods}; comb alias="
+            f"{comb_grid} grid ({comb_delay:g} samples; outside L={length}) [PASS]"
         )
         pilot_sets[ratio] = pilots
 
-    # Physical-chain verification uses the lower pilot ratio and fixed QPSK.
-    ratio = min(pilot_sets)
+    # Physical-chain verification uses the sole frozen v6 pilot ratio and fixed QPSK.
+    ratio = pilot_ratios[0]
     pilots = pilot_sets[ratio]
     rng = np.random.default_rng(20260720)
     bits = rng.integers(0, 2, size=(pilots.size, 2))

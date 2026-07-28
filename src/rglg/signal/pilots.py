@@ -5,17 +5,23 @@ Conventions
 * Public bin indices are NumPy raw FFT indices in ``[0, nfft)``.
 * Arrays are ordered by signed baseband frequency, not by raw integer value.
   A DC-centred band therefore wraps at raw bin zero.
-* ``dealiased_quasi_comb`` is deterministic and nearly uniform.  Its small
-  spacing dither removes the exact delay aliases caused by a strict comb.
+* The v6 protocol uses a deterministic quarter-rate ``comb`` matching the
+  principal UWA-OFDM literature setup.  Its exact delay-alias period must be
+  checked against the configured CIR window before use.
+* ``stratified_jittered`` remains available for controlled alternative-pattern
+  studies.  It keeps full-band coverage while breaking periodic aliases.
+* ``dealiased_quasi_comb`` is retained as a deterministic regression pattern.
+  Its small spacing dither removes exact aliases, but not strong near-aliases.
 * Fit and monitor are positions in one frozen pilot sequence.  Construct the
   all-pilot dictionary once, then slice its rows with the returned positions.
+*建立整个信号处理系统的频域坐标系，并完成从"全部子载波"到"可用于估计的导频子集"的三步筛选
 """
 
 from __future__ import annotations
 
 import numpy as np
 
-
+"将频率围绕零频映射"
 def fft_bins_to_signed(bins: np.ndarray, nfft: int) -> np.ndarray:
     """Convert NumPy raw FFT bins to integer signed-frequency harmonics.
 
@@ -37,7 +43,7 @@ def fft_bins_to_signed(bins: np.ndarray, nfft: int) -> np.ndarray:
     half = nfft // 2
     return ((raw + half) % nfft - half).astype(int)
 
-
+"从全频带中取DC居中的活跃频带"
 def make_active_indices(nfft: int, n_active: int) -> np.ndarray:
     """Return a DC-centred active band as raw bins in frequency order.
 
@@ -54,20 +60,30 @@ def make_active_indices(nfft: int, n_active: int) -> np.ndarray:
     )
     return np.mod(signed, nfft).astype(int)
 
-
+""
 def make_pilot_indices(
     active_indices: np.ndarray,
     pilot_ratio: float,
-    kind: str = "dealiased_quasi_comb",
+    kind: str = "comb",
+    *,
+    seed: int | None = None,
 ) -> np.ndarray:
     """Select a deterministic pilot pattern while preserving input order.
 
     ``dealiased_quasi_comb`` uses rounded equally spaced positions including
-    both ends of the active band.  For the MVP this gives spacings 8/9 at
-    pilot ratio 1/8 and 4/5 at ratio 1/4, breaking strict-comb delay aliases.
+    both ends of the active band.  With 512 active subcarriers at ratio 1/4,
+    this gives spacings 4/5.  It breaks exact strict-comb aliases, but is
+    retained only for regression because it can have large far-delay
+    point-spread sidelobes.
 
-    ``comb`` is retained only for regression/diagnostic tests.  It is unsafe
-    whenever its alias period falls inside the configured delay window.
+    ``stratified_jittered`` draws one seeded position from each equal-frequency
+    stratum and fixes both band endpoints when at least two pilots are present.
+    The seed is mixed with ``(n_active, n_pilot)`` so each density has a stable,
+    reproducible pattern without reusing an accidentally periodic prefix.
+
+    ``comb`` selects a regular pilot lattice.  It is the explicit v6 mainline
+    pattern at pilot ratio 1/4; callers must still reject any configuration
+    whose alias period falls inside the configured delay window.
     """
     active = np.asarray(active_indices)
     if active.ndim != 1 or active.size == 0:
@@ -86,12 +102,37 @@ def make_pilot_indices(
 
     if kind == "dealiased_quasi_comb":
         positions = np.rint(np.linspace(0, n_active - 1, n_pilot)).astype(int)
+    elif kind == "stratified_jittered":
+        if seed is None:
+            raise ValueError("stratified_jittered requires an explicit seed")
+        if isinstance(seed, (bool, np.bool_)) or not isinstance(
+            seed, (int, np.integer)
+        ):
+            raise ValueError("seed must be an integer")
+        seed_value = int(seed)
+        pattern_rng = np.random.default_rng(
+            np.random.SeedSequence([seed_value, n_active, n_pilot])
+        )
+        edges = np.linspace(0.0, float(n_active), n_pilot + 1)
+        lower = np.ceil(edges[:-1]).astype(int)
+        upper = np.ceil(edges[1:]).astype(int)
+        positions = np.asarray(
+            [
+                pattern_rng.integers(int(start), int(stop))
+                for start, stop in zip(lower, upper)
+            ],
+            dtype=int,
+        )
+        if n_pilot >= 2:
+            positions[0] = 0
+            positions[-1] = n_active - 1
     elif kind == "comb":
         stride = max(1, n_active // n_pilot)
         positions = np.arange(0, n_active, stride, dtype=int)[:n_pilot]
     else:
         raise ValueError(
-            "kind must be 'dealiased_quasi_comb' or diagnostic-only 'comb'"
+            "kind must be 'stratified_jittered', 'dealiased_quasi_comb', "
+            "or 'comb'"
         )
 
     if len(np.unique(positions)) != n_pilot:
