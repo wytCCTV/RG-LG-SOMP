@@ -1,6 +1,6 @@
-# No Markdown/document files
-*.md
+# PDF artifacts outside the evidence archive are not versioned
 *.pdf
+!evidence/**/*.pdf
 
 # No datasets
 *.mat
