@@ -1,0 +1,54 @@
+{
+  "schema_version": "stage3_e1_mvp_v1",
+  "run_id": "e1_20260726T134132332697Z",
+  "generated_utc": "2026-07-26T13:41:48.611299+00:00",
+  "frames_main_track": 1000,
+  "tau": {
+    "tau_monitor": 1.324716,
+    "tau_scout": 1.5
+  },
+  "gates": {
+    "1_mean_candidate_ratio": 0.36866789215686274,
+    "2_median_latency_ratio": 1.244224491069015,
+    "3_median_paired_delta_db": 0.0,
+    "4_relative_disaster_rate": 0.011,
+    "5_event_escalation_recall": 0.9,
+    "6_fixed_rd_disaster_rate": 0.169
+  },
+  "verdict": {
+    "gate1_atom_ratio<=0.35": false,
+    "gate2_latency<=0.60xfull": false,
+    "gate3_median_delta<=0.5dB": true,
+    "gate4_rel_disaster<=2%": true,
+    "gate5_event_recall>=80%": true,
+    "gate6_rglg_disaster<fixed_rd": true
+  },
+  "status": "FAIL",
+  "absolute_failure_rates": {
+    "Full-SOMP": 0.0,
+    "Fixed-RD-SOMP": 0.065,
+    "Periodic-RD-SOMP": 0.028,
+    "RG-LG-SOMP": 0.0,
+    "Oracle-RD-SOMP": 0.0
+  },
+  "median_latency_ms": {
+    "Full-SOMP": 2.40455,
+    "Fixed-RD-SOMP": 1.2233,
+    "Periodic-RD-SOMP": 1.165,
+    "RG-LG-SOMP": 2.9918,
+    "Oracle-RD-SOMP": 1.1097
+  },
+  "median_nmse_db": {
+    "Full-SOMP": -23.844009650105676,
+    "Fixed-RD-SOMP": -23.763186166137835,
+    "Periodic-RD-SOMP": -23.963348834389084,
+    "RG-LG-SOMP": -23.656889171950027,
+    "Oracle-RD-SOMP": -24.160089126346634
+  },
+  "hard_fallback_frames": 0,
+  "router_mode_counts": {
+    "local": 470,
+    "full": 266,
+    "expanded": 264
+  }
+}

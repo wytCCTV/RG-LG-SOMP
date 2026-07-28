@@ -1,0 +1,3 @@
+pilot_ratio,subset,pilot_rows,global_mutual_coherence,global_peak_lag_grid,global_peak_lag_samples,far_exclusion_samples,far_mutual_coherence,far_peak_lag_grid,far_peak_lag_samples,maximum_allowed_far_coherence,pass
+0.25,all,128,0.9744968871275518,1,0.25,4.0,0.12740388441354406,20,5.0,0.4,True
+0.25,fit,102,0.9744633277083983,1,0.25,4.0,0.2431178142242182,209,52.25,0.4,True

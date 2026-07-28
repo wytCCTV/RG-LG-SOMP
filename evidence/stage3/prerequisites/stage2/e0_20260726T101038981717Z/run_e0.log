@@ -1,0 +1,52 @@
+Stage 2 E0 run_id=e0_20260726T101038981717Z, mode=full
+[CONFIG] frozen protocol validated; SHA256=f5184ebec623eb93fc4a95b806e4b012a9e0d6a7ff53ae09f75cb7f40847012c
+[GIT] commit=c620b6a6aad3dc945c55ac3b82835bc88c2c462a, dirty=True
+[SOURCE] archived 16 files; SHA256=a4bf10050763a60ada411498cbb4eb8cfa97f3e1658e791341227a5e066a70dc
+[DICT] pilot=0.25, Np=128, G=816, Gram=10.2 MiB, setup=0.031s, integer-pinv=0.016s, minnorm-rcond=0.01, minnorm-rank=107/204
+[PASS] pilot=0.25 subset=all far coherence=0.127404 at 5 samples
+[PASS] pilot=0.25 subset=fit far coherence=0.243118 at 52.25 samples
+[PASS] identity_channel_demodulation_numerical
+[PASS] full_pilot_short_cir_ls_recovery
+[PASS] sparse_pilot_omp_exact_support
+[PASS] sparse_pilot_omp_physical_coefficient_recovery
+[PASS] four_block_somp_exact_support
+[PASS] full_somp_equals_explicit_all_candidates
+[PASS] precomputed_omp_equals_reference
+[PASS] incremental_qr_omp_equals_reference
+[PASS] precomputed_somp_equals_reference
+[PASS] incremental_qr_somp_equals_reference
+[PASS] crossfield_fixed_k_fixture_support_matches
+[PASS] crossfield_fixed_k_fixture_coefficients_match
+[NOISELESS-SWEEP] 100 base frames, 500 recovery cases, status=PASS
+[PASS] 100_controlled_on_grid_frames_present
+[PASS] full_somp_exact_support_all_100_frames_at_pilot_quarter
+[PASS] block_omp_exact_support_all_blocks_at_pilot_quarter
+[PASS] all_noiseless_coefficients_accurate
+[PASS] all_noiseless_residuals_accurate
+[GRID] seed=17, rho=0.80: 25 paired base frames complete
+[GRID] seed=17, rho=0.95: 25 paired base frames complete
+[GRID] seed=31, rho=0.80: 25 paired base frames complete
+[GRID] seed=31, rho=0.95: 25 paired base frames complete
+[GRID] seed=53, rho=0.80: 25 paired base frames complete
+[GRID] seed=53, rho=0.95: 25 paired base frames complete
+[GRID] seed=73, rho=0.80: 25 paired base frames complete
+[GRID] seed=73, rho=0.95: 25 paired base frames complete
+[GRID] seed=107, rho=0.80: 25 paired base frames complete
+[GRID] seed=107, rho=0.95: 25 paired base frames complete
+[GRID] complete: 250 base channels, 1000 condition-frames, 5000 method rows
+[PASS] one_frozen_pilot_ratio_per_base_frame_snr
+[PASS] all_methods_per_base_frame_snr
+[PASS] single_noise_scale_per_base_frame_snr
+[PASS] active_band_scale_matches_snr_formula
+[PASS] single_active_band_reference_per_base_frame_snr
+[BASELINE-HEALTH] core_state=PASS, core_evaluated=2/2, core_failed=0, boundary_evaluated=38, boundary_failed_report_only=25
+[BOOTSTRAP] 5000 replicates, outer seed, inner circular block length 5, seed 20260722
+[PASS] all_method_outputs_finite
+[PASS] full_somp_15db_better_than_0db_paired_mean
+[PASS] full_somp_not_worse_than_block_omp_paired_mean
+[PASS] block_omp_better_than_linear_pilot_ls_paired_mean
+[PASS] block_omp_better_than_dft_ls_minnorm_paired_mean
+[TIMING] Reference OMP: 100 warm-up + 1000 measured runs complete
+[TIMING] Precomputed Gram OMP: 100 warm-up + 1000 measured runs complete
+[TIMING] Incremental QR OMP: 100 warm-up + 1000 measured runs complete
+GATE E0: PASS_WITH_BOUNDARY

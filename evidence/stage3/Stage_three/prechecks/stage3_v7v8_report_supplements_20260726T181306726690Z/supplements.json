@@ -1,0 +1,334 @@
+{
+  "v7_g1632": {
+    "run_dir": "C:\\Users\\shuaijie\\OneDrive\\桌面\\channel_estimation_analysis\\Stage_Output\\Stage_three\\runs\\e1_v7_g1632_20260726T171841142565Z",
+    "point_estimates": {
+      "gate1_mean_candidate_ratio": 0.189334,
+      "gate2_median_latency_ratio": 0.440421,
+      "gate3a_median_delta_same_db": 0.0,
+      "gate4a_absolute_failure_rate": 0.0,
+      "gate4b_anchored_disaster_rate": 0.01,
+      "gate6_fixed_rd_anchored_disaster_rate": 0.158,
+      "gate3b_median_delta_anchor_db": -1.598533
+    },
+    "bootstrap_95ci": {
+      "gate1_mean_candidate_ratio": [
+        0.16539800857843132,
+        0.2157666053921568
+      ],
+      "gate2_median_latency_ratio": [
+        0.4185727623335602,
+        0.4662192137165967
+      ],
+      "gate3a_median_delta_same_db": [
+        0.0,
+        0.0
+      ],
+      "gate4a_absolute_failure_rate": [
+        0.0,
+        0.0
+      ],
+      "gate4b_anchored_disaster_rate": [
+        0.002,
+        0.02
+      ],
+      "gate6_fixed_rd_anchored_disaster_rate": [
+        0.025,
+        0.31
+      ],
+      "gate3b_median_delta_anchor_db": [
+        -1.873990237411867,
+        -1.2887150407826462
+      ]
+    },
+    "bootstrap_method": "hierarchical: outer seed resample, inner track resample, 2000 reps, percentile",
+    "latency_quantiles_ms": {
+      "Fixed-RD-SOMP": {
+        "p50_ms": 2.3306,
+        "p90_ms": 4.2112,
+        "p95_ms": 4.8485,
+        "p99_ms": 6.187
+      },
+      "Full-SOMP": {
+        "p50_ms": 5.5901,
+        "p90_ms": 7.9401,
+        "p95_ms": 8.5577,
+        "p99_ms": 9.5326
+      },
+      "Oracle-RD-SOMP": {
+        "p50_ms": 1.9789,
+        "p90_ms": 3.2012,
+        "p95_ms": 3.8077,
+        "p99_ms": 4.7104
+      },
+      "Periodic-RD-SOMP": {
+        "p50_ms": 2.1757,
+        "p90_ms": 4.2376,
+        "p95_ms": 5.5967,
+        "p99_ms": 7.501
+      },
+      "RG-LG-SOMP": {
+        "p50_ms": 2.462,
+        "p90_ms": 5.1083,
+        "p95_ms": 6.517,
+        "p99_ms": 10.5944
+      }
+    },
+    "latency_quantiles_ratio_vs_full_median": {
+      "Fixed-RD-SOMP": {
+        "p50_ms": 0.4169,
+        "p90_ms": 0.7533,
+        "p95_ms": 0.8673,
+        "p99_ms": 1.1068
+      },
+      "Full-SOMP": {
+        "p50_ms": 1.0,
+        "p90_ms": 1.4204,
+        "p95_ms": 1.5309,
+        "p99_ms": 1.7053
+      },
+      "Oracle-RD-SOMP": {
+        "p50_ms": 0.354,
+        "p90_ms": 0.5727,
+        "p95_ms": 0.6812,
+        "p99_ms": 0.8426
+      },
+      "Periodic-RD-SOMP": {
+        "p50_ms": 0.3892,
+        "p90_ms": 0.7581,
+        "p95_ms": 1.0012,
+        "p99_ms": 1.3418
+      },
+      "RG-LG-SOMP": {
+        "p50_ms": 0.4404,
+        "p90_ms": 0.9138,
+        "p95_ms": 1.1658,
+        "p99_ms": 1.8952
+      }
+    },
+    "consecutive_lockloss": {
+      "Fixed-RD-SOMP": {
+        "max_consecutive_gt3db_frames": 25,
+        "tracks_with_any_gt3db": 8,
+        "n_tracks": 20
+      },
+      "Full-SOMP": {
+        "max_consecutive_gt3db_frames": 0,
+        "tracks_with_any_gt3db": 0,
+        "n_tracks": 20
+      },
+      "Oracle-RD-SOMP": {
+        "max_consecutive_gt3db_frames": 0,
+        "tracks_with_any_gt3db": 0,
+        "n_tracks": 20
+      },
+      "Periodic-RD-SOMP": {
+        "max_consecutive_gt3db_frames": 7,
+        "tracks_with_any_gt3db": 8,
+        "n_tracks": 20
+      },
+      "RG-LG-SOMP": {
+        "max_consecutive_gt3db_frames": 3,
+        "tracks_with_any_gt3db": 18,
+        "n_tracks": 20
+      }
+    },
+    "rglg_event_recovery_frames_delta_le_0p5db": {
+      "jump": {
+        "recovery_frames": [
+          0,
+          0,
+          1,
+          5
+        ],
+        "unrecovered_tracks": 0
+      },
+      "birth": {
+        "recovery_frames": [
+          0,
+          0
+        ],
+        "unrecovered_tracks": 0
+      },
+      "death": {
+        "recovery_frames": [
+          0,
+          1
+        ],
+        "unrecovered_tracks": 0
+      },
+      "multi": {
+        "recovery_frames": [
+          0,
+          0
+        ],
+        "unrecovered_tracks": 0
+      }
+    }
+  },
+  "v8_g816": {
+    "run_dir": "C:\\Users\\shuaijie\\OneDrive\\桌面\\channel_estimation_analysis\\Stage_Output\\Stage_three\\runs\\e1_v8_g816_20260726T172714675174Z",
+    "point_estimates": {
+      "gate1_mean_candidate_ratio": 0.211741,
+      "gate2_median_latency_ratio": 0.68705,
+      "gate3a_median_delta_same_db": 0.0,
+      "gate4a_absolute_failure_rate": 0.0,
+      "gate4b_anchored_disaster_rate": 0.007,
+      "gate6_fixed_rd_anchored_disaster_rate": 0.155
+    },
+    "bootstrap_95ci": {
+      "gate1_mean_candidate_ratio": [
+        0.19419482230392152,
+        0.2308410845588235
+      ],
+      "gate2_median_latency_ratio": [
+        0.6637742078008103,
+        0.7113561635880945
+      ],
+      "gate3a_median_delta_same_db": [
+        0.0,
+        0.0
+      ],
+      "gate4a_absolute_failure_rate": [
+        0.0,
+        0.0
+      ],
+      "gate4b_anchored_disaster_rate": [
+        0.003,
+        0.012
+      ],
+      "gate6_fixed_rd_anchored_disaster_rate": [
+        0.025,
+        0.298
+      ]
+    },
+    "bootstrap_method": "hierarchical: outer seed resample, inner track resample, 2000 reps, percentile",
+    "latency_quantiles_ms": {
+      "Fixed-RD-SOMP": {
+        "p50_ms": 2.2523,
+        "p90_ms": 3.7076,
+        "p95_ms": 4.4757,
+        "p99_ms": 5.8121
+      },
+      "Full-SOMP": {
+        "p50_ms": 3.8243,
+        "p90_ms": 5.5437,
+        "p95_ms": 6.2505,
+        "p99_ms": 8.7891
+      },
+      "Oracle-RD-SOMP": {
+        "p50_ms": 1.8171,
+        "p90_ms": 2.8888,
+        "p95_ms": 3.2472,
+        "p99_ms": 4.3155
+      },
+      "Periodic-RD-SOMP": {
+        "p50_ms": 2.0185,
+        "p90_ms": 3.428,
+        "p95_ms": 4.1077,
+        "p99_ms": 5.706
+      },
+      "RG-LG-SOMP": {
+        "p50_ms": 2.6275,
+        "p90_ms": 4.1194,
+        "p95_ms": 5.1649,
+        "p99_ms": 9.4987
+      }
+    },
+    "latency_quantiles_ratio_vs_full_median": {
+      "Fixed-RD-SOMP": {
+        "p50_ms": 0.589,
+        "p90_ms": 0.9695,
+        "p95_ms": 1.1703,
+        "p99_ms": 1.5198
+      },
+      "Full-SOMP": {
+        "p50_ms": 1.0,
+        "p90_ms": 1.4496,
+        "p95_ms": 1.6344,
+        "p99_ms": 2.2983
+      },
+      "Oracle-RD-SOMP": {
+        "p50_ms": 0.4752,
+        "p90_ms": 0.7554,
+        "p95_ms": 0.8491,
+        "p99_ms": 1.1285
+      },
+      "Periodic-RD-SOMP": {
+        "p50_ms": 0.5278,
+        "p90_ms": 0.8964,
+        "p95_ms": 1.0741,
+        "p99_ms": 1.4921
+      },
+      "RG-LG-SOMP": {
+        "p50_ms": 0.6871,
+        "p90_ms": 1.0772,
+        "p95_ms": 1.3506,
+        "p99_ms": 2.4838
+      }
+    },
+    "consecutive_lockloss": {
+      "Fixed-RD-SOMP": {
+        "max_consecutive_gt3db_frames": 25,
+        "tracks_with_any_gt3db": 8,
+        "n_tracks": 20
+      },
+      "Full-SOMP": {
+        "max_consecutive_gt3db_frames": 0,
+        "tracks_with_any_gt3db": 0,
+        "n_tracks": 20
+      },
+      "Oracle-RD-SOMP": {
+        "max_consecutive_gt3db_frames": 0,
+        "tracks_with_any_gt3db": 0,
+        "n_tracks": 20
+      },
+      "Periodic-RD-SOMP": {
+        "max_consecutive_gt3db_frames": 7,
+        "tracks_with_any_gt3db": 8,
+        "n_tracks": 20
+      },
+      "RG-LG-SOMP": {
+        "max_consecutive_gt3db_frames": 1,
+        "tracks_with_any_gt3db": 7,
+        "n_tracks": 20
+      }
+    },
+    "rglg_event_recovery_frames_delta_le_0p5db": {
+      "jump": {
+        "recovery_frames": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "unrecovered_tracks": 0
+      },
+      "birth": {
+        "recovery_frames": [
+          0,
+          0
+        ],
+        "unrecovered_tracks": 0
+      },
+      "death": {
+        "recovery_frames": [
+          0,
+          0
+        ],
+        "unrecovered_tracks": 0
+      },
+      "multi": {
+        "recovery_frames": [
+          0,
+          1
+        ],
+        "unrecovered_tracks": 0
+      }
+    }
+  },
+  "not_computable_from_csv": [
+    "linear-domain global NMSE (needs error/truth energies; rerun required)",
+    "CIR NMSE (delay-domain; rerun required)",
+    "support precision (only recall_diag stored; rerun required)"
+  ]
+}

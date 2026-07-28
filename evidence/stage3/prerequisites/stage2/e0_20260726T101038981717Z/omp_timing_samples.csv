@@ -1,0 +1,3001 @@
+algorithm,measured_index,latency_ms,iterations,stop_reason
+Reference OMP,0,6.9036,2,noise_floor
+Reference OMP,1,5.6089,2,noise_floor
+Reference OMP,2,9.7516,2,noise_floor
+Reference OMP,3,8.8124,2,noise_floor
+Reference OMP,4,9.1324,2,noise_floor
+Reference OMP,5,4.457,2,noise_floor
+Reference OMP,6,4.9724,2,noise_floor
+Reference OMP,7,7.1288,2,noise_floor
+Reference OMP,8,5.1365,2,noise_floor
+Reference OMP,9,10.2704,2,noise_floor
+Reference OMP,10,6.7944,2,noise_floor
+Reference OMP,11,9.4517,2,noise_floor
+Reference OMP,12,4.4534,2,noise_floor
+Reference OMP,13,4.1693,2,noise_floor
+Reference OMP,14,8.9388,2,noise_floor
+Reference OMP,15,4.6829,2,noise_floor
+Reference OMP,16,9.2868,2,noise_floor
+Reference OMP,17,7.7161,2,noise_floor
+Reference OMP,18,9.9851,2,noise_floor
+Reference OMP,19,5.5084,2,noise_floor
+Reference OMP,20,5.947,2,noise_floor
+Reference OMP,21,6.4106,2,noise_floor
+Reference OMP,22,6.3406,2,noise_floor
+Reference OMP,23,7.8052,2,noise_floor
+Reference OMP,24,7.1015,2,noise_floor
+Reference OMP,25,6.8545,2,noise_floor
+Reference OMP,26,6.6788,2,noise_floor
+Reference OMP,27,4.3161,2,noise_floor
+Reference OMP,28,10.7421,2,noise_floor
+Reference OMP,29,6.5902,2,noise_floor
+Reference OMP,30,8.8359,2,noise_floor
+Reference OMP,31,4.027,2,noise_floor
+Reference OMP,32,3.5048,2,noise_floor
+Reference OMP,33,4.8501,2,noise_floor
+Reference OMP,34,7.5206,2,noise_floor
+Reference OMP,35,5.7053,2,noise_floor
+Reference OMP,36,12.6979,2,noise_floor
+Reference OMP,37,6.7222,2,noise_floor
+Reference OMP,38,7.4141,2,noise_floor
+Reference OMP,39,4.6432,2,noise_floor
+Reference OMP,40,6.2914,2,noise_floor
+Reference OMP,41,8.8485,2,noise_floor
+Reference OMP,42,12.4413,2,noise_floor
+Reference OMP,43,7.0721,2,noise_floor
+Reference OMP,44,10.2627,2,noise_floor
+Reference OMP,45,4.1567,2,noise_floor
+Reference OMP,46,3.7977,2,noise_floor
+Reference OMP,47,7.3017,2,noise_floor
+Reference OMP,48,4.7208,2,noise_floor
+Reference OMP,49,7.8787,2,noise_floor
+Reference OMP,50,9.4458,2,noise_floor
+Reference OMP,51,10.4648,2,noise_floor
+Reference OMP,52,5.0666,2,noise_floor
+Reference OMP,53,3.656,2,noise_floor
+Reference OMP,54,5.9974,2,noise_floor
+Reference OMP,55,5.3819,2,noise_floor
+Reference OMP,56,5.6659,2,noise_floor
+Reference OMP,57,9.3158,2,noise_floor
+Reference OMP,58,6.2415,2,noise_floor
+Reference OMP,59,8.0115,2,noise_floor
+Reference OMP,60,4.8811,2,noise_floor
+Reference OMP,61,6.4311,2,noise_floor
+Reference OMP,62,8.3395,2,noise_floor
+Reference OMP,63,6.5023,2,noise_floor
+Reference OMP,64,9.076,2,noise_floor
+Reference OMP,65,4.0427,2,noise_floor
+Reference OMP,66,4.3952,2,noise_floor
+Reference OMP,67,7.5404,2,noise_floor
+Reference OMP,68,4.4249,2,noise_floor
+Reference OMP,69,6.8808,2,noise_floor
+Reference OMP,70,8.6142,2,noise_floor
+Reference OMP,71,6.7053,2,noise_floor
+Reference OMP,72,7.8625,2,noise_floor
+Reference OMP,73,3.7708,2,noise_floor
+Reference OMP,74,3.4098,2,noise_floor
+Reference OMP,75,5.7843,2,noise_floor
+Reference OMP,76,5.9061,2,noise_floor
+Reference OMP,77,6.3014,2,noise_floor
+Reference OMP,78,12.0859,2,noise_floor
+Reference OMP,79,7.7211,2,noise_floor
+Reference OMP,80,7.6621,2,noise_floor
+Reference OMP,81,3.451,2,noise_floor
+Reference OMP,82,4.8095,2,noise_floor
+Reference OMP,83,6.4179,2,noise_floor
+Reference OMP,84,3.9266,2,noise_floor
+Reference OMP,85,10.8237,2,noise_floor
+Reference OMP,86,6.5334,2,noise_floor
+Reference OMP,87,7.0425,2,noise_floor
+Reference OMP,88,5.5287,2,noise_floor
+Reference OMP,89,3.6817,2,noise_floor
+Reference OMP,90,3.8068,2,noise_floor
+Reference OMP,91,7.1381,2,noise_floor
+Reference OMP,92,4.0898,2,noise_floor
+Reference OMP,93,6.8808,2,noise_floor
+Reference OMP,94,9.2419,2,noise_floor
+Reference OMP,95,7.0407,2,noise_floor
+Reference OMP,96,7.298,2,noise_floor
+Reference OMP,97,3.9722,2,noise_floor
+Reference OMP,98,3.8078,2,noise_floor
+Reference OMP,99,7.3509,2,noise_floor
+Reference OMP,100,4.6908,2,noise_floor
+Reference OMP,101,6.9801,2,noise_floor
+Reference OMP,102,8.7971,2,noise_floor
+Reference OMP,103,6.3887,2,noise_floor
+Reference OMP,104,8.542,2,noise_floor
+Reference OMP,105,3.8055,2,noise_floor
+Reference OMP,106,3.6242,2,noise_floor
+Reference OMP,107,7.8055,2,noise_floor
+Reference OMP,108,4.3011,2,noise_floor
+Reference OMP,109,8.118,2,noise_floor
+Reference OMP,110,8.1545,2,noise_floor
+Reference OMP,111,7.3646,2,noise_floor
+Reference OMP,112,7.477,2,noise_floor
+Reference OMP,113,3.5597,2,noise_floor
+Reference OMP,114,3.7786,2,noise_floor
+Reference OMP,115,7.302,2,noise_floor
+Reference OMP,116,4.1082,2,noise_floor
+Reference OMP,117,7.9376,2,noise_floor
+Reference OMP,118,8.1091,2,noise_floor
+Reference OMP,119,7.2738,2,noise_floor
+Reference OMP,120,6.4902,2,noise_floor
+Reference OMP,121,4.1848,2,noise_floor
+Reference OMP,122,4.3951,2,noise_floor
+Reference OMP,123,7.2491,2,noise_floor
+Reference OMP,124,4.8444,2,noise_floor
+Reference OMP,125,6.9997,2,noise_floor
+Reference OMP,126,9.6023,2,noise_floor
+Reference OMP,127,9.245,2,noise_floor
+Reference OMP,128,5.9711,2,noise_floor
+Reference OMP,129,3.544,2,noise_floor
+Reference OMP,130,4.4344,2,noise_floor
+Reference OMP,131,8.0832,2,noise_floor
+Reference OMP,132,5.6306,2,noise_floor
+Reference OMP,133,10.7462,2,noise_floor
+Reference OMP,134,7.7305,2,noise_floor
+Reference OMP,135,8.1905,2,noise_floor
+Reference OMP,136,3.5409,2,noise_floor
+Reference OMP,137,3.6061,2,noise_floor
+Reference OMP,138,7.0746,2,noise_floor
+Reference OMP,139,4.7608,2,noise_floor
+Reference OMP,140,6.9488,2,noise_floor
+Reference OMP,141,9.0912,2,noise_floor
+Reference OMP,142,7.0746,2,noise_floor
+Reference OMP,143,7.0939,2,noise_floor
+Reference OMP,144,3.7868,2,noise_floor
+Reference OMP,145,3.3871,2,noise_floor
+Reference OMP,146,5.4421,2,noise_floor
+Reference OMP,147,6.5653,2,noise_floor
+Reference OMP,148,7.1731,2,noise_floor
+Reference OMP,149,8.9505,2,noise_floor
+Reference OMP,150,5.9593,2,noise_floor
+Reference OMP,151,9.1397,2,noise_floor
+Reference OMP,152,4.2522,2,noise_floor
+Reference OMP,153,4.0543,2,noise_floor
+Reference OMP,154,7.8205,2,noise_floor
+Reference OMP,155,4.4462,2,noise_floor
+Reference OMP,156,8.2187,2,noise_floor
+Reference OMP,157,8.5132,2,noise_floor
+Reference OMP,158,8.5128,2,noise_floor
+Reference OMP,159,7.2769,2,noise_floor
+Reference OMP,160,3.9531,2,noise_floor
+Reference OMP,161,7.4843,2,noise_floor
+Reference OMP,162,7.5392,2,noise_floor
+Reference OMP,163,10.3021,2,noise_floor
+Reference OMP,164,9.1378,2,noise_floor
+Reference OMP,165,10.3993,2,noise_floor
+Reference OMP,166,5.6059,2,noise_floor
+Reference OMP,167,9.0634,2,noise_floor
+Reference OMP,168,6.4056,2,noise_floor
+Reference OMP,169,13.3768,2,noise_floor
+Reference OMP,170,9.2176,2,noise_floor
+Reference OMP,171,8.2436,2,noise_floor
+Reference OMP,172,4.0678,2,noise_floor
+Reference OMP,173,8.4355,2,noise_floor
+Reference OMP,174,5.7456,2,noise_floor
+Reference OMP,175,12.1429,2,noise_floor
+Reference OMP,176,8.07,2,noise_floor
+Reference OMP,177,9.483,2,noise_floor
+Reference OMP,178,4.442,2,noise_floor
+Reference OMP,179,5.1905,2,noise_floor
+Reference OMP,180,6.9314,2,noise_floor
+Reference OMP,181,5.6676,2,noise_floor
+Reference OMP,182,9.2495,2,noise_floor
+Reference OMP,183,5.7735,2,noise_floor
+Reference OMP,184,9.9539,2,noise_floor
+Reference OMP,185,4.2213,2,noise_floor
+Reference OMP,186,3.9229,2,noise_floor
+Reference OMP,187,6.0844,2,noise_floor
+Reference OMP,188,5.4706,2,noise_floor
+Reference OMP,189,8.2978,2,noise_floor
+Reference OMP,190,11.2932,2,noise_floor
+Reference OMP,191,11.6626,2,noise_floor
+Reference OMP,192,4.3148,2,noise_floor
+Reference OMP,193,3.715,2,noise_floor
+Reference OMP,194,8.9292,2,noise_floor
+Reference OMP,195,5.9875,2,noise_floor
+Reference OMP,196,10.5412,2,noise_floor
+Reference OMP,197,6.9412,2,noise_floor
+Reference OMP,198,9.9684,2,noise_floor
+Reference OMP,199,4.8663,2,noise_floor
+Reference OMP,200,3.9515,2,noise_floor
+Reference OMP,201,7.2784,2,noise_floor
+Reference OMP,202,5.1825,2,noise_floor
+Reference OMP,203,8.2378,2,noise_floor
+Reference OMP,204,7.8716,2,noise_floor
+Reference OMP,205,7.3289,2,noise_floor
+Reference OMP,206,6.495,2,noise_floor
+Reference OMP,207,3.6561,2,noise_floor
+Reference OMP,208,5.9154,2,noise_floor
+Reference OMP,209,6.6776,2,noise_floor
+Reference OMP,210,4.5984,2,noise_floor
+Reference OMP,211,9.5899,2,noise_floor
+Reference OMP,212,7.5299,2,noise_floor
+Reference OMP,213,8.7647,2,noise_floor
+Reference OMP,214,4.5636,2,noise_floor
+Reference OMP,215,3.4578,2,noise_floor
+Reference OMP,216,5.1703,2,noise_floor
+Reference OMP,217,6.4095,2,noise_floor
+Reference OMP,218,4.556,2,noise_floor
+Reference OMP,219,10.5701,2,noise_floor
+Reference OMP,220,7.1378,2,noise_floor
+Reference OMP,221,9.2838,2,noise_floor
+Reference OMP,222,4.2106,2,noise_floor
+Reference OMP,223,4.048,2,noise_floor
+Reference OMP,224,7.3744,2,noise_floor
+Reference OMP,225,4.4847,2,noise_floor
+Reference OMP,226,6.7205,2,noise_floor
+Reference OMP,227,12.1314,2,noise_floor
+Reference OMP,228,8.6286,2,noise_floor
+Reference OMP,229,6.5407,2,noise_floor
+Reference OMP,230,3.8273,2,noise_floor
+Reference OMP,231,7.0969,2,noise_floor
+Reference OMP,232,4.72,2,noise_floor
+Reference OMP,233,5.9537,2,noise_floor
+Reference OMP,234,9.2549,2,noise_floor
+Reference OMP,235,7.0945,2,noise_floor
+Reference OMP,236,10.2413,2,noise_floor
+Reference OMP,237,5.106,2,noise_floor
+Reference OMP,238,5.6221,2,noise_floor
+Reference OMP,239,6.5347,2,noise_floor
+Reference OMP,240,6.1207,2,noise_floor
+Reference OMP,241,9.4907,2,noise_floor
+Reference OMP,242,6.3124,2,noise_floor
+Reference OMP,243,8.2848,2,noise_floor
+Reference OMP,244,4.0535,2,noise_floor
+Reference OMP,245,3.3583,2,noise_floor
+Reference OMP,246,4.8036,2,noise_floor
+Reference OMP,247,7.0116,2,noise_floor
+Reference OMP,248,5.4264,2,noise_floor
+Reference OMP,249,11.0969,2,noise_floor
+Reference OMP,250,6.5678,2,noise_floor
+Reference OMP,251,9.0443,2,noise_floor
+Reference OMP,252,4.5696,2,noise_floor
+Reference OMP,253,3.8674,2,noise_floor
+Reference OMP,254,7.4521,2,noise_floor
+Reference OMP,255,5.2633,2,noise_floor
+Reference OMP,256,8.1056,2,noise_floor
+Reference OMP,257,7.6799,2,noise_floor
+Reference OMP,258,6.7585,2,noise_floor
+Reference OMP,259,7.0253,2,noise_floor
+Reference OMP,260,3.7597,2,noise_floor
+Reference OMP,261,3.61,2,noise_floor
+Reference OMP,262,9.6917,2,noise_floor
+Reference OMP,263,6.2158,2,noise_floor
+Reference OMP,264,9.5948,2,noise_floor
+Reference OMP,265,5.8753,2,noise_floor
+Reference OMP,266,9.5243,2,noise_floor
+Reference OMP,267,6.5477,2,noise_floor
+Reference OMP,268,5.4404,2,noise_floor
+Reference OMP,269,7.0107,2,noise_floor
+Reference OMP,270,5.845,2,noise_floor
+Reference OMP,271,10.455,2,noise_floor
+Reference OMP,272,7.0345,2,noise_floor
+Reference OMP,273,8.5005,2,noise_floor
+Reference OMP,274,4.0733,2,noise_floor
+Reference OMP,275,3.8295,2,noise_floor
+Reference OMP,276,8.1583,2,noise_floor
+Reference OMP,277,6.4346,2,noise_floor
+Reference OMP,278,9.1959,2,noise_floor
+Reference OMP,279,6.3782,2,noise_floor
+Reference OMP,280,10.7463,2,noise_floor
+Reference OMP,281,4.8614,2,noise_floor
+Reference OMP,282,3.7325,2,noise_floor
+Reference OMP,283,6.8317,2,noise_floor
+Reference OMP,284,5.102,2,noise_floor
+Reference OMP,285,7.2139,2,noise_floor
+Reference OMP,286,8.0825,2,noise_floor
+Reference OMP,287,6.4933,2,noise_floor
+Reference OMP,288,8.1458,2,noise_floor
+Reference OMP,289,3.7121,2,noise_floor
+Reference OMP,290,3.5562,2,noise_floor
+Reference OMP,291,5.2997,2,noise_floor
+Reference OMP,292,5.9031,2,noise_floor
+Reference OMP,293,4.1849,2,noise_floor
+Reference OMP,294,10.7149,2,noise_floor
+Reference OMP,295,6.4486,2,noise_floor
+Reference OMP,296,8.5872,2,noise_floor
+Reference OMP,297,4.3442,2,noise_floor
+Reference OMP,298,3.5951,2,noise_floor
+Reference OMP,299,3.8585,2,noise_floor
+Reference OMP,300,7.4205,2,noise_floor
+Reference OMP,301,4.1999,2,noise_floor
+Reference OMP,302,9.7887,2,noise_floor
+Reference OMP,303,7.3615,2,noise_floor
+Reference OMP,304,6.9405,2,noise_floor
+Reference OMP,305,5.522,2,noise_floor
+Reference OMP,306,3.7122,2,noise_floor
+Reference OMP,307,3.8824,2,noise_floor
+Reference OMP,308,7.7123,2,noise_floor
+Reference OMP,309,5.4333,2,noise_floor
+Reference OMP,310,9.0822,2,noise_floor
+Reference OMP,311,6.5535,2,noise_floor
+Reference OMP,312,7.1052,2,noise_floor
+Reference OMP,313,8.5975,2,noise_floor
+Reference OMP,314,5.4229,2,noise_floor
+Reference OMP,315,8.1932,2,noise_floor
+Reference OMP,316,8.4561,2,noise_floor
+Reference OMP,317,10.2806,2,noise_floor
+Reference OMP,318,6.5437,2,noise_floor
+Reference OMP,319,8.5728,2,noise_floor
+Reference OMP,320,4.2047,2,noise_floor
+Reference OMP,321,4.0118,2,noise_floor
+Reference OMP,322,9.5385,2,noise_floor
+Reference OMP,323,9.4245,2,noise_floor
+Reference OMP,324,9.9238,2,noise_floor
+Reference OMP,325,9.4596,2,noise_floor
+Reference OMP,326,8.9474,2,noise_floor
+Reference OMP,327,7.6842,2,noise_floor
+Reference OMP,328,6.6269,2,noise_floor
+Reference OMP,329,11.7539,2,noise_floor
+Reference OMP,330,7.4776,2,noise_floor
+Reference OMP,331,9.0156,2,noise_floor
+Reference OMP,332,6.8175,2,noise_floor
+Reference OMP,333,7.0269,2,noise_floor
+Reference OMP,334,7.9061,2,noise_floor
+Reference OMP,335,9.4322,2,noise_floor
+Reference OMP,336,12.3793,2,noise_floor
+Reference OMP,337,10.388,2,noise_floor
+Reference OMP,338,4.1807,2,noise_floor
+Reference OMP,339,7.0398,2,noise_floor
+Reference OMP,340,6.6521,2,noise_floor
+Reference OMP,341,4.4027,2,noise_floor
+Reference OMP,342,11.0146,2,noise_floor
+Reference OMP,343,6.5369,2,noise_floor
+Reference OMP,344,9.3725,2,noise_floor
+Reference OMP,345,4.5574,2,noise_floor
+Reference OMP,346,5.4765,2,noise_floor
+Reference OMP,347,5.8613,2,noise_floor
+Reference OMP,348,6.1948,2,noise_floor
+Reference OMP,349,8.6394,2,noise_floor
+Reference OMP,350,6.1245,2,noise_floor
+Reference OMP,351,7.3242,2,noise_floor
+Reference OMP,352,5.7892,2,noise_floor
+Reference OMP,353,4.9361,2,noise_floor
+Reference OMP,354,6.2366,2,noise_floor
+Reference OMP,355,6.1349,2,noise_floor
+Reference OMP,356,5.6347,2,noise_floor
+Reference OMP,357,9.7788,2,noise_floor
+Reference OMP,358,6.7605,2,noise_floor
+Reference OMP,359,9.2285,2,noise_floor
+Reference OMP,360,4.6917,2,noise_floor
+Reference OMP,361,3.8971,2,noise_floor
+Reference OMP,362,8.1443,2,noise_floor
+Reference OMP,363,5.8694,2,noise_floor
+Reference OMP,364,9.1291,2,noise_floor
+Reference OMP,365,6.8873,2,noise_floor
+Reference OMP,366,8.1346,2,noise_floor
+Reference OMP,367,5.7656,2,noise_floor
+Reference OMP,368,7.9139,2,noise_floor
+Reference OMP,369,8.4149,2,noise_floor
+Reference OMP,370,8.5401,2,noise_floor
+Reference OMP,371,7.3674,2,noise_floor
+Reference OMP,372,3.396,2,noise_floor
+Reference OMP,373,3.381,2,noise_floor
+Reference OMP,374,7.6604,2,noise_floor
+Reference OMP,375,4.6332,2,noise_floor
+Reference OMP,376,8.1957,2,noise_floor
+Reference OMP,377,8.6535,2,noise_floor
+Reference OMP,378,9.5099,2,noise_floor
+Reference OMP,379,5.1451,2,noise_floor
+Reference OMP,380,3.493,2,noise_floor
+Reference OMP,381,3.7046,2,noise_floor
+Reference OMP,382,8.6392,2,noise_floor
+Reference OMP,383,6.672,2,noise_floor
+Reference OMP,384,9.3717,2,noise_floor
+Reference OMP,385,6.2486,2,noise_floor
+Reference OMP,386,9.7849,2,noise_floor
+Reference OMP,387,3.7442,2,noise_floor
+Reference OMP,388,3.347,2,noise_floor
+Reference OMP,389,5.6557,2,noise_floor
+Reference OMP,390,6.6775,2,noise_floor
+Reference OMP,391,5.4463,2,noise_floor
+Reference OMP,392,10.6132,2,noise_floor
+Reference OMP,393,7.334,2,noise_floor
+Reference OMP,394,8.8271,2,noise_floor
+Reference OMP,395,3.8586,2,noise_floor
+Reference OMP,396,4.1431,2,noise_floor
+Reference OMP,397,7.6713,2,noise_floor
+Reference OMP,398,6.6814,2,noise_floor
+Reference OMP,399,9.0339,2,noise_floor
+Reference OMP,400,6.469,2,noise_floor
+Reference OMP,401,8.3262,2,noise_floor
+Reference OMP,402,3.7045,2,noise_floor
+Reference OMP,403,3.7887,2,noise_floor
+Reference OMP,404,3.4054,2,noise_floor
+Reference OMP,405,7.2045,2,noise_floor
+Reference OMP,406,4.4713,2,noise_floor
+Reference OMP,407,7.9858,2,noise_floor
+Reference OMP,408,8.2582,2,noise_floor
+Reference OMP,409,6.9532,2,noise_floor
+Reference OMP,410,7.5425,2,noise_floor
+Reference OMP,411,3.8557,2,noise_floor
+Reference OMP,412,3.5191,2,noise_floor
+Reference OMP,413,7.5985,2,noise_floor
+Reference OMP,414,4.2635,2,noise_floor
+Reference OMP,415,7.0414,2,noise_floor
+Reference OMP,416,9.073,2,noise_floor
+Reference OMP,417,7.6205,2,noise_floor
+Reference OMP,418,6.887,2,noise_floor
+Reference OMP,419,3.5404,2,noise_floor
+Reference OMP,420,3.8902,2,noise_floor
+Reference OMP,421,8.0201,2,noise_floor
+Reference OMP,422,4.2245,2,noise_floor
+Reference OMP,423,8.3118,2,noise_floor
+Reference OMP,424,7.8676,2,noise_floor
+Reference OMP,425,7.6518,2,noise_floor
+Reference OMP,426,7.0841,2,noise_floor
+Reference OMP,427,3.9365,2,noise_floor
+Reference OMP,428,4.3602,2,noise_floor
+Reference OMP,429,7.1627,2,noise_floor
+Reference OMP,430,5.2675,2,noise_floor
+Reference OMP,431,9.3175,2,noise_floor
+Reference OMP,432,7.9235,2,noise_floor
+Reference OMP,433,9.5668,2,noise_floor
+Reference OMP,434,4.0264,2,noise_floor
+Reference OMP,435,3.6189,2,noise_floor
+Reference OMP,436,5.4655,2,noise_floor
+Reference OMP,437,6.2513,2,noise_floor
+Reference OMP,438,4.6812,2,noise_floor
+Reference OMP,439,10.2914,2,noise_floor
+Reference OMP,440,6.5653,2,noise_floor
+Reference OMP,441,8.9186,2,noise_floor
+Reference OMP,442,3.737,2,noise_floor
+Reference OMP,443,3.501,2,noise_floor
+Reference OMP,444,4.7593,2,noise_floor
+Reference OMP,445,6.7135,2,noise_floor
+Reference OMP,446,4.7626,2,noise_floor
+Reference OMP,447,10.0668,2,noise_floor
+Reference OMP,448,6.9406,2,noise_floor
+Reference OMP,449,11.2125,2,noise_floor
+Reference OMP,450,5.8057,2,noise_floor
+Reference OMP,451,6.3298,2,noise_floor
+Reference OMP,452,5.6933,2,noise_floor
+Reference OMP,453,5.9195,2,noise_floor
+Reference OMP,454,8.5069,2,noise_floor
+Reference OMP,455,8.2249,2,noise_floor
+Reference OMP,456,8.0392,2,noise_floor
+Reference OMP,457,3.6561,2,noise_floor
+Reference OMP,458,3.4451,2,noise_floor
+Reference OMP,459,4.3617,2,noise_floor
+Reference OMP,460,8.0078,2,noise_floor
+Reference OMP,461,4.2716,2,noise_floor
+Reference OMP,462,10.8713,2,noise_floor
+Reference OMP,463,7.1558,2,noise_floor
+Reference OMP,464,10.4414,2,noise_floor
+Reference OMP,465,4.8479,2,noise_floor
+Reference OMP,466,5.5297,2,noise_floor
+Reference OMP,467,6.4843,2,noise_floor
+Reference OMP,468,5.6835,2,noise_floor
+Reference OMP,469,10.8315,2,noise_floor
+Reference OMP,470,6.3838,2,noise_floor
+Reference OMP,471,9.2785,2,noise_floor
+Reference OMP,472,3.7683,2,noise_floor
+Reference OMP,473,3.6743,2,noise_floor
+Reference OMP,474,6.7006,2,noise_floor
+Reference OMP,475,4.786,2,noise_floor
+Reference OMP,476,6.7604,2,noise_floor
+Reference OMP,477,8.6248,2,noise_floor
+Reference OMP,478,8.2977,2,noise_floor
+Reference OMP,479,7.905,2,noise_floor
+Reference OMP,480,3.5831,2,noise_floor
+Reference OMP,481,3.5841,2,noise_floor
+Reference OMP,482,7.863,2,noise_floor
+Reference OMP,483,4.9315,2,noise_floor
+Reference OMP,484,7.9858,2,noise_floor
+Reference OMP,485,10.2075,2,noise_floor
+Reference OMP,486,10.6391,2,noise_floor
+Reference OMP,487,7.3055,2,noise_floor
+Reference OMP,488,8.7228,2,noise_floor
+Reference OMP,489,5.9561,2,noise_floor
+Reference OMP,490,12.3168,2,noise_floor
+Reference OMP,491,6.5949,2,noise_floor
+Reference OMP,492,9.4136,2,noise_floor
+Reference OMP,493,4.3941,2,noise_floor
+Reference OMP,494,4.2771,2,noise_floor
+Reference OMP,495,7.7113,2,noise_floor
+Reference OMP,496,4.5135,2,noise_floor
+Reference OMP,497,7.5935,2,noise_floor
+Reference OMP,498,9.4084,2,noise_floor
+Reference OMP,499,8.6015,2,noise_floor
+Reference OMP,500,6.7044,2,noise_floor
+Reference OMP,501,3.9989,2,noise_floor
+Reference OMP,502,6.0324,2,noise_floor
+Reference OMP,503,6.269,2,noise_floor
+Reference OMP,504,5.602,2,noise_floor
+Reference OMP,505,10.3582,2,noise_floor
+Reference OMP,506,6.6512,2,noise_floor
+Reference OMP,507,9.5039,2,noise_floor
+Reference OMP,508,5.2282,2,noise_floor
+Reference OMP,509,6.9539,2,noise_floor
+Reference OMP,510,5.7542,2,noise_floor
+Reference OMP,511,6.1522,2,noise_floor
+Reference OMP,512,9.8297,2,noise_floor
+Reference OMP,513,6.8421,2,noise_floor
+Reference OMP,514,7.6468,2,noise_floor
+Reference OMP,515,3.7568,2,noise_floor
+Reference OMP,516,3.6717,2,noise_floor
+Reference OMP,517,5.6645,2,noise_floor
+Reference OMP,518,5.7187,2,noise_floor
+Reference OMP,519,6.2915,2,noise_floor
+Reference OMP,520,8.803,2,noise_floor
+Reference OMP,521,7.0027,2,noise_floor
+Reference OMP,522,10.9076,2,noise_floor
+Reference OMP,523,4.3728,2,noise_floor
+Reference OMP,524,4.2661,2,noise_floor
+Reference OMP,525,6.6807,2,noise_floor
+Reference OMP,526,4.3214,2,noise_floor
+Reference OMP,527,8.8975,2,noise_floor
+Reference OMP,528,8.7637,2,noise_floor
+Reference OMP,529,7.1981,2,noise_floor
+Reference OMP,530,5.7007,2,noise_floor
+Reference OMP,531,3.6296,2,noise_floor
+Reference OMP,532,3.6735,2,noise_floor
+Reference OMP,533,7.5221,2,noise_floor
+Reference OMP,534,4.2557,2,noise_floor
+Reference OMP,535,7.973,2,noise_floor
+Reference OMP,536,8.6715,2,noise_floor
+Reference OMP,537,8.3167,2,noise_floor
+Reference OMP,538,7.1517,2,noise_floor
+Reference OMP,539,4.1611,2,noise_floor
+Reference OMP,540,7.6809,2,noise_floor
+Reference OMP,541,6.6085,2,noise_floor
+Reference OMP,542,8.629,2,noise_floor
+Reference OMP,543,8.5174,2,noise_floor
+Reference OMP,544,11.2606,2,noise_floor
+Reference OMP,545,6.0172,2,noise_floor
+Reference OMP,546,5.3571,2,noise_floor
+Reference OMP,547,7.6485,2,noise_floor
+Reference OMP,548,6.6145,2,noise_floor
+Reference OMP,549,9.8299,2,noise_floor
+Reference OMP,550,6.745,2,noise_floor
+Reference OMP,551,9.1722,2,noise_floor
+Reference OMP,552,5.0574,2,noise_floor
+Reference OMP,553,5.4357,2,noise_floor
+Reference OMP,554,7.5846,2,noise_floor
+Reference OMP,555,6.4615,2,noise_floor
+Reference OMP,556,10.6659,2,noise_floor
+Reference OMP,557,7.3784,2,noise_floor
+Reference OMP,558,7.91,2,noise_floor
+Reference OMP,559,3.6951,2,noise_floor
+Reference OMP,560,3.6621,2,noise_floor
+Reference OMP,561,7.5591,2,noise_floor
+Reference OMP,562,4.2843,2,noise_floor
+Reference OMP,563,9.0456,2,noise_floor
+Reference OMP,564,7.6111,2,noise_floor
+Reference OMP,565,7.8712,2,noise_floor
+Reference OMP,566,5.4234,2,noise_floor
+Reference OMP,567,3.7719,2,noise_floor
+Reference OMP,568,3.4629,2,noise_floor
+Reference OMP,569,6.681,2,noise_floor
+Reference OMP,570,5.3129,2,noise_floor
+Reference OMP,571,7.7656,2,noise_floor
+Reference OMP,572,9.1819,2,noise_floor
+Reference OMP,573,8.3045,2,noise_floor
+Reference OMP,574,7.3529,2,noise_floor
+Reference OMP,575,3.6195,2,noise_floor
+Reference OMP,576,4.4302,2,noise_floor
+Reference OMP,577,7.6695,2,noise_floor
+Reference OMP,578,4.3423,2,noise_floor
+Reference OMP,579,10.7391,2,noise_floor
+Reference OMP,580,6.8369,2,noise_floor
+Reference OMP,581,9.3308,2,noise_floor
+Reference OMP,582,3.9654,2,noise_floor
+Reference OMP,583,3.4352,2,noise_floor
+Reference OMP,584,6.064,2,noise_floor
+Reference OMP,585,5.6933,2,noise_floor
+Reference OMP,586,6.1493,2,noise_floor
+Reference OMP,587,9.1273,2,noise_floor
+Reference OMP,588,6.39,2,noise_floor
+Reference OMP,589,8.4927,2,noise_floor
+Reference OMP,590,3.9016,2,noise_floor
+Reference OMP,591,3.9118,2,noise_floor
+Reference OMP,592,5.4034,2,noise_floor
+Reference OMP,593,6.6792,2,noise_floor
+Reference OMP,594,6.0678,2,noise_floor
+Reference OMP,595,10.2903,2,noise_floor
+Reference OMP,596,7.1501,2,noise_floor
+Reference OMP,597,9.4578,2,noise_floor
+Reference OMP,598,5.1477,2,noise_floor
+Reference OMP,599,5.6501,2,noise_floor
+Reference OMP,600,7.4604,2,noise_floor
+Reference OMP,601,5.6783,2,noise_floor
+Reference OMP,602,9.3905,2,noise_floor
+Reference OMP,603,6.1941,2,noise_floor
+Reference OMP,604,8.6948,2,noise_floor
+Reference OMP,605,4.1461,2,noise_floor
+Reference OMP,606,3.5759,2,noise_floor
+Reference OMP,607,6.7777,2,noise_floor
+Reference OMP,608,5.0904,2,noise_floor
+Reference OMP,609,6.1653,2,noise_floor
+Reference OMP,610,8.617,2,noise_floor
+Reference OMP,611,6.6034,2,noise_floor
+Reference OMP,612,9.5793,2,noise_floor
+Reference OMP,613,4.0626,2,noise_floor
+Reference OMP,614,4.0842,2,noise_floor
+Reference OMP,615,7.9967,2,noise_floor
+Reference OMP,616,5.0833,2,noise_floor
+Reference OMP,617,9.3629,2,noise_floor
+Reference OMP,618,9.2033,2,noise_floor
+Reference OMP,619,8.6197,2,noise_floor
+Reference OMP,620,5.8827,2,noise_floor
+Reference OMP,621,5.3067,2,noise_floor
+Reference OMP,622,8.5048,2,noise_floor
+Reference OMP,623,4.7279,2,noise_floor
+Reference OMP,624,9.0263,2,noise_floor
+Reference OMP,625,7.7677,2,noise_floor
+Reference OMP,626,9.8074,2,noise_floor
+Reference OMP,627,5.9699,2,noise_floor
+Reference OMP,628,6.079,2,noise_floor
+Reference OMP,629,7.2502,2,noise_floor
+Reference OMP,630,6.129,2,noise_floor
+Reference OMP,631,10.6638,2,noise_floor
+Reference OMP,632,8.6044,2,noise_floor
+Reference OMP,633,8.7323,2,noise_floor
+Reference OMP,634,4.8014,2,noise_floor
+Reference OMP,635,7.472,2,noise_floor
+Reference OMP,636,4.344,2,noise_floor
+Reference OMP,637,7.9757,2,noise_floor
+Reference OMP,638,8.5086,2,noise_floor
+Reference OMP,639,7.0343,2,noise_floor
+Reference OMP,640,7.1813,2,noise_floor
+Reference OMP,641,3.871,2,noise_floor
+Reference OMP,642,3.4353,2,noise_floor
+Reference OMP,643,6.029,2,noise_floor
+Reference OMP,644,5.5934,2,noise_floor
+Reference OMP,645,5.8625,2,noise_floor
+Reference OMP,646,9.053,2,noise_floor
+Reference OMP,647,5.8127,2,noise_floor
+Reference OMP,648,8.514,2,noise_floor
+Reference OMP,649,3.9552,2,noise_floor
+Reference OMP,650,3.8328,2,noise_floor
+Reference OMP,651,5.1383,2,noise_floor
+Reference OMP,652,6.826,2,noise_floor
+Reference OMP,653,5.1062,2,noise_floor
+Reference OMP,654,10.4849,2,noise_floor
+Reference OMP,655,6.5882,2,noise_floor
+Reference OMP,656,9.5661,2,noise_floor
+Reference OMP,657,4.0058,2,noise_floor
+Reference OMP,658,3.7546,2,noise_floor
+Reference OMP,659,7.97,2,noise_floor
+Reference OMP,660,4.3455,2,noise_floor
+Reference OMP,661,8.0902,2,noise_floor
+Reference OMP,662,8.9595,2,noise_floor
+Reference OMP,663,7.526,2,noise_floor
+Reference OMP,664,7.0715,2,noise_floor
+Reference OMP,665,4.585,2,noise_floor
+Reference OMP,666,4.6501,2,noise_floor
+Reference OMP,667,7.4027,2,noise_floor
+Reference OMP,668,5.6637,2,noise_floor
+Reference OMP,669,10.0909,2,noise_floor
+Reference OMP,670,7.5795,2,noise_floor
+Reference OMP,671,10.5837,2,noise_floor
+Reference OMP,672,3.8559,2,noise_floor
+Reference OMP,673,4.915,2,noise_floor
+Reference OMP,674,8.3814,2,noise_floor
+Reference OMP,675,5.6576,2,noise_floor
+Reference OMP,676,10.2779,2,noise_floor
+Reference OMP,677,7.8336,2,noise_floor
+Reference OMP,678,9.8863,2,noise_floor
+Reference OMP,679,4.2923,2,noise_floor
+Reference OMP,680,5.8381,2,noise_floor
+Reference OMP,681,5.5676,2,noise_floor
+Reference OMP,682,5.9727,2,noise_floor
+Reference OMP,683,9.1352,2,noise_floor
+Reference OMP,684,6.7855,2,noise_floor
+Reference OMP,685,8.8624,2,noise_floor
+Reference OMP,686,4.0957,2,noise_floor
+Reference OMP,687,3.5488,2,noise_floor
+Reference OMP,688,5.7857,2,noise_floor
+Reference OMP,689,6.2436,2,noise_floor
+Reference OMP,690,6.133,2,noise_floor
+Reference OMP,691,9.4334,2,noise_floor
+Reference OMP,692,6.1951,2,noise_floor
+Reference OMP,693,9.2235,2,noise_floor
+Reference OMP,694,3.8464,2,noise_floor
+Reference OMP,695,3.5874,2,noise_floor
+Reference OMP,696,6.0573,2,noise_floor
+Reference OMP,697,5.8908,2,noise_floor
+Reference OMP,698,6.0364,2,noise_floor
+Reference OMP,699,9.6233,2,noise_floor
+Reference OMP,700,6.6346,2,noise_floor
+Reference OMP,701,8.3404,2,noise_floor
+Reference OMP,702,3.7594,2,noise_floor
+Reference OMP,703,3.7241,2,noise_floor
+Reference OMP,704,5.6318,2,noise_floor
+Reference OMP,705,5.6871,2,noise_floor
+Reference OMP,706,5.5888,2,noise_floor
+Reference OMP,707,9.4286,2,noise_floor
+Reference OMP,708,6.784,2,noise_floor
+Reference OMP,709,9.3135,2,noise_floor
+Reference OMP,710,5.1856,2,noise_floor
+Reference OMP,711,3.7377,2,noise_floor
+Reference OMP,712,7.8689,2,noise_floor
+Reference OMP,713,5.76,2,noise_floor
+Reference OMP,714,7.9213,2,noise_floor
+Reference OMP,715,7.8528,2,noise_floor
+Reference OMP,716,7.1158,2,noise_floor
+Reference OMP,717,6.1165,2,noise_floor
+Reference OMP,718,4.0746,2,noise_floor
+Reference OMP,719,4.609,2,noise_floor
+Reference OMP,720,7.5735,2,noise_floor
+Reference OMP,721,4.4795,2,noise_floor
+Reference OMP,722,11.6394,2,noise_floor
+Reference OMP,723,7.0192,2,noise_floor
+Reference OMP,724,9.6824,2,noise_floor
+Reference OMP,725,4.2095,2,noise_floor
+Reference OMP,726,4.4895,2,noise_floor
+Reference OMP,727,7.9015,2,noise_floor
+Reference OMP,728,4.5286,2,noise_floor
+Reference OMP,729,12.3371,2,noise_floor
+Reference OMP,730,7.3766,2,noise_floor
+Reference OMP,731,8.9073,2,noise_floor
+Reference OMP,732,4.5401,2,noise_floor
+Reference OMP,733,4.2942,2,noise_floor
+Reference OMP,734,7.8452,2,noise_floor
+Reference OMP,735,4.9861,2,noise_floor
+Reference OMP,736,10.5621,2,noise_floor
+Reference OMP,737,8.0718,2,noise_floor
+Reference OMP,738,9.2079,2,noise_floor
+Reference OMP,739,4.7129,2,noise_floor
+Reference OMP,740,3.6009,2,noise_floor
+Reference OMP,741,7.6745,2,noise_floor
+Reference OMP,742,5.4384,2,noise_floor
+Reference OMP,743,6.523,2,noise_floor
+Reference OMP,744,8.5912,2,noise_floor
+Reference OMP,745,6.1466,2,noise_floor
+Reference OMP,746,8.0819,2,noise_floor
+Reference OMP,747,3.6321,2,noise_floor
+Reference OMP,748,3.3393,2,noise_floor
+Reference OMP,749,6.0787,2,noise_floor
+Reference OMP,750,5.3445,2,noise_floor
+Reference OMP,751,5.401,2,noise_floor
+Reference OMP,752,9.9416,2,noise_floor
+Reference OMP,753,6.4805,2,noise_floor
+Reference OMP,754,9.353,2,noise_floor
+Reference OMP,755,3.786,2,noise_floor
+Reference OMP,756,4.2608,2,noise_floor
+Reference OMP,757,7.013,2,noise_floor
+Reference OMP,758,4.5677,2,noise_floor
+Reference OMP,759,6.486,2,noise_floor
+Reference OMP,760,9.3294,2,noise_floor
+Reference OMP,761,6.2678,2,noise_floor
+Reference OMP,762,9.3167,2,noise_floor
+Reference OMP,763,4.4408,2,noise_floor
+Reference OMP,764,3.6106,2,noise_floor
+Reference OMP,765,8.055,2,noise_floor
+Reference OMP,766,5.6838,2,noise_floor
+Reference OMP,767,8.8202,2,noise_floor
+Reference OMP,768,7.6348,2,noise_floor
+Reference OMP,769,9.2121,2,noise_floor
+Reference OMP,770,4.0636,2,noise_floor
+Reference OMP,771,3.3844,2,noise_floor
+Reference OMP,772,3.6373,2,noise_floor
+Reference OMP,773,7.3159,2,noise_floor
+Reference OMP,774,4.1666,2,noise_floor
+Reference OMP,775,8.7234,2,noise_floor
+Reference OMP,776,7.4107,2,noise_floor
+Reference OMP,777,7.6914,2,noise_floor
+Reference OMP,778,6.2322,2,noise_floor
+Reference OMP,779,3.499,2,noise_floor
+Reference OMP,780,3.9056,2,noise_floor
+Reference OMP,781,7.0356,2,noise_floor
+Reference OMP,782,6.0076,2,noise_floor
+Reference OMP,783,7.418,2,noise_floor
+Reference OMP,784,8.0864,2,noise_floor
+Reference OMP,785,9.536,2,noise_floor
+Reference OMP,786,9.0997,2,noise_floor
+Reference OMP,787,5.1083,2,noise_floor
+Reference OMP,788,7.2248,2,noise_floor
+Reference OMP,789,6.2116,2,noise_floor
+Reference OMP,790,10.1234,2,noise_floor
+Reference OMP,791,7.1222,2,noise_floor
+Reference OMP,792,8.9177,2,noise_floor
+Reference OMP,793,4.0521,2,noise_floor
+Reference OMP,794,3.8059,2,noise_floor
+Reference OMP,795,7.5093,2,noise_floor
+Reference OMP,796,4.8238,2,noise_floor
+Reference OMP,797,7.5816,2,noise_floor
+Reference OMP,798,10.2942,2,noise_floor
+Reference OMP,799,9.1007,2,noise_floor
+Reference OMP,800,6.4746,2,noise_floor
+Reference OMP,801,4.4671,2,noise_floor
+Reference OMP,802,7.4771,2,noise_floor
+Reference OMP,803,4.8947,2,noise_floor
+Reference OMP,804,6.8435,2,noise_floor
+Reference OMP,805,8.9097,2,noise_floor
+Reference OMP,806,6.1583,2,noise_floor
+Reference OMP,807,6.7785,2,noise_floor
+Reference OMP,808,4.1217,2,noise_floor
+Reference OMP,809,3.6929,2,noise_floor
+Reference OMP,810,5.8065,2,noise_floor
+Reference OMP,811,6.7781,2,noise_floor
+Reference OMP,812,8.3386,2,noise_floor
+Reference OMP,813,9.7161,2,noise_floor
+Reference OMP,814,8.0291,2,noise_floor
+Reference OMP,815,7.4665,2,noise_floor
+Reference OMP,816,3.7392,2,noise_floor
+Reference OMP,817,5.6779,2,noise_floor
+Reference OMP,818,5.7074,2,noise_floor
+Reference OMP,819,5.4043,2,noise_floor
+Reference OMP,820,10.3085,2,noise_floor
+Reference OMP,821,6.1787,2,noise_floor
+Reference OMP,822,10.5033,2,noise_floor
+Reference OMP,823,4.9084,2,noise_floor
+Reference OMP,824,3.9983,2,noise_floor
+Reference OMP,825,8.2957,2,noise_floor
+Reference OMP,826,4.2897,2,noise_floor
+Reference OMP,827,9.0195,2,noise_floor
+Reference OMP,828,6.9738,2,noise_floor
+Reference OMP,829,11.6692,2,noise_floor
+Reference OMP,830,5.4794,2,noise_floor
+Reference OMP,831,5.6708,2,noise_floor
+Reference OMP,832,6.8912,2,noise_floor
+Reference OMP,833,7.0374,2,noise_floor
+Reference OMP,834,10.4589,2,noise_floor
+Reference OMP,835,6.7207,2,noise_floor
+Reference OMP,836,7.9954,2,noise_floor
+Reference OMP,837,5.7921,2,noise_floor
+Reference OMP,838,5.9488,2,noise_floor
+Reference OMP,839,7.2628,2,noise_floor
+Reference OMP,840,5.7531,2,noise_floor
+Reference OMP,841,12.4438,2,noise_floor
+Reference OMP,842,7.9763,2,noise_floor
+Reference OMP,843,8.2775,2,noise_floor
+Reference OMP,844,4.5054,2,noise_floor
+Reference OMP,845,8.3919,2,noise_floor
+Reference OMP,846,5.5822,2,noise_floor
+Reference OMP,847,9.796,2,noise_floor
+Reference OMP,848,7.533,2,noise_floor
+Reference OMP,849,7.8469,2,noise_floor
+Reference OMP,850,5.6075,2,noise_floor
+Reference OMP,851,4.3003,2,noise_floor
+Reference OMP,852,7.5892,2,noise_floor
+Reference OMP,853,5.7099,2,noise_floor
+Reference OMP,854,7.8715,2,noise_floor
+Reference OMP,855,9.1498,2,noise_floor
+Reference OMP,856,11.1456,2,noise_floor
+Reference OMP,857,5.7618,2,noise_floor
+Reference OMP,858,3.6477,2,noise_floor
+Reference OMP,859,7.0112,2,noise_floor
+Reference OMP,860,5.1051,2,noise_floor
+Reference OMP,861,5.1135,2,noise_floor
+Reference OMP,862,9.8277,2,noise_floor
+Reference OMP,863,6.0394,2,noise_floor
+Reference OMP,864,8.6722,2,noise_floor
+Reference OMP,865,4.3623,2,noise_floor
+Reference OMP,866,7.1579,2,noise_floor
+Reference OMP,867,9.0075,2,noise_floor
+Reference OMP,868,7.5189,2,noise_floor
+Reference OMP,869,7.1915,2,noise_floor
+Reference OMP,870,3.619,2,noise_floor
+Reference OMP,871,3.8737,2,noise_floor
+Reference OMP,872,7.3897,2,noise_floor
+Reference OMP,873,4.1456,2,noise_floor
+Reference OMP,874,8.2591,2,noise_floor
+Reference OMP,875,8.5377,2,noise_floor
+Reference OMP,876,6.7828,2,noise_floor
+Reference OMP,877,6.4839,2,noise_floor
+Reference OMP,878,3.9932,2,noise_floor
+Reference OMP,879,3.5489,2,noise_floor
+Reference OMP,880,6.7839,2,noise_floor
+Reference OMP,881,5.9049,2,noise_floor
+Reference OMP,882,8.0254,2,noise_floor
+Reference OMP,883,8.3733,2,noise_floor
+Reference OMP,884,7.2227,2,noise_floor
+Reference OMP,885,6.8985,2,noise_floor
+Reference OMP,886,3.5304,2,noise_floor
+Reference OMP,887,3.4479,2,noise_floor
+Reference OMP,888,8.0535,2,noise_floor
+Reference OMP,889,4.8788,2,noise_floor
+Reference OMP,890,10.4739,2,noise_floor
+Reference OMP,891,7.5325,2,noise_floor
+Reference OMP,892,8.4506,2,noise_floor
+Reference OMP,893,5.1624,2,noise_floor
+Reference OMP,894,3.751,2,noise_floor
+Reference OMP,895,5.5122,2,noise_floor
+Reference OMP,896,6.2788,2,noise_floor
+Reference OMP,897,4.5194,2,noise_floor
+Reference OMP,898,11.8792,2,noise_floor
+Reference OMP,899,6.6676,2,noise_floor
+Reference OMP,900,9.0254,2,noise_floor
+Reference OMP,901,3.9947,2,noise_floor
+Reference OMP,902,3.6774,2,noise_floor
+Reference OMP,903,7.2681,2,noise_floor
+Reference OMP,904,4.5732,2,noise_floor
+Reference OMP,905,6.3139,2,noise_floor
+Reference OMP,906,10.6358,2,noise_floor
+Reference OMP,907,7.7798,2,noise_floor
+Reference OMP,908,6.5574,2,noise_floor
+Reference OMP,909,3.5614,2,noise_floor
+Reference OMP,910,3.4604,2,noise_floor
+Reference OMP,911,7.7179,2,noise_floor
+Reference OMP,912,5.4065,2,noise_floor
+Reference OMP,913,9.2206,2,noise_floor
+Reference OMP,914,7.0724,2,noise_floor
+Reference OMP,915,7.879,2,noise_floor
+Reference OMP,916,7.2936,2,noise_floor
+Reference OMP,917,3.7273,2,noise_floor
+Reference OMP,918,5.7524,2,noise_floor
+Reference OMP,919,6.5075,2,noise_floor
+Reference OMP,920,5.0361,2,noise_floor
+Reference OMP,921,11.7056,2,noise_floor
+Reference OMP,922,6.1674,2,noise_floor
+Reference OMP,923,8.8289,2,noise_floor
+Reference OMP,924,3.7799,2,noise_floor
+Reference OMP,925,3.7716,2,noise_floor
+Reference OMP,926,7.3365,2,noise_floor
+Reference OMP,927,4.3203,2,noise_floor
+Reference OMP,928,8.1615,2,noise_floor
+Reference OMP,929,9.0087,2,noise_floor
+Reference OMP,930,7.4229,2,noise_floor
+Reference OMP,931,11.1244,2,noise_floor
+Reference OMP,932,7.1257,2,noise_floor
+Reference OMP,933,9.276,2,noise_floor
+Reference OMP,934,11.6196,2,noise_floor
+Reference OMP,935,9.0345,2,noise_floor
+Reference OMP,936,12.3329,2,noise_floor
+Reference OMP,937,7.6426,2,noise_floor
+Reference OMP,938,8.1121,2,noise_floor
+Reference OMP,939,10.3801,2,noise_floor
+Reference OMP,940,10.4871,2,noise_floor
+Reference OMP,941,11.2356,2,noise_floor
+Reference OMP,942,4.6793,2,noise_floor
+Reference OMP,943,6.0015,2,noise_floor
+Reference OMP,944,5.6297,2,noise_floor
+Reference OMP,945,6.3889,2,noise_floor
+Reference OMP,946,9.0069,2,noise_floor
+Reference OMP,947,6.4451,2,noise_floor
+Reference OMP,948,8.3931,2,noise_floor
+Reference OMP,949,4.0759,2,noise_floor
+Reference OMP,950,3.9015,2,noise_floor
+Reference OMP,951,5.8598,2,noise_floor
+Reference OMP,952,6.6327,2,noise_floor
+Reference OMP,953,7.54,2,noise_floor
+Reference OMP,954,8.8913,2,noise_floor
+Reference OMP,955,7.2353,2,noise_floor
+Reference OMP,956,8.7544,2,noise_floor
+Reference OMP,957,3.847,2,noise_floor
+Reference OMP,958,3.5999,2,noise_floor
+Reference OMP,959,7.2919,2,noise_floor
+Reference OMP,960,4.2435,2,noise_floor
+Reference OMP,961,8.3884,2,noise_floor
+Reference OMP,962,8.6582,2,noise_floor
+Reference OMP,963,6.5032,2,noise_floor
+Reference OMP,964,7.2111,2,noise_floor
+Reference OMP,965,4.6799,2,noise_floor
+Reference OMP,966,6.9939,2,noise_floor
+Reference OMP,967,5.6585,2,noise_floor
+Reference OMP,968,7.3167,2,noise_floor
+Reference OMP,969,9.6936,2,noise_floor
+Reference OMP,970,7.0226,2,noise_floor
+Reference OMP,971,8.1767,2,noise_floor
+Reference OMP,972,4.2249,2,noise_floor
+Reference OMP,973,3.9035,2,noise_floor
+Reference OMP,974,7.289,2,noise_floor
+Reference OMP,975,5.1562,2,noise_floor
+Reference OMP,976,10.5805,2,noise_floor
+Reference OMP,977,7.7209,2,noise_floor
+Reference OMP,978,8.0266,2,noise_floor
+Reference OMP,979,5.88,2,noise_floor
+Reference OMP,980,3.7095,2,noise_floor
+Reference OMP,981,6.8137,2,noise_floor
+Reference OMP,982,5.1264,2,noise_floor
+Reference OMP,983,5.9415,2,noise_floor
+Reference OMP,984,9.8655,2,noise_floor
+Reference OMP,985,6.384,2,noise_floor
+Reference OMP,986,8.2598,2,noise_floor
+Reference OMP,987,3.7612,2,noise_floor
+Reference OMP,988,3.6303,2,noise_floor
+Reference OMP,989,7.2352,2,noise_floor
+Reference OMP,990,6.1352,2,noise_floor
+Reference OMP,991,6.0041,2,noise_floor
+Reference OMP,992,9.6296,2,noise_floor
+Reference OMP,993,7.9171,2,noise_floor
+Reference OMP,994,8.534,2,noise_floor
+Reference OMP,995,4.1459,2,noise_floor
+Reference OMP,996,5.9621,2,noise_floor
+Reference OMP,997,5.5584,2,noise_floor
+Reference OMP,998,5.992,2,noise_floor
+Reference OMP,999,9.8204,2,noise_floor
+Precomputed Gram OMP,0,1.7826,2,noise_floor
+Precomputed Gram OMP,1,1.3943,2,noise_floor
+Precomputed Gram OMP,2,1.4126,2,noise_floor
+Precomputed Gram OMP,3,2.592,2,noise_floor
+Precomputed Gram OMP,4,2.6936,2,noise_floor
+Precomputed Gram OMP,5,4.7011,2,noise_floor
+Precomputed Gram OMP,6,2.0674,2,noise_floor
+Precomputed Gram OMP,7,2.3487,2,noise_floor
+Precomputed Gram OMP,8,2.324,2,noise_floor
+Precomputed Gram OMP,9,1.5479,2,noise_floor
+Precomputed Gram OMP,10,2.1703,2,noise_floor
+Precomputed Gram OMP,11,3.04,2,noise_floor
+Precomputed Gram OMP,12,2.8582,2,noise_floor
+Precomputed Gram OMP,13,1.3952,2,noise_floor
+Precomputed Gram OMP,14,1.2509,2,noise_floor
+Precomputed Gram OMP,15,1.2253,2,noise_floor
+Precomputed Gram OMP,16,1.2346,2,noise_floor
+Precomputed Gram OMP,17,1.223,2,noise_floor
+Precomputed Gram OMP,18,1.2501,2,noise_floor
+Precomputed Gram OMP,19,1.3101,2,noise_floor
+Precomputed Gram OMP,20,1.2947,2,noise_floor
+Precomputed Gram OMP,21,1.3583,2,noise_floor
+Precomputed Gram OMP,22,2.5637,2,noise_floor
+Precomputed Gram OMP,23,3.4419,2,noise_floor
+Precomputed Gram OMP,24,1.7604,2,noise_floor
+Precomputed Gram OMP,25,1.4455,2,noise_floor
+Precomputed Gram OMP,26,1.4509,2,noise_floor
+Precomputed Gram OMP,27,1.5642,2,noise_floor
+Precomputed Gram OMP,28,2.8656,2,noise_floor
+Precomputed Gram OMP,29,3.1384,2,noise_floor
+Precomputed Gram OMP,30,4.1931,2,noise_floor
+Precomputed Gram OMP,31,2.1798,2,noise_floor
+Precomputed Gram OMP,32,2.0891,2,noise_floor
+Precomputed Gram OMP,33,2.609,2,noise_floor
+Precomputed Gram OMP,34,1.4877,2,noise_floor
+Precomputed Gram OMP,35,2.2027,2,noise_floor
+Precomputed Gram OMP,36,2.8257,2,noise_floor
+Precomputed Gram OMP,37,3.2567,2,noise_floor
+Precomputed Gram OMP,38,1.4977,2,noise_floor
+Precomputed Gram OMP,39,1.3624,2,noise_floor
+Precomputed Gram OMP,40,1.352,2,noise_floor
+Precomputed Gram OMP,41,1.3197,2,noise_floor
+Precomputed Gram OMP,42,1.589,2,noise_floor
+Precomputed Gram OMP,43,1.3749,2,noise_floor
+Precomputed Gram OMP,44,1.3053,2,noise_floor
+Precomputed Gram OMP,45,1.5135,2,noise_floor
+Precomputed Gram OMP,46,2.493,2,noise_floor
+Precomputed Gram OMP,47,2.8311,2,noise_floor
+Precomputed Gram OMP,48,1.473,2,noise_floor
+Precomputed Gram OMP,49,1.5063,2,noise_floor
+Precomputed Gram OMP,50,1.5007,2,noise_floor
+Precomputed Gram OMP,51,1.7827,2,noise_floor
+Precomputed Gram OMP,52,2.545,2,noise_floor
+Precomputed Gram OMP,53,2.3074,2,noise_floor
+Precomputed Gram OMP,54,3.5302,2,noise_floor
+Precomputed Gram OMP,55,3.6935,2,noise_floor
+Precomputed Gram OMP,56,2.4776,2,noise_floor
+Precomputed Gram OMP,57,2.3196,2,noise_floor
+Precomputed Gram OMP,58,2.5186,2,noise_floor
+Precomputed Gram OMP,59,2.09,2,noise_floor
+Precomputed Gram OMP,60,3.1338,2,noise_floor
+Precomputed Gram OMP,61,2.855,2,noise_floor
+Precomputed Gram OMP,62,1.4673,2,noise_floor
+Precomputed Gram OMP,63,1.436,2,noise_floor
+Precomputed Gram OMP,64,1.2525,2,noise_floor
+Precomputed Gram OMP,65,1.2801,2,noise_floor
+Precomputed Gram OMP,66,1.2672,2,noise_floor
+Precomputed Gram OMP,67,1.2537,2,noise_floor
+Precomputed Gram OMP,68,1.3411,2,noise_floor
+Precomputed Gram OMP,69,1.4985,2,noise_floor
+Precomputed Gram OMP,70,2.8528,2,noise_floor
+Precomputed Gram OMP,71,2.9905,2,noise_floor
+Precomputed Gram OMP,72,2.2096,2,noise_floor
+Precomputed Gram OMP,73,2.0081,2,noise_floor
+Precomputed Gram OMP,74,2.048,2,noise_floor
+Precomputed Gram OMP,75,1.9414,2,noise_floor
+Precomputed Gram OMP,76,3.7825,2,noise_floor
+Precomputed Gram OMP,77,3.2992,2,noise_floor
+Precomputed Gram OMP,78,4.0838,2,noise_floor
+Precomputed Gram OMP,79,2.1396,2,noise_floor
+Precomputed Gram OMP,80,2.0261,2,noise_floor
+Precomputed Gram OMP,81,2.5778,2,noise_floor
+Precomputed Gram OMP,82,1.9579,2,noise_floor
+Precomputed Gram OMP,83,4.9946,2,noise_floor
+Precomputed Gram OMP,84,1.9613,2,noise_floor
+Precomputed Gram OMP,85,1.2539,2,noise_floor
+Precomputed Gram OMP,86,1.3383,2,noise_floor
+Precomputed Gram OMP,87,1.2813,2,noise_floor
+Precomputed Gram OMP,88,1.2317,2,noise_floor
+Precomputed Gram OMP,89,1.2554,2,noise_floor
+Precomputed Gram OMP,90,1.2919,2,noise_floor
+Precomputed Gram OMP,91,1.3689,2,noise_floor
+Precomputed Gram OMP,92,2.4568,2,noise_floor
+Precomputed Gram OMP,93,3.0767,2,noise_floor
+Precomputed Gram OMP,94,1.5132,2,noise_floor
+Precomputed Gram OMP,95,1.4215,2,noise_floor
+Precomputed Gram OMP,96,1.4763,2,noise_floor
+Precomputed Gram OMP,97,1.514,2,noise_floor
+Precomputed Gram OMP,98,2.4028,2,noise_floor
+Precomputed Gram OMP,99,2.3368,2,noise_floor
+Precomputed Gram OMP,100,4.1262,2,noise_floor
+Precomputed Gram OMP,101,3.9063,2,noise_floor
+Precomputed Gram OMP,102,2.5623,2,noise_floor
+Precomputed Gram OMP,103,2.3422,2,noise_floor
+Precomputed Gram OMP,104,1.7453,2,noise_floor
+Precomputed Gram OMP,105,2.6552,2,noise_floor
+Precomputed Gram OMP,106,3.9538,2,noise_floor
+Precomputed Gram OMP,107,2.6821,2,noise_floor
+Precomputed Gram OMP,108,1.5862,2,noise_floor
+Precomputed Gram OMP,109,1.3978,2,noise_floor
+Precomputed Gram OMP,110,1.3011,2,noise_floor
+Precomputed Gram OMP,111,1.3065,2,noise_floor
+Precomputed Gram OMP,112,1.291,2,noise_floor
+Precomputed Gram OMP,113,1.5095,2,noise_floor
+Precomputed Gram OMP,114,3.1546,2,noise_floor
+Precomputed Gram OMP,115,4.1692,2,noise_floor
+Precomputed Gram OMP,116,2.0776,2,noise_floor
+Precomputed Gram OMP,117,1.5657,2,noise_floor
+Precomputed Gram OMP,118,1.4915,2,noise_floor
+Precomputed Gram OMP,119,1.4412,2,noise_floor
+Precomputed Gram OMP,120,3.8112,2,noise_floor
+Precomputed Gram OMP,121,3.6398,2,noise_floor
+Precomputed Gram OMP,122,3.4379,2,noise_floor
+Precomputed Gram OMP,123,1.8198,2,noise_floor
+Precomputed Gram OMP,124,2.0172,2,noise_floor
+Precomputed Gram OMP,125,3.0914,2,noise_floor
+Precomputed Gram OMP,126,1.9109,2,noise_floor
+Precomputed Gram OMP,127,2.534,2,noise_floor
+Precomputed Gram OMP,128,3.3356,2,noise_floor
+Precomputed Gram OMP,129,1.8981,2,noise_floor
+Precomputed Gram OMP,130,1.4098,2,noise_floor
+Precomputed Gram OMP,131,1.2853,2,noise_floor
+Precomputed Gram OMP,132,1.3784,2,noise_floor
+Precomputed Gram OMP,133,1.3025,2,noise_floor
+Precomputed Gram OMP,134,1.2733,2,noise_floor
+Precomputed Gram OMP,135,1.2676,2,noise_floor
+Precomputed Gram OMP,136,1.2584,2,noise_floor
+Precomputed Gram OMP,137,2.303,2,noise_floor
+Precomputed Gram OMP,138,2.887,2,noise_floor
+Precomputed Gram OMP,139,2.4792,2,noise_floor
+Precomputed Gram OMP,140,1.7853,2,noise_floor
+Precomputed Gram OMP,141,2.4319,2,noise_floor
+Precomputed Gram OMP,142,2.0931,2,noise_floor
+Precomputed Gram OMP,143,2.2788,2,noise_floor
+Precomputed Gram OMP,144,5.7778,2,noise_floor
+Precomputed Gram OMP,145,5.5058,2,noise_floor
+Precomputed Gram OMP,146,2.3824,2,noise_floor
+Precomputed Gram OMP,147,2.3808,2,noise_floor
+Precomputed Gram OMP,148,3.2633,2,noise_floor
+Precomputed Gram OMP,149,3.5331,2,noise_floor
+Precomputed Gram OMP,150,2.9828,2,noise_floor
+Precomputed Gram OMP,151,1.7478,2,noise_floor
+Precomputed Gram OMP,152,1.2629,2,noise_floor
+Precomputed Gram OMP,153,1.3634,2,noise_floor
+Precomputed Gram OMP,154,1.2802,2,noise_floor
+Precomputed Gram OMP,155,1.2818,2,noise_floor
+Precomputed Gram OMP,156,1.2782,2,noise_floor
+Precomputed Gram OMP,157,2.7909,2,noise_floor
+Precomputed Gram OMP,158,4.31,2,noise_floor
+Precomputed Gram OMP,159,1.4988,2,noise_floor
+Precomputed Gram OMP,160,1.4003,2,noise_floor
+Precomputed Gram OMP,161,1.4686,2,noise_floor
+Precomputed Gram OMP,162,3.1908,2,noise_floor
+Precomputed Gram OMP,163,1.5696,2,noise_floor
+Precomputed Gram OMP,164,3.6405,2,noise_floor
+Precomputed Gram OMP,165,4.371,2,noise_floor
+Precomputed Gram OMP,166,2.3919,2,noise_floor
+Precomputed Gram OMP,167,2.3952,2,noise_floor
+Precomputed Gram OMP,168,1.4648,2,noise_floor
+Precomputed Gram OMP,169,2.0369,2,noise_floor
+Precomputed Gram OMP,170,2.8957,2,noise_floor
+Precomputed Gram OMP,171,3.1721,2,noise_floor
+Precomputed Gram OMP,172,1.9509,2,noise_floor
+Precomputed Gram OMP,173,1.3014,2,noise_floor
+Precomputed Gram OMP,174,1.26,2,noise_floor
+Precomputed Gram OMP,175,1.2647,2,noise_floor
+Precomputed Gram OMP,176,1.2582,2,noise_floor
+Precomputed Gram OMP,177,1.2716,2,noise_floor
+Precomputed Gram OMP,178,1.2687,2,noise_floor
+Precomputed Gram OMP,179,1.4405,2,noise_floor
+Precomputed Gram OMP,180,2.2959,2,noise_floor
+Precomputed Gram OMP,181,2.8008,2,noise_floor
+Precomputed Gram OMP,182,2.7282,2,noise_floor
+Precomputed Gram OMP,183,1.4786,2,noise_floor
+Precomputed Gram OMP,184,1.4601,2,noise_floor
+Precomputed Gram OMP,185,1.4968,2,noise_floor
+Precomputed Gram OMP,186,2.9383,2,noise_floor
+Precomputed Gram OMP,187,2.2593,2,noise_floor
+Precomputed Gram OMP,188,3.3934,2,noise_floor
+Precomputed Gram OMP,189,3.8903,2,noise_floor
+Precomputed Gram OMP,190,2.263,2,noise_floor
+Precomputed Gram OMP,191,1.9859,2,noise_floor
+Precomputed Gram OMP,192,2.1401,2,noise_floor
+Precomputed Gram OMP,193,2.099,2,noise_floor
+Precomputed Gram OMP,194,2.4139,2,noise_floor
+Precomputed Gram OMP,195,2.655,2,noise_floor
+Precomputed Gram OMP,196,2.4926,2,noise_floor
+Precomputed Gram OMP,197,1.2538,2,noise_floor
+Precomputed Gram OMP,198,1.2821,2,noise_floor
+Precomputed Gram OMP,199,1.2675,2,noise_floor
+Precomputed Gram OMP,200,1.5119,2,noise_floor
+Precomputed Gram OMP,201,1.2961,2,noise_floor
+Precomputed Gram OMP,202,1.2747,2,noise_floor
+Precomputed Gram OMP,203,1.2648,2,noise_floor
+Precomputed Gram OMP,204,1.9089,2,noise_floor
+Precomputed Gram OMP,205,2.6849,2,noise_floor
+Precomputed Gram OMP,206,3.0804,2,noise_floor
+Precomputed Gram OMP,207,1.4926,2,noise_floor
+Precomputed Gram OMP,208,1.702,2,noise_floor
+Precomputed Gram OMP,209,1.5315,2,noise_floor
+Precomputed Gram OMP,210,1.7904,2,noise_floor
+Precomputed Gram OMP,211,2.8325,2,noise_floor
+Precomputed Gram OMP,212,3.3903,2,noise_floor
+Precomputed Gram OMP,213,3.8406,2,noise_floor
+Precomputed Gram OMP,214,1.9611,2,noise_floor
+Precomputed Gram OMP,215,2.1367,2,noise_floor
+Precomputed Gram OMP,216,2.3875,2,noise_floor
+Precomputed Gram OMP,217,1.9849,2,noise_floor
+Precomputed Gram OMP,218,2.2775,2,noise_floor
+Precomputed Gram OMP,219,3.0418,2,noise_floor
+Precomputed Gram OMP,220,2.6862,2,noise_floor
+Precomputed Gram OMP,221,1.3866,2,noise_floor
+Precomputed Gram OMP,222,1.2426,2,noise_floor
+Precomputed Gram OMP,223,1.2533,2,noise_floor
+Precomputed Gram OMP,224,1.2372,2,noise_floor
+Precomputed Gram OMP,225,1.2735,2,noise_floor
+Precomputed Gram OMP,226,1.2422,2,noise_floor
+Precomputed Gram OMP,227,1.3112,2,noise_floor
+Precomputed Gram OMP,228,1.5437,2,noise_floor
+Precomputed Gram OMP,229,2.4199,2,noise_floor
+Precomputed Gram OMP,230,3.48,2,noise_floor
+Precomputed Gram OMP,231,1.6038,2,noise_floor
+Precomputed Gram OMP,232,1.8792,2,noise_floor
+Precomputed Gram OMP,233,1.5846,2,noise_floor
+Precomputed Gram OMP,234,1.4749,2,noise_floor
+Precomputed Gram OMP,235,3.0271,2,noise_floor
+Precomputed Gram OMP,236,3.0572,2,noise_floor
+Precomputed Gram OMP,237,5.0075,2,noise_floor
+Precomputed Gram OMP,238,2.2464,2,noise_floor
+Precomputed Gram OMP,239,2.0731,2,noise_floor
+Precomputed Gram OMP,240,2.2798,2,noise_floor
+Precomputed Gram OMP,241,2.0766,2,noise_floor
+Precomputed Gram OMP,242,3.6561,2,noise_floor
+Precomputed Gram OMP,243,2.9168,2,noise_floor
+Precomputed Gram OMP,244,1.5929,2,noise_floor
+Precomputed Gram OMP,245,1.4722,2,noise_floor
+Precomputed Gram OMP,246,1.4476,2,noise_floor
+Precomputed Gram OMP,247,1.4184,2,noise_floor
+Precomputed Gram OMP,248,1.4137,2,noise_floor
+Precomputed Gram OMP,249,1.434,2,noise_floor
+Precomputed Gram OMP,250,1.573,2,noise_floor
+Precomputed Gram OMP,251,3.4885,2,noise_floor
+Precomputed Gram OMP,252,4.3517,2,noise_floor
+Precomputed Gram OMP,253,2.5593,2,noise_floor
+Precomputed Gram OMP,254,2.6345,2,noise_floor
+Precomputed Gram OMP,255,2.8479,2,noise_floor
+Precomputed Gram OMP,256,4.6953,2,noise_floor
+Precomputed Gram OMP,257,3.1287,2,noise_floor
+Precomputed Gram OMP,258,3.0794,2,noise_floor
+Precomputed Gram OMP,259,1.5062,2,noise_floor
+Precomputed Gram OMP,260,2.0891,2,noise_floor
+Precomputed Gram OMP,261,2.7544,2,noise_floor
+Precomputed Gram OMP,262,2.8037,2,noise_floor
+Precomputed Gram OMP,263,4.5078,2,noise_floor
+Precomputed Gram OMP,264,2.194,2,noise_floor
+Precomputed Gram OMP,265,1.4885,2,noise_floor
+Precomputed Gram OMP,266,1.4354,2,noise_floor
+Precomputed Gram OMP,267,1.2994,2,noise_floor
+Precomputed Gram OMP,268,1.255,2,noise_floor
+Precomputed Gram OMP,269,1.2768,2,noise_floor
+Precomputed Gram OMP,270,1.5332,2,noise_floor
+Precomputed Gram OMP,271,2.7059,2,noise_floor
+Precomputed Gram OMP,272,3.3109,2,noise_floor
+Precomputed Gram OMP,273,1.4568,2,noise_floor
+Precomputed Gram OMP,274,1.4703,2,noise_floor
+Precomputed Gram OMP,275,2.908,2,noise_floor
+Precomputed Gram OMP,276,2.3726,2,noise_floor
+Precomputed Gram OMP,277,1.4998,2,noise_floor
+Precomputed Gram OMP,278,3.6202,2,noise_floor
+Precomputed Gram OMP,279,3.9499,2,noise_floor
+Precomputed Gram OMP,280,2.6557,2,noise_floor
+Precomputed Gram OMP,281,2.9141,2,noise_floor
+Precomputed Gram OMP,282,1.5455,2,noise_floor
+Precomputed Gram OMP,283,2.3901,2,noise_floor
+Precomputed Gram OMP,284,3.5958,2,noise_floor
+Precomputed Gram OMP,285,2.6886,2,noise_floor
+Precomputed Gram OMP,286,1.6335,2,noise_floor
+Precomputed Gram OMP,287,1.4232,2,noise_floor
+Precomputed Gram OMP,288,1.2849,2,noise_floor
+Precomputed Gram OMP,289,1.3099,2,noise_floor
+Precomputed Gram OMP,290,1.3199,2,noise_floor
+Precomputed Gram OMP,291,1.2844,2,noise_floor
+Precomputed Gram OMP,292,1.311,2,noise_floor
+Precomputed Gram OMP,293,2.0892,2,noise_floor
+Precomputed Gram OMP,294,2.9348,2,noise_floor
+Precomputed Gram OMP,295,2.5329,2,noise_floor
+Precomputed Gram OMP,296,2.0645,2,noise_floor
+Precomputed Gram OMP,297,1.421,2,noise_floor
+Precomputed Gram OMP,298,1.5211,2,noise_floor
+Precomputed Gram OMP,299,1.4501,2,noise_floor
+Precomputed Gram OMP,300,2.3657,2,noise_floor
+Precomputed Gram OMP,301,3.2675,2,noise_floor
+Precomputed Gram OMP,302,4.85,2,noise_floor
+Precomputed Gram OMP,303,2.0809,2,noise_floor
+Precomputed Gram OMP,304,2.1425,2,noise_floor
+Precomputed Gram OMP,305,2.5444,2,noise_floor
+Precomputed Gram OMP,306,1.4226,2,noise_floor
+Precomputed Gram OMP,307,2.8552,2,noise_floor
+Precomputed Gram OMP,308,4.2516,2,noise_floor
+Precomputed Gram OMP,309,2.1655,2,noise_floor
+Precomputed Gram OMP,310,1.3007,2,noise_floor
+Precomputed Gram OMP,311,1.2743,2,noise_floor
+Precomputed Gram OMP,312,1.225,2,noise_floor
+Precomputed Gram OMP,313,1.2018,2,noise_floor
+Precomputed Gram OMP,314,1.2745,2,noise_floor
+Precomputed Gram OMP,315,1.2472,2,noise_floor
+Precomputed Gram OMP,316,1.4049,2,noise_floor
+Precomputed Gram OMP,317,2.4778,2,noise_floor
+Precomputed Gram OMP,318,3.1804,2,noise_floor
+Precomputed Gram OMP,319,1.5261,2,noise_floor
+Precomputed Gram OMP,320,1.461,2,noise_floor
+Precomputed Gram OMP,321,1.4781,2,noise_floor
+Precomputed Gram OMP,322,1.54,2,noise_floor
+Precomputed Gram OMP,323,2.428,2,noise_floor
+Precomputed Gram OMP,324,2.5338,2,noise_floor
+Precomputed Gram OMP,325,4.0529,2,noise_floor
+Precomputed Gram OMP,326,3.4576,2,noise_floor
+Precomputed Gram OMP,327,2.1803,2,noise_floor
+Precomputed Gram OMP,328,2.1769,2,noise_floor
+Precomputed Gram OMP,329,2.5772,2,noise_floor
+Precomputed Gram OMP,330,3.5279,2,noise_floor
+Precomputed Gram OMP,331,3.2625,2,noise_floor
+Precomputed Gram OMP,332,2.3864,2,noise_floor
+Precomputed Gram OMP,333,1.3501,2,noise_floor
+Precomputed Gram OMP,334,1.3331,2,noise_floor
+Precomputed Gram OMP,335,1.3298,2,noise_floor
+Precomputed Gram OMP,336,1.3779,2,noise_floor
+Precomputed Gram OMP,337,1.3112,2,noise_floor
+Precomputed Gram OMP,338,1.3214,2,noise_floor
+Precomputed Gram OMP,339,1.3304,2,noise_floor
+Precomputed Gram OMP,340,2.2788,2,noise_floor
+Precomputed Gram OMP,341,2.9646,2,noise_floor
+Precomputed Gram OMP,342,2.1173,2,noise_floor
+Precomputed Gram OMP,343,1.8215,2,noise_floor
+Precomputed Gram OMP,344,1.5498,2,noise_floor
+Precomputed Gram OMP,345,2.0094,2,noise_floor
+Precomputed Gram OMP,346,1.9311,2,noise_floor
+Precomputed Gram OMP,347,4.3472,2,noise_floor
+Precomputed Gram OMP,348,3.1185,2,noise_floor
+Precomputed Gram OMP,349,3.4849,2,noise_floor
+Precomputed Gram OMP,350,2.845,2,noise_floor
+Precomputed Gram OMP,351,2.332,2,noise_floor
+Precomputed Gram OMP,352,2.8823,2,noise_floor
+Precomputed Gram OMP,353,3.3808,2,noise_floor
+Precomputed Gram OMP,354,3.2849,2,noise_floor
+Precomputed Gram OMP,355,1.5401,2,noise_floor
+Precomputed Gram OMP,356,1.3812,2,noise_floor
+Precomputed Gram OMP,357,1.3062,2,noise_floor
+Precomputed Gram OMP,358,1.2593,2,noise_floor
+Precomputed Gram OMP,359,1.294,2,noise_floor
+Precomputed Gram OMP,360,1.3145,2,noise_floor
+Precomputed Gram OMP,361,1.2887,2,noise_floor
+Precomputed Gram OMP,362,2.1312,2,noise_floor
+Precomputed Gram OMP,363,3.2551,2,noise_floor
+Precomputed Gram OMP,364,2.2516,2,noise_floor
+Precomputed Gram OMP,365,1.6574,2,noise_floor
+Precomputed Gram OMP,366,1.9001,2,noise_floor
+Precomputed Gram OMP,367,1.6953,2,noise_floor
+Precomputed Gram OMP,368,2.7173,2,noise_floor
+Precomputed Gram OMP,369,3.3914,2,noise_floor
+Precomputed Gram OMP,370,5.7897,2,noise_floor
+Precomputed Gram OMP,371,2.9583,2,noise_floor
+Precomputed Gram OMP,372,3.6977,2,noise_floor
+Precomputed Gram OMP,373,3.1118,2,noise_floor
+Precomputed Gram OMP,374,4.702,2,noise_floor
+Precomputed Gram OMP,375,2.806,2,noise_floor
+Precomputed Gram OMP,376,1.6406,2,noise_floor
+Precomputed Gram OMP,377,1.3735,2,noise_floor
+Precomputed Gram OMP,378,1.2703,2,noise_floor
+Precomputed Gram OMP,379,1.7014,2,noise_floor
+Precomputed Gram OMP,380,1.3616,2,noise_floor
+Precomputed Gram OMP,381,2.2989,2,noise_floor
+Precomputed Gram OMP,382,3.7891,2,noise_floor
+Precomputed Gram OMP,383,2.1342,2,noise_floor
+Precomputed Gram OMP,384,2.4615,2,noise_floor
+Precomputed Gram OMP,385,2.0254,2,noise_floor
+Precomputed Gram OMP,386,2.1486,2,noise_floor
+Precomputed Gram OMP,387,2.0041,2,noise_floor
+Precomputed Gram OMP,388,4.2123,2,noise_floor
+Precomputed Gram OMP,389,3.899,2,noise_floor
+Precomputed Gram OMP,390,2.964,2,noise_floor
+Precomputed Gram OMP,391,2.0596,2,noise_floor
+Precomputed Gram OMP,392,2.3304,2,noise_floor
+Precomputed Gram OMP,393,4.1323,2,noise_floor
+Precomputed Gram OMP,394,4.0292,2,noise_floor
+Precomputed Gram OMP,395,3.2461,2,noise_floor
+Precomputed Gram OMP,396,2.0181,2,noise_floor
+Precomputed Gram OMP,397,1.4239,2,noise_floor
+Precomputed Gram OMP,398,1.7569,2,noise_floor
+Precomputed Gram OMP,399,1.5605,2,noise_floor
+Precomputed Gram OMP,400,2.8869,2,noise_floor
+Precomputed Gram OMP,401,3.7905,2,noise_floor
+Precomputed Gram OMP,402,2.1036,2,noise_floor
+Precomputed Gram OMP,403,2.2094,2,noise_floor
+Precomputed Gram OMP,404,2.0795,2,noise_floor
+Precomputed Gram OMP,405,3.1945,2,noise_floor
+Precomputed Gram OMP,406,4.0932,2,noise_floor
+Precomputed Gram OMP,407,4.0079,2,noise_floor
+Precomputed Gram OMP,408,2.1502,2,noise_floor
+Precomputed Gram OMP,409,2.3929,2,noise_floor
+Precomputed Gram OMP,410,2.4464,2,noise_floor
+Precomputed Gram OMP,411,1.6685,2,noise_floor
+Precomputed Gram OMP,412,3.2781,2,noise_floor
+Precomputed Gram OMP,413,4.4981,2,noise_floor
+Precomputed Gram OMP,414,1.5742,2,noise_floor
+Precomputed Gram OMP,415,1.9019,2,noise_floor
+Precomputed Gram OMP,416,1.9759,2,noise_floor
+Precomputed Gram OMP,417,1.4372,2,noise_floor
+Precomputed Gram OMP,418,1.3763,2,noise_floor
+Precomputed Gram OMP,419,1.3299,2,noise_floor
+Precomputed Gram OMP,420,2.3046,2,noise_floor
+Precomputed Gram OMP,421,3.2825,2,noise_floor
+Precomputed Gram OMP,422,2.0991,2,noise_floor
+Precomputed Gram OMP,423,1.6846,2,noise_floor
+Precomputed Gram OMP,424,1.8096,2,noise_floor
+Precomputed Gram OMP,425,1.585,2,noise_floor
+Precomputed Gram OMP,426,1.5562,2,noise_floor
+Precomputed Gram OMP,427,4.4146,2,noise_floor
+Precomputed Gram OMP,428,3.5542,2,noise_floor
+Precomputed Gram OMP,429,3.9994,2,noise_floor
+Precomputed Gram OMP,430,2.3899,2,noise_floor
+Precomputed Gram OMP,431,2.5114,2,noise_floor
+Precomputed Gram OMP,432,1.5406,2,noise_floor
+Precomputed Gram OMP,433,3.327,2,noise_floor
+Precomputed Gram OMP,434,4.9191,2,noise_floor
+Precomputed Gram OMP,435,1.5479,2,noise_floor
+Precomputed Gram OMP,436,1.4259,2,noise_floor
+Precomputed Gram OMP,437,1.3892,2,noise_floor
+Precomputed Gram OMP,438,1.3243,2,noise_floor
+Precomputed Gram OMP,439,1.3069,2,noise_floor
+Precomputed Gram OMP,440,1.3013,2,noise_floor
+Precomputed Gram OMP,441,2.4478,2,noise_floor
+Precomputed Gram OMP,442,3.6399,2,noise_floor
+Precomputed Gram OMP,443,2.3358,2,noise_floor
+Precomputed Gram OMP,444,1.5116,2,noise_floor
+Precomputed Gram OMP,445,1.5513,2,noise_floor
+Precomputed Gram OMP,446,1.5242,2,noise_floor
+Precomputed Gram OMP,447,3.1054,2,noise_floor
+Precomputed Gram OMP,448,2.1617,2,noise_floor
+Precomputed Gram OMP,449,4.6517,2,noise_floor
+Precomputed Gram OMP,450,2.5747,2,noise_floor
+Precomputed Gram OMP,451,2.125,2,noise_floor
+Precomputed Gram OMP,452,2.6961,2,noise_floor
+Precomputed Gram OMP,453,1.4648,2,noise_floor
+Precomputed Gram OMP,454,2.0665,2,noise_floor
+Precomputed Gram OMP,455,3.5471,2,noise_floor
+Precomputed Gram OMP,456,3.0591,2,noise_floor
+Precomputed Gram OMP,457,1.4189,2,noise_floor
+Precomputed Gram OMP,458,1.3245,2,noise_floor
+Precomputed Gram OMP,459,1.3351,2,noise_floor
+Precomputed Gram OMP,460,1.3398,2,noise_floor
+Precomputed Gram OMP,461,1.3308,2,noise_floor
+Precomputed Gram OMP,462,1.3269,2,noise_floor
+Precomputed Gram OMP,463,1.3431,2,noise_floor
+Precomputed Gram OMP,464,2.3324,2,noise_floor
+Precomputed Gram OMP,465,3.4743,2,noise_floor
+Precomputed Gram OMP,466,2.262,2,noise_floor
+Precomputed Gram OMP,467,2.3842,2,noise_floor
+Precomputed Gram OMP,468,2.2393,2,noise_floor
+Precomputed Gram OMP,469,2.6833,2,noise_floor
+Precomputed Gram OMP,470,2.3907,2,noise_floor
+Precomputed Gram OMP,471,4.8315,2,noise_floor
+Precomputed Gram OMP,472,2.8314,2,noise_floor
+Precomputed Gram OMP,473,1.8152,2,noise_floor
+Precomputed Gram OMP,474,3.2597,2,noise_floor
+Precomputed Gram OMP,475,2.8887,2,noise_floor
+Precomputed Gram OMP,476,3.2653,2,noise_floor
+Precomputed Gram OMP,477,4.4321,2,noise_floor
+Precomputed Gram OMP,478,2.6569,2,noise_floor
+Precomputed Gram OMP,479,2.1844,2,noise_floor
+Precomputed Gram OMP,480,1.7931,2,noise_floor
+Precomputed Gram OMP,481,1.6794,2,noise_floor
+Precomputed Gram OMP,482,1.6232,2,noise_floor
+Precomputed Gram OMP,483,2.6553,2,noise_floor
+Precomputed Gram OMP,484,3.7466,2,noise_floor
+Precomputed Gram OMP,485,1.6434,2,noise_floor
+Precomputed Gram OMP,486,1.5519,2,noise_floor
+Precomputed Gram OMP,487,1.7125,2,noise_floor
+Precomputed Gram OMP,488,1.6167,2,noise_floor
+Precomputed Gram OMP,489,2.428,2,noise_floor
+Precomputed Gram OMP,490,4.2151,2,noise_floor
+Precomputed Gram OMP,491,4.0087,2,noise_floor
+Precomputed Gram OMP,492,1.9987,2,noise_floor
+Precomputed Gram OMP,493,2.505,2,noise_floor
+Precomputed Gram OMP,494,2.6553,2,noise_floor
+Precomputed Gram OMP,495,1.6409,2,noise_floor
+Precomputed Gram OMP,496,2.9574,2,noise_floor
+Precomputed Gram OMP,497,2.9802,2,noise_floor
+Precomputed Gram OMP,498,2.6165,2,noise_floor
+Precomputed Gram OMP,499,1.403,2,noise_floor
+Precomputed Gram OMP,500,1.3123,2,noise_floor
+Precomputed Gram OMP,501,1.2856,2,noise_floor
+Precomputed Gram OMP,502,1.3697,2,noise_floor
+Precomputed Gram OMP,503,1.3509,2,noise_floor
+Precomputed Gram OMP,504,1.3536,2,noise_floor
+Precomputed Gram OMP,505,1.8751,2,noise_floor
+Precomputed Gram OMP,506,2.542,2,noise_floor
+Precomputed Gram OMP,507,3.3045,2,noise_floor
+Precomputed Gram OMP,508,1.5646,2,noise_floor
+Precomputed Gram OMP,509,1.5662,2,noise_floor
+Precomputed Gram OMP,510,1.6952,2,noise_floor
+Precomputed Gram OMP,511,1.5563,2,noise_floor
+Precomputed Gram OMP,512,2.9774,2,noise_floor
+Precomputed Gram OMP,513,3.6609,2,noise_floor
+Precomputed Gram OMP,514,4.6118,2,noise_floor
+Precomputed Gram OMP,515,2.1659,2,noise_floor
+Precomputed Gram OMP,516,2.0229,2,noise_floor
+Precomputed Gram OMP,517,2.1099,2,noise_floor
+Precomputed Gram OMP,518,1.9488,2,noise_floor
+Precomputed Gram OMP,519,2.7238,2,noise_floor
+Precomputed Gram OMP,520,3.839,2,noise_floor
+Precomputed Gram OMP,521,1.5104,2,noise_floor
+Precomputed Gram OMP,522,1.3117,2,noise_floor
+Precomputed Gram OMP,523,1.2238,2,noise_floor
+Precomputed Gram OMP,524,1.2111,2,noise_floor
+Precomputed Gram OMP,525,1.1868,2,noise_floor
+Precomputed Gram OMP,526,1.2145,2,noise_floor
+Precomputed Gram OMP,527,1.2351,2,noise_floor
+Precomputed Gram OMP,528,1.2155,2,noise_floor
+Precomputed Gram OMP,529,2.4719,2,noise_floor
+Precomputed Gram OMP,530,3.8255,2,noise_floor
+Precomputed Gram OMP,531,2.0945,2,noise_floor
+Precomputed Gram OMP,532,1.4033,2,noise_floor
+Precomputed Gram OMP,533,1.4082,2,noise_floor
+Precomputed Gram OMP,534,1.4879,2,noise_floor
+Precomputed Gram OMP,535,2.8693,2,noise_floor
+Precomputed Gram OMP,536,4.0843,2,noise_floor
+Precomputed Gram OMP,537,5.4755,2,noise_floor
+Precomputed Gram OMP,538,2.202,2,noise_floor
+Precomputed Gram OMP,539,1.9981,2,noise_floor
+Precomputed Gram OMP,540,2.0709,2,noise_floor
+Precomputed Gram OMP,541,2.1609,2,noise_floor
+Precomputed Gram OMP,542,3.6081,2,noise_floor
+Precomputed Gram OMP,543,3.4224,2,noise_floor
+Precomputed Gram OMP,544,1.4595,2,noise_floor
+Precomputed Gram OMP,545,1.2768,2,noise_floor
+Precomputed Gram OMP,546,1.2199,2,noise_floor
+Precomputed Gram OMP,547,1.2578,2,noise_floor
+Precomputed Gram OMP,548,1.2375,2,noise_floor
+Precomputed Gram OMP,549,1.5551,2,noise_floor
+Precomputed Gram OMP,550,1.357,2,noise_floor
+Precomputed Gram OMP,551,2.0496,2,noise_floor
+Precomputed Gram OMP,552,2.4916,2,noise_floor
+Precomputed Gram OMP,553,2.7963,2,noise_floor
+Precomputed Gram OMP,554,1.4588,2,noise_floor
+Precomputed Gram OMP,555,1.5288,2,noise_floor
+Precomputed Gram OMP,556,1.564,2,noise_floor
+Precomputed Gram OMP,557,1.6398,2,noise_floor
+Precomputed Gram OMP,558,3.2812,2,noise_floor
+Precomputed Gram OMP,559,3.2566,2,noise_floor
+Precomputed Gram OMP,560,4.261,2,noise_floor
+Precomputed Gram OMP,561,1.969,2,noise_floor
+Precomputed Gram OMP,562,2.596,2,noise_floor
+Precomputed Gram OMP,563,3.2777,2,noise_floor
+Precomputed Gram OMP,564,2.4013,2,noise_floor
+Precomputed Gram OMP,565,3.1817,2,noise_floor
+Precomputed Gram OMP,566,2.834,2,noise_floor
+Precomputed Gram OMP,567,1.4395,2,noise_floor
+Precomputed Gram OMP,568,1.4194,2,noise_floor
+Precomputed Gram OMP,569,1.3107,2,noise_floor
+Precomputed Gram OMP,570,1.2204,2,noise_floor
+Precomputed Gram OMP,571,1.1912,2,noise_floor
+Precomputed Gram OMP,572,1.1802,2,noise_floor
+Precomputed Gram OMP,573,1.2369,2,noise_floor
+Precomputed Gram OMP,574,1.4129,2,noise_floor
+Precomputed Gram OMP,575,2.5883,2,noise_floor
+Precomputed Gram OMP,576,2.9348,2,noise_floor
+Precomputed Gram OMP,577,1.774,2,noise_floor
+Precomputed Gram OMP,578,2.1079,2,noise_floor
+Precomputed Gram OMP,579,1.9614,2,noise_floor
+Precomputed Gram OMP,580,2.7158,2,noise_floor
+Precomputed Gram OMP,581,3.4987,2,noise_floor
+Precomputed Gram OMP,582,6.2549,2,noise_floor
+Precomputed Gram OMP,583,3.3045,2,noise_floor
+Precomputed Gram OMP,584,2.6462,2,noise_floor
+Precomputed Gram OMP,585,2.9796,2,noise_floor
+Precomputed Gram OMP,586,3.2062,2,noise_floor
+Precomputed Gram OMP,587,4.3328,2,noise_floor
+Precomputed Gram OMP,588,1.9678,2,noise_floor
+Precomputed Gram OMP,589,2.0124,2,noise_floor
+Precomputed Gram OMP,590,1.3999,2,noise_floor
+Precomputed Gram OMP,591,1.3399,2,noise_floor
+Precomputed Gram OMP,592,1.3203,2,noise_floor
+Precomputed Gram OMP,593,1.3149,2,noise_floor
+Precomputed Gram OMP,594,3.3413,2,noise_floor
+Precomputed Gram OMP,595,2.9481,2,noise_floor
+Precomputed Gram OMP,596,1.5455,2,noise_floor
+Precomputed Gram OMP,597,1.5611,2,noise_floor
+Precomputed Gram OMP,598,2.4423,2,noise_floor
+Precomputed Gram OMP,599,2.1419,2,noise_floor
+Precomputed Gram OMP,600,1.5566,2,noise_floor
+Precomputed Gram OMP,601,2.2741,2,noise_floor
+Precomputed Gram OMP,602,4.0055,2,noise_floor
+Precomputed Gram OMP,603,3.4373,2,noise_floor
+Precomputed Gram OMP,604,2.5894,2,noise_floor
+Precomputed Gram OMP,605,2.6267,2,noise_floor
+Precomputed Gram OMP,606,2.2125,2,noise_floor
+Precomputed Gram OMP,607,2.8867,2,noise_floor
+Precomputed Gram OMP,608,3.7919,2,noise_floor
+Precomputed Gram OMP,609,1.484,2,noise_floor
+Precomputed Gram OMP,610,1.2655,2,noise_floor
+Precomputed Gram OMP,611,1.2971,2,noise_floor
+Precomputed Gram OMP,612,1.246,2,noise_floor
+Precomputed Gram OMP,613,1.2456,2,noise_floor
+Precomputed Gram OMP,614,1.3307,2,noise_floor
+Precomputed Gram OMP,615,1.7194,2,noise_floor
+Precomputed Gram OMP,616,2.0607,2,noise_floor
+Precomputed Gram OMP,617,3.3993,2,noise_floor
+Precomputed Gram OMP,618,1.8682,2,noise_floor
+Precomputed Gram OMP,619,2.2892,2,noise_floor
+Precomputed Gram OMP,620,2.0002,2,noise_floor
+Precomputed Gram OMP,621,2.0442,2,noise_floor
+Precomputed Gram OMP,622,2.3332,2,noise_floor
+Precomputed Gram OMP,623,2.3298,2,noise_floor
+Precomputed Gram OMP,624,5.294,2,noise_floor
+Precomputed Gram OMP,625,2.5049,2,noise_floor
+Precomputed Gram OMP,626,2.6114,2,noise_floor
+Precomputed Gram OMP,627,2.5585,2,noise_floor
+Precomputed Gram OMP,628,2.5659,2,noise_floor
+Precomputed Gram OMP,629,2.2944,2,noise_floor
+Precomputed Gram OMP,630,4.7676,2,noise_floor
+Precomputed Gram OMP,631,2.41,2,noise_floor
+Precomputed Gram OMP,632,2.1076,2,noise_floor
+Precomputed Gram OMP,633,1.4209,2,noise_floor
+Precomputed Gram OMP,634,1.2734,2,noise_floor
+Precomputed Gram OMP,635,1.2292,2,noise_floor
+Precomputed Gram OMP,636,1.2042,2,noise_floor
+Precomputed Gram OMP,637,2.3093,2,noise_floor
+Precomputed Gram OMP,638,3.3632,2,noise_floor
+Precomputed Gram OMP,639,1.7647,2,noise_floor
+Precomputed Gram OMP,640,1.5302,2,noise_floor
+Precomputed Gram OMP,641,2.5521,2,noise_floor
+Precomputed Gram OMP,642,2.4697,2,noise_floor
+Precomputed Gram OMP,643,1.5483,2,noise_floor
+Precomputed Gram OMP,644,1.6149,2,noise_floor
+Precomputed Gram OMP,645,3.2925,2,noise_floor
+Precomputed Gram OMP,646,3.8368,2,noise_floor
+Precomputed Gram OMP,647,2.1931,2,noise_floor
+Precomputed Gram OMP,648,2.3813,2,noise_floor
+Precomputed Gram OMP,649,1.6421,2,noise_floor
+Precomputed Gram OMP,650,1.9327,2,noise_floor
+Precomputed Gram OMP,651,1.671,2,noise_floor
+Precomputed Gram OMP,652,2.9266,2,noise_floor
+Precomputed Gram OMP,653,3.9151,2,noise_floor
+Precomputed Gram OMP,654,1.6438,2,noise_floor
+Precomputed Gram OMP,655,1.5234,2,noise_floor
+Precomputed Gram OMP,656,1.5629,2,noise_floor
+Precomputed Gram OMP,657,1.5769,2,noise_floor
+Precomputed Gram OMP,658,3.1336,2,noise_floor
+Precomputed Gram OMP,659,3.2947,2,noise_floor
+Precomputed Gram OMP,660,3.8683,2,noise_floor
+Precomputed Gram OMP,661,1.6784,2,noise_floor
+Precomputed Gram OMP,662,2.0425,2,noise_floor
+Precomputed Gram OMP,663,2.5531,2,noise_floor
+Precomputed Gram OMP,664,1.4067,2,noise_floor
+Precomputed Gram OMP,665,2.1797,2,noise_floor
+Precomputed Gram OMP,666,3.5724,2,noise_floor
+Precomputed Gram OMP,667,2.6255,2,noise_floor
+Precomputed Gram OMP,668,1.3699,2,noise_floor
+Precomputed Gram OMP,669,1.3074,2,noise_floor
+Precomputed Gram OMP,670,1.3619,2,noise_floor
+Precomputed Gram OMP,671,1.334,2,noise_floor
+Precomputed Gram OMP,672,1.4426,2,noise_floor
+Precomputed Gram OMP,673,1.3656,2,noise_floor
+Precomputed Gram OMP,674,1.3377,2,noise_floor
+Precomputed Gram OMP,675,2.4464,2,noise_floor
+Precomputed Gram OMP,676,2.811,2,noise_floor
+Precomputed Gram OMP,677,2.7761,2,noise_floor
+Precomputed Gram OMP,678,1.4857,2,noise_floor
+Precomputed Gram OMP,679,1.5915,2,noise_floor
+Precomputed Gram OMP,680,1.4956,2,noise_floor
+Precomputed Gram OMP,681,2.8058,2,noise_floor
+Precomputed Gram OMP,682,3.1773,2,noise_floor
+Precomputed Gram OMP,683,4.0663,2,noise_floor
+Precomputed Gram OMP,684,2.7185,2,noise_floor
+Precomputed Gram OMP,685,2.9186,2,noise_floor
+Precomputed Gram OMP,686,3.5145,2,noise_floor
+Precomputed Gram OMP,687,2.7747,2,noise_floor
+Precomputed Gram OMP,688,5.7051,2,noise_floor
+Precomputed Gram OMP,689,2.1708,2,noise_floor
+Precomputed Gram OMP,690,1.4779,2,noise_floor
+Precomputed Gram OMP,691,1.3936,2,noise_floor
+Precomputed Gram OMP,692,1.4013,2,noise_floor
+Precomputed Gram OMP,693,1.3731,2,noise_floor
+Precomputed Gram OMP,694,1.3328,2,noise_floor
+Precomputed Gram OMP,695,1.403,2,noise_floor
+Precomputed Gram OMP,696,2.4835,2,noise_floor
+Precomputed Gram OMP,697,2.8676,2,noise_floor
+Precomputed Gram OMP,698,2.07,2,noise_floor
+Precomputed Gram OMP,699,1.832,2,noise_floor
+Precomputed Gram OMP,700,1.6364,2,noise_floor
+Precomputed Gram OMP,701,1.7271,2,noise_floor
+Precomputed Gram OMP,702,2.9752,2,noise_floor
+Precomputed Gram OMP,703,2.6996,2,noise_floor
+Precomputed Gram OMP,704,4.9669,2,noise_floor
+Precomputed Gram OMP,705,1.6934,2,noise_floor
+Precomputed Gram OMP,706,2.1846,2,noise_floor
+Precomputed Gram OMP,707,2.3407,2,noise_floor
+Precomputed Gram OMP,708,1.4195,2,noise_floor
+Precomputed Gram OMP,709,2.0511,2,noise_floor
+Precomputed Gram OMP,710,2.8584,2,noise_floor
+Precomputed Gram OMP,711,2.7589,2,noise_floor
+Precomputed Gram OMP,712,1.3967,2,noise_floor
+Precomputed Gram OMP,713,1.5041,2,noise_floor
+Precomputed Gram OMP,714,1.4615,2,noise_floor
+Precomputed Gram OMP,715,1.334,2,noise_floor
+Precomputed Gram OMP,716,1.2544,2,noise_floor
+Precomputed Gram OMP,717,1.242,2,noise_floor
+Precomputed Gram OMP,718,1.2257,2,noise_floor
+Precomputed Gram OMP,719,1.3401,2,noise_floor
+Precomputed Gram OMP,720,2.2216,2,noise_floor
+Precomputed Gram OMP,721,3.3005,2,noise_floor
+Precomputed Gram OMP,722,2.1504,2,noise_floor
+Precomputed Gram OMP,723,1.5482,2,noise_floor
+Precomputed Gram OMP,724,1.4841,2,noise_floor
+Precomputed Gram OMP,725,1.4806,2,noise_floor
+Precomputed Gram OMP,726,2.4178,2,noise_floor
+Precomputed Gram OMP,727,2.1611,2,noise_floor
+Precomputed Gram OMP,728,3.4982,2,noise_floor
+Precomputed Gram OMP,729,4.7312,2,noise_floor
+Precomputed Gram OMP,730,2.3507,2,noise_floor
+Precomputed Gram OMP,731,2.2056,2,noise_floor
+Precomputed Gram OMP,732,1.9166,2,noise_floor
+Precomputed Gram OMP,733,2.176,2,noise_floor
+Precomputed Gram OMP,734,2.8224,2,noise_floor
+Precomputed Gram OMP,735,3.6419,2,noise_floor
+Precomputed Gram OMP,736,1.6725,2,noise_floor
+Precomputed Gram OMP,737,1.3537,2,noise_floor
+Precomputed Gram OMP,738,1.2907,2,noise_floor
+Precomputed Gram OMP,739,1.2745,2,noise_floor
+Precomputed Gram OMP,740,1.2873,2,noise_floor
+Precomputed Gram OMP,741,1.3049,2,noise_floor
+Precomputed Gram OMP,742,1.32,2,noise_floor
+Precomputed Gram OMP,743,1.9411,2,noise_floor
+Precomputed Gram OMP,744,3.2855,2,noise_floor
+Precomputed Gram OMP,745,2.5541,2,noise_floor
+Precomputed Gram OMP,746,1.9123,2,noise_floor
+Precomputed Gram OMP,747,1.9816,2,noise_floor
+Precomputed Gram OMP,748,1.9814,2,noise_floor
+Precomputed Gram OMP,749,1.9667,2,noise_floor
+Precomputed Gram OMP,750,2.3097,2,noise_floor
+Precomputed Gram OMP,751,6.4512,2,noise_floor
+Precomputed Gram OMP,752,3.4095,2,noise_floor
+Precomputed Gram OMP,753,1.9553,2,noise_floor
+Precomputed Gram OMP,754,2.1659,2,noise_floor
+Precomputed Gram OMP,755,3.2452,2,noise_floor
+Precomputed Gram OMP,756,2.4543,2,noise_floor
+Precomputed Gram OMP,757,4.3382,2,noise_floor
+Precomputed Gram OMP,758,2.5634,2,noise_floor
+Precomputed Gram OMP,759,1.4467,2,noise_floor
+Precomputed Gram OMP,760,1.349,2,noise_floor
+Precomputed Gram OMP,761,1.3394,2,noise_floor
+Precomputed Gram OMP,762,1.5786,2,noise_floor
+Precomputed Gram OMP,763,2.8186,2,noise_floor
+Precomputed Gram OMP,764,4.9016,2,noise_floor
+Precomputed Gram OMP,765,1.7407,2,noise_floor
+Precomputed Gram OMP,766,1.6014,2,noise_floor
+Precomputed Gram OMP,767,3.8089,2,noise_floor
+Precomputed Gram OMP,768,1.6997,2,noise_floor
+Precomputed Gram OMP,769,3.7208,2,noise_floor
+Precomputed Gram OMP,770,4.3545,2,noise_floor
+Precomputed Gram OMP,771,2.3698,2,noise_floor
+Precomputed Gram OMP,772,2.8164,2,noise_floor
+Precomputed Gram OMP,773,1.6786,2,noise_floor
+Precomputed Gram OMP,774,2.0905,2,noise_floor
+Precomputed Gram OMP,775,3.0645,2,noise_floor
+Precomputed Gram OMP,776,3.6808,2,noise_floor
+Precomputed Gram OMP,777,1.5519,2,noise_floor
+Precomputed Gram OMP,778,1.3256,2,noise_floor
+Precomputed Gram OMP,779,1.5774,2,noise_floor
+Precomputed Gram OMP,780,1.3857,2,noise_floor
+Precomputed Gram OMP,781,1.3459,2,noise_floor
+Precomputed Gram OMP,782,1.2925,2,noise_floor
+Precomputed Gram OMP,783,1.2835,2,noise_floor
+Precomputed Gram OMP,784,2.2467,2,noise_floor
+Precomputed Gram OMP,785,3.4744,2,noise_floor
+Precomputed Gram OMP,786,2.2663,2,noise_floor
+Precomputed Gram OMP,787,1.5418,2,noise_floor
+Precomputed Gram OMP,788,2.117,2,noise_floor
+Precomputed Gram OMP,789,1.5988,2,noise_floor
+Precomputed Gram OMP,790,2.4967,2,noise_floor
+Precomputed Gram OMP,791,3.2399,2,noise_floor
+Precomputed Gram OMP,792,5.5395,2,noise_floor
+Precomputed Gram OMP,793,2.3601,2,noise_floor
+Precomputed Gram OMP,794,2.3373,2,noise_floor
+Precomputed Gram OMP,795,2.037,2,noise_floor
+Precomputed Gram OMP,796,3.9723,2,noise_floor
+Precomputed Gram OMP,797,4.4121,2,noise_floor
+Precomputed Gram OMP,798,1.9968,2,noise_floor
+Precomputed Gram OMP,799,1.3653,2,noise_floor
+Precomputed Gram OMP,800,1.2935,2,noise_floor
+Precomputed Gram OMP,801,1.2543,2,noise_floor
+Precomputed Gram OMP,802,1.3458,2,noise_floor
+Precomputed Gram OMP,803,1.2991,2,noise_floor
+Precomputed Gram OMP,804,1.2962,2,noise_floor
+Precomputed Gram OMP,805,1.5532,2,noise_floor
+Precomputed Gram OMP,806,2.5247,2,noise_floor
+Precomputed Gram OMP,807,3.7462,2,noise_floor
+Precomputed Gram OMP,808,1.5871,2,noise_floor
+Precomputed Gram OMP,809,1.5479,2,noise_floor
+Precomputed Gram OMP,810,1.7098,2,noise_floor
+Precomputed Gram OMP,811,1.5645,2,noise_floor
+Precomputed Gram OMP,812,3.7707,2,noise_floor
+Precomputed Gram OMP,813,3.7531,2,noise_floor
+Precomputed Gram OMP,814,3.304,2,noise_floor
+Precomputed Gram OMP,815,1.6083,2,noise_floor
+Precomputed Gram OMP,816,2.1271,2,noise_floor
+Precomputed Gram OMP,817,2.8333,2,noise_floor
+Precomputed Gram OMP,818,1.5096,2,noise_floor
+Precomputed Gram OMP,819,3.2741,2,noise_floor
+Precomputed Gram OMP,820,4.2545,2,noise_floor
+Precomputed Gram OMP,821,2.3844,2,noise_floor
+Precomputed Gram OMP,822,1.4963,2,noise_floor
+Precomputed Gram OMP,823,1.3865,2,noise_floor
+Precomputed Gram OMP,824,1.3822,2,noise_floor
+Precomputed Gram OMP,825,1.3779,2,noise_floor
+Precomputed Gram OMP,826,1.5693,2,noise_floor
+Precomputed Gram OMP,827,2.3489,2,noise_floor
+Precomputed Gram OMP,828,2.9757,2,noise_floor
+Precomputed Gram OMP,829,2.5995,2,noise_floor
+Precomputed Gram OMP,830,1.5597,2,noise_floor
+Precomputed Gram OMP,831,1.6163,2,noise_floor
+Precomputed Gram OMP,832,1.5749,2,noise_floor
+Precomputed Gram OMP,833,3.8362,2,noise_floor
+Precomputed Gram OMP,834,3.9332,2,noise_floor
+Precomputed Gram OMP,835,4.6231,2,noise_floor
+Precomputed Gram OMP,836,2.2969,2,noise_floor
+Precomputed Gram OMP,837,2.133,2,noise_floor
+Precomputed Gram OMP,838,2.4231,2,noise_floor
+Precomputed Gram OMP,839,2.3004,2,noise_floor
+Precomputed Gram OMP,840,3.4254,2,noise_floor
+Precomputed Gram OMP,841,3.1909,2,noise_floor
+Precomputed Gram OMP,842,1.3921,2,noise_floor
+Precomputed Gram OMP,843,1.3388,2,noise_floor
+Precomputed Gram OMP,844,1.5454,2,noise_floor
+Precomputed Gram OMP,845,1.5679,2,noise_floor
+Precomputed Gram OMP,846,1.395,2,noise_floor
+Precomputed Gram OMP,847,1.3221,2,noise_floor
+Precomputed Gram OMP,848,1.3969,2,noise_floor
+Precomputed Gram OMP,849,2.4015,2,noise_floor
+Precomputed Gram OMP,850,3.4753,2,noise_floor
+Precomputed Gram OMP,851,1.5192,2,noise_floor
+Precomputed Gram OMP,852,1.8738,2,noise_floor
+Precomputed Gram OMP,853,1.6933,2,noise_floor
+Precomputed Gram OMP,854,1.5903,2,noise_floor
+Precomputed Gram OMP,855,3.1997,2,noise_floor
+Precomputed Gram OMP,856,2.863,2,noise_floor
+Precomputed Gram OMP,857,5.3971,2,noise_floor
+Precomputed Gram OMP,858,2.3081,2,noise_floor
+Precomputed Gram OMP,859,2.4181,2,noise_floor
+Precomputed Gram OMP,860,2.6322,2,noise_floor
+Precomputed Gram OMP,861,2.2905,2,noise_floor
+Precomputed Gram OMP,862,3.6881,2,noise_floor
+Precomputed Gram OMP,863,3.4164,2,noise_floor
+Precomputed Gram OMP,864,1.4289,2,noise_floor
+Precomputed Gram OMP,865,1.3006,2,noise_floor
+Precomputed Gram OMP,866,1.2774,2,noise_floor
+Precomputed Gram OMP,867,1.3552,2,noise_floor
+Precomputed Gram OMP,868,1.263,2,noise_floor
+Precomputed Gram OMP,869,1.2574,2,noise_floor
+Precomputed Gram OMP,870,1.5152,2,noise_floor
+Precomputed Gram OMP,871,3.0853,2,noise_floor
+Precomputed Gram OMP,872,3.1281,2,noise_floor
+Precomputed Gram OMP,873,1.5254,2,noise_floor
+Precomputed Gram OMP,874,1.4854,2,noise_floor
+Precomputed Gram OMP,875,1.7621,2,noise_floor
+Precomputed Gram OMP,876,1.5302,2,noise_floor
+Precomputed Gram OMP,877,3.2368,2,noise_floor
+Precomputed Gram OMP,878,3.4454,2,noise_floor
+Precomputed Gram OMP,879,5.1756,2,noise_floor
+Precomputed Gram OMP,880,2.1951,2,noise_floor
+Precomputed Gram OMP,881,2.0266,2,noise_floor
+Precomputed Gram OMP,882,2.5721,2,noise_floor
+Precomputed Gram OMP,883,2.2672,2,noise_floor
+Precomputed Gram OMP,884,4.0045,2,noise_floor
+Precomputed Gram OMP,885,3.2105,2,noise_floor
+Precomputed Gram OMP,886,1.4972,2,noise_floor
+Precomputed Gram OMP,887,1.3352,2,noise_floor
+Precomputed Gram OMP,888,1.2926,2,noise_floor
+Precomputed Gram OMP,889,1.3493,2,noise_floor
+Precomputed Gram OMP,890,1.2686,2,noise_floor
+Precomputed Gram OMP,891,1.4074,2,noise_floor
+Precomputed Gram OMP,892,1.3003,2,noise_floor
+Precomputed Gram OMP,893,2.8263,2,noise_floor
+Precomputed Gram OMP,894,3.1862,2,noise_floor
+Precomputed Gram OMP,895,1.5553,2,noise_floor
+Precomputed Gram OMP,896,1.5667,2,noise_floor
+Precomputed Gram OMP,897,1.5207,2,noise_floor
+Precomputed Gram OMP,898,1.6994,2,noise_floor
+Precomputed Gram OMP,899,3.6104,2,noise_floor
+Precomputed Gram OMP,900,3.6671,2,noise_floor
+Precomputed Gram OMP,901,4.3363,2,noise_floor
+Precomputed Gram OMP,902,2.2682,2,noise_floor
+Precomputed Gram OMP,903,2.9779,2,noise_floor
+Precomputed Gram OMP,904,1.7645,2,noise_floor
+Precomputed Gram OMP,905,2.5352,2,noise_floor
+Precomputed Gram OMP,906,3.9502,2,noise_floor
+Precomputed Gram OMP,907,2.7078,2,noise_floor
+Precomputed Gram OMP,908,1.4125,2,noise_floor
+Precomputed Gram OMP,909,1.5024,2,noise_floor
+Precomputed Gram OMP,910,1.3845,2,noise_floor
+Precomputed Gram OMP,911,1.3591,2,noise_floor
+Precomputed Gram OMP,912,1.3383,2,noise_floor
+Precomputed Gram OMP,913,1.363,2,noise_floor
+Precomputed Gram OMP,914,1.4398,2,noise_floor
+Precomputed Gram OMP,915,2.3796,2,noise_floor
+Precomputed Gram OMP,916,3.1724,2,noise_floor
+Precomputed Gram OMP,917,1.7113,2,noise_floor
+Precomputed Gram OMP,918,1.7592,2,noise_floor
+Precomputed Gram OMP,919,2.0467,2,noise_floor
+Precomputed Gram OMP,920,1.868,2,noise_floor
+Precomputed Gram OMP,921,3.3746,2,noise_floor
+Precomputed Gram OMP,922,3.4448,2,noise_floor
+Precomputed Gram OMP,923,4.5206,2,noise_floor
+Precomputed Gram OMP,924,2.2753,2,noise_floor
+Precomputed Gram OMP,925,2.3408,2,noise_floor
+Precomputed Gram OMP,926,1.9778,2,noise_floor
+Precomputed Gram OMP,927,4.0305,2,noise_floor
+Precomputed Gram OMP,928,3.0196,2,noise_floor
+Precomputed Gram OMP,929,2.5236,2,noise_floor
+Precomputed Gram OMP,930,1.4077,2,noise_floor
+Precomputed Gram OMP,931,1.5341,2,noise_floor
+Precomputed Gram OMP,932,1.4248,2,noise_floor
+Precomputed Gram OMP,933,1.4071,2,noise_floor
+Precomputed Gram OMP,934,1.385,2,noise_floor
+Precomputed Gram OMP,935,1.3563,2,noise_floor
+Precomputed Gram OMP,936,2.2383,2,noise_floor
+Precomputed Gram OMP,937,3.8246,2,noise_floor
+Precomputed Gram OMP,938,2.712,2,noise_floor
+Precomputed Gram OMP,939,1.6224,2,noise_floor
+Precomputed Gram OMP,940,1.6571,2,noise_floor
+Precomputed Gram OMP,941,1.5951,2,noise_floor
+Precomputed Gram OMP,942,2.6985,2,noise_floor
+Precomputed Gram OMP,943,4.065,2,noise_floor
+Precomputed Gram OMP,944,4.7847,2,noise_floor
+Precomputed Gram OMP,945,2.2323,2,noise_floor
+Precomputed Gram OMP,946,2.1301,2,noise_floor
+Precomputed Gram OMP,947,2.9069,2,noise_floor
+Precomputed Gram OMP,948,2.4506,2,noise_floor
+Precomputed Gram OMP,949,4.8709,2,noise_floor
+Precomputed Gram OMP,950,2.4814,2,noise_floor
+Precomputed Gram OMP,951,1.8703,2,noise_floor
+Precomputed Gram OMP,952,1.4966,2,noise_floor
+Precomputed Gram OMP,953,1.4821,2,noise_floor
+Precomputed Gram OMP,954,1.4026,2,noise_floor
+Precomputed Gram OMP,955,1.5977,2,noise_floor
+Precomputed Gram OMP,956,2.4969,2,noise_floor
+Precomputed Gram OMP,957,3.33,2,noise_floor
+Precomputed Gram OMP,958,1.6404,2,noise_floor
+Precomputed Gram OMP,959,2.0527,2,noise_floor
+Precomputed Gram OMP,960,2.1992,2,noise_floor
+Precomputed Gram OMP,961,2.1377,2,noise_floor
+Precomputed Gram OMP,962,2.0206,2,noise_floor
+Precomputed Gram OMP,963,1.89,2,noise_floor
+Precomputed Gram OMP,964,4.264,2,noise_floor
+Precomputed Gram OMP,965,3.5492,2,noise_floor
+Precomputed Gram OMP,966,2.8441,2,noise_floor
+Precomputed Gram OMP,967,2.3108,2,noise_floor
+Precomputed Gram OMP,968,2.3668,2,noise_floor
+Precomputed Gram OMP,969,2.6445,2,noise_floor
+Precomputed Gram OMP,970,4.0057,2,noise_floor
+Precomputed Gram OMP,971,2.2126,2,noise_floor
+Precomputed Gram OMP,972,2.194,2,noise_floor
+Precomputed Gram OMP,973,2.5421,2,noise_floor
+Precomputed Gram OMP,974,3.2169,2,noise_floor
+Precomputed Gram OMP,975,3.7103,2,noise_floor
+Precomputed Gram OMP,976,3.1499,2,noise_floor
+Precomputed Gram OMP,977,4.3768,2,noise_floor
+Precomputed Gram OMP,978,3.0716,2,noise_floor
+Precomputed Gram OMP,979,2.8794,2,noise_floor
+Precomputed Gram OMP,980,5.4512,2,noise_floor
+Precomputed Gram OMP,981,5.4551,2,noise_floor
+Precomputed Gram OMP,982,2.3597,2,noise_floor
+Precomputed Gram OMP,983,1.7484,2,noise_floor
+Precomputed Gram OMP,984,1.5002,2,noise_floor
+Precomputed Gram OMP,985,2.5229,2,noise_floor
+Precomputed Gram OMP,986,4.5285,2,noise_floor
+Precomputed Gram OMP,987,1.627,2,noise_floor
+Precomputed Gram OMP,988,1.5287,2,noise_floor
+Precomputed Gram OMP,989,1.8895,2,noise_floor
+Precomputed Gram OMP,990,3.5834,2,noise_floor
+Precomputed Gram OMP,991,3.0554,2,noise_floor
+Precomputed Gram OMP,992,4.3771,2,noise_floor
+Precomputed Gram OMP,993,3.482,2,noise_floor
+Precomputed Gram OMP,994,2.5999,2,noise_floor
+Precomputed Gram OMP,995,1.6355,2,noise_floor
+Precomputed Gram OMP,996,2.2285,2,noise_floor
+Precomputed Gram OMP,997,3.3276,2,noise_floor
+Precomputed Gram OMP,998,5.2358,2,noise_floor
+Precomputed Gram OMP,999,2.6708,2,noise_floor
+Incremental QR OMP,0,10.8355,2,noise_floor
+Incremental QR OMP,1,6.8955,2,noise_floor
+Incremental QR OMP,2,6.3813,2,noise_floor
+Incremental QR OMP,3,9.2024,2,noise_floor
+Incremental QR OMP,4,11.7949,2,noise_floor
+Incremental QR OMP,5,8.0735,2,noise_floor
+Incremental QR OMP,6,10.9897,2,noise_floor
+Incremental QR OMP,7,5.5758,2,noise_floor
+Incremental QR OMP,8,9.4248,2,noise_floor
+Incremental QR OMP,9,7.7312,2,noise_floor
+Incremental QR OMP,10,12.8053,2,noise_floor
+Incremental QR OMP,11,11.1558,2,noise_floor
+Incremental QR OMP,12,7.5619,2,noise_floor
+Incremental QR OMP,13,8.8486,2,noise_floor
+Incremental QR OMP,14,8.1909,2,noise_floor
+Incremental QR OMP,15,11.2652,2,noise_floor
+Incremental QR OMP,16,7.8652,2,noise_floor
+Incremental QR OMP,17,12.4685,2,noise_floor
+Incremental QR OMP,18,11.0293,2,noise_floor
+Incremental QR OMP,19,8.0753,2,noise_floor
+Incremental QR OMP,20,11.9368,2,noise_floor
+Incremental QR OMP,21,8.8448,2,noise_floor
+Incremental QR OMP,22,10.9678,2,noise_floor
+Incremental QR OMP,23,6.5806,2,noise_floor
+Incremental QR OMP,24,9.0885,2,noise_floor
+Incremental QR OMP,25,11.9414,2,noise_floor
+Incremental QR OMP,26,8.0821,2,noise_floor
+Incremental QR OMP,27,10.7288,2,noise_floor
+Incremental QR OMP,28,5.335,2,noise_floor
+Incremental QR OMP,29,9.6657,2,noise_floor
+Incremental QR OMP,30,6.0442,2,noise_floor
+Incremental QR OMP,31,11.2702,2,noise_floor
+Incremental QR OMP,32,10.4375,2,noise_floor
+Incremental QR OMP,33,9.2932,2,noise_floor
+Incremental QR OMP,34,5.5973,2,noise_floor
+Incremental QR OMP,35,9.3078,2,noise_floor
+Incremental QR OMP,36,6.0318,2,noise_floor
+Incremental QR OMP,37,12.4836,2,noise_floor
+Incremental QR OMP,38,10.64,2,noise_floor
+Incremental QR OMP,39,6.9726,2,noise_floor
+Incremental QR OMP,40,5.948,2,noise_floor
+Incremental QR OMP,41,8.1339,2,noise_floor
+Incremental QR OMP,42,7.0303,2,noise_floor
+Incremental QR OMP,43,11.2197,2,noise_floor
+Incremental QR OMP,44,10.5482,2,noise_floor
+Incremental QR OMP,45,9.6982,2,noise_floor
+Incremental QR OMP,46,9.5217,2,noise_floor
+Incremental QR OMP,47,5.6092,2,noise_floor
+Incremental QR OMP,48,13.0568,2,noise_floor
+Incremental QR OMP,49,10.1833,2,noise_floor
+Incremental QR OMP,50,9.8581,2,noise_floor
+Incremental QR OMP,51,9.6131,2,noise_floor
+Incremental QR OMP,52,6.4772,2,noise_floor
+Incremental QR OMP,53,12.8781,2,noise_floor
+Incremental QR OMP,54,10.1099,2,noise_floor
+Incremental QR OMP,55,9.692,2,noise_floor
+Incremental QR OMP,56,5.6128,2,noise_floor
+Incremental QR OMP,57,9.6442,2,noise_floor
+Incremental QR OMP,58,10.3546,2,noise_floor
+Incremental QR OMP,59,9.782,2,noise_floor
+Incremental QR OMP,60,10.0292,2,noise_floor
+Incremental QR OMP,61,6.0126,2,noise_floor
+Incremental QR OMP,62,7.6504,2,noise_floor
+Incremental QR OMP,63,7.296,2,noise_floor
+Incremental QR OMP,64,11.1988,2,noise_floor
+Incremental QR OMP,65,7.7905,2,noise_floor
+Incremental QR OMP,66,10.554,2,noise_floor
+Incremental QR OMP,67,5.9974,2,noise_floor
+Incremental QR OMP,68,9.9788,2,noise_floor
+Incremental QR OMP,69,7.321,2,noise_floor
+Incremental QR OMP,70,12.1647,2,noise_floor
+Incremental QR OMP,71,12.087,2,noise_floor
+Incremental QR OMP,72,7.9383,2,noise_floor
+Incremental QR OMP,73,6.9196,2,noise_floor
+Incremental QR OMP,74,7.1525,2,noise_floor
+Incremental QR OMP,75,8.8063,2,noise_floor
+Incremental QR OMP,76,11.9715,2,noise_floor
+Incremental QR OMP,77,11.4073,2,noise_floor
+Incremental QR OMP,78,4.6878,2,noise_floor
+Incremental QR OMP,79,8.8169,2,noise_floor
+Incremental QR OMP,80,6.2756,2,noise_floor
+Incremental QR OMP,81,12.2519,2,noise_floor
+Incremental QR OMP,82,7.8483,2,noise_floor
+Incremental QR OMP,83,9.7327,2,noise_floor
+Incremental QR OMP,84,4.3192,2,noise_floor
+Incremental QR OMP,85,7.0264,2,noise_floor
+Incremental QR OMP,86,6.7997,2,noise_floor
+Incremental QR OMP,87,8.9504,2,noise_floor
+Incremental QR OMP,88,9.8277,2,noise_floor
+Incremental QR OMP,89,10.6231,2,noise_floor
+Incremental QR OMP,90,6.5034,2,noise_floor
+Incremental QR OMP,91,6.5484,2,noise_floor
+Incremental QR OMP,92,8.0617,2,noise_floor
+Incremental QR OMP,93,12.5785,2,noise_floor
+Incremental QR OMP,94,8.7357,2,noise_floor
+Incremental QR OMP,95,10.3318,2,noise_floor
+Incremental QR OMP,96,5.6445,2,noise_floor
+Incremental QR OMP,97,8.7521,2,noise_floor
+Incremental QR OMP,98,7.3237,2,noise_floor
+Incremental QR OMP,99,10.6289,2,noise_floor
+Incremental QR OMP,100,7.3072,2,noise_floor
+Incremental QR OMP,101,9.6674,2,noise_floor
+Incremental QR OMP,102,4.508,2,noise_floor
+Incremental QR OMP,103,6.7047,2,noise_floor
+Incremental QR OMP,104,6.8262,2,noise_floor
+Incremental QR OMP,105,9.4919,2,noise_floor
+Incremental QR OMP,106,11.8437,2,noise_floor
+Incremental QR OMP,107,11.5171,2,noise_floor
+Incremental QR OMP,108,5.2065,2,noise_floor
+Incremental QR OMP,109,8.985,2,noise_floor
+Incremental QR OMP,110,8.8499,2,noise_floor
+Incremental QR OMP,111,12.668,2,noise_floor
+Incremental QR OMP,112,11.1756,2,noise_floor
+Incremental QR OMP,113,5.7921,2,noise_floor
+Incremental QR OMP,114,4.9382,2,noise_floor
+Incremental QR OMP,115,9.4517,2,noise_floor
+Incremental QR OMP,116,9.1352,2,noise_floor
+Incremental QR OMP,117,10.0166,2,noise_floor
+Incremental QR OMP,118,10.4026,2,noise_floor
+Incremental QR OMP,119,6.0465,2,noise_floor
+Incremental QR OMP,120,4.3943,2,noise_floor
+Incremental QR OMP,121,8.7201,2,noise_floor
+Incremental QR OMP,122,7.5538,2,noise_floor
+Incremental QR OMP,123,10.5431,2,noise_floor
+Incremental QR OMP,124,9.209,2,noise_floor
+Incremental QR OMP,125,7.748,2,noise_floor
+Incremental QR OMP,126,4.7526,2,noise_floor
+Incremental QR OMP,127,9.8764,2,noise_floor
+Incremental QR OMP,128,8.6212,2,noise_floor
+Incremental QR OMP,129,11.4807,2,noise_floor
+Incremental QR OMP,130,11.4299,2,noise_floor
+Incremental QR OMP,131,10.084,2,noise_floor
+Incremental QR OMP,132,11.3694,2,noise_floor
+Incremental QR OMP,133,9.7785,2,noise_floor
+Incremental QR OMP,134,9.6734,2,noise_floor
+Incremental QR OMP,135,11.6473,2,noise_floor
+Incremental QR OMP,136,6.7999,2,noise_floor
+Incremental QR OMP,137,9.4266,2,noise_floor
+Incremental QR OMP,138,5.8045,2,noise_floor
+Incremental QR OMP,139,12.0205,2,noise_floor
+Incremental QR OMP,140,9.3862,2,noise_floor
+Incremental QR OMP,141,9.427,2,noise_floor
+Incremental QR OMP,142,6.179,2,noise_floor
+Incremental QR OMP,143,8.7097,2,noise_floor
+Incremental QR OMP,144,9.2484,2,noise_floor
+Incremental QR OMP,145,10.8277,2,noise_floor
+Incremental QR OMP,146,10.7547,2,noise_floor
+Incremental QR OMP,147,6.167,2,noise_floor
+Incremental QR OMP,148,8.9582,2,noise_floor
+Incremental QR OMP,149,6.1714,2,noise_floor
+Incremental QR OMP,150,12.7007,2,noise_floor
+Incremental QR OMP,151,7.5562,2,noise_floor
+Incremental QR OMP,152,10.7646,2,noise_floor
+Incremental QR OMP,153,4.7594,2,noise_floor
+Incremental QR OMP,154,9.0079,2,noise_floor
+Incremental QR OMP,155,5.2183,2,noise_floor
+Incremental QR OMP,156,10.8888,2,noise_floor
+Incremental QR OMP,157,9.2034,2,noise_floor
+Incremental QR OMP,158,12.0421,2,noise_floor
+Incremental QR OMP,159,8.4058,2,noise_floor
+Incremental QR OMP,160,8.2118,2,noise_floor
+Incremental QR OMP,161,11.5228,2,noise_floor
+Incremental QR OMP,162,8.6778,2,noise_floor
+Incremental QR OMP,163,12.4012,2,noise_floor
+Incremental QR OMP,164,6.7587,2,noise_floor
+Incremental QR OMP,165,8.817,2,noise_floor
+Incremental QR OMP,166,5.6201,2,noise_floor
+Incremental QR OMP,167,12.4514,2,noise_floor
+Incremental QR OMP,168,9.4897,2,noise_floor
+Incremental QR OMP,169,9.3793,2,noise_floor
+Incremental QR OMP,170,5.7187,2,noise_floor
+Incremental QR OMP,171,8.1852,2,noise_floor
+Incremental QR OMP,172,8.884,2,noise_floor
+Incremental QR OMP,173,9.9097,2,noise_floor
+Incremental QR OMP,174,9.1453,2,noise_floor
+Incremental QR OMP,175,6.5775,2,noise_floor
+Incremental QR OMP,176,4.6542,2,noise_floor
+Incremental QR OMP,177,8.9049,2,noise_floor
+Incremental QR OMP,178,5.8139,2,noise_floor
+Incremental QR OMP,179,11.8649,2,noise_floor
+Incremental QR OMP,180,9.0297,2,noise_floor
+Incremental QR OMP,181,10.3953,2,noise_floor
+Incremental QR OMP,182,5.882,2,noise_floor
+Incremental QR OMP,183,8.8973,2,noise_floor
+Incremental QR OMP,184,10.2212,2,noise_floor
+Incremental QR OMP,185,11.9615,2,noise_floor
+Incremental QR OMP,186,12.2245,2,noise_floor
+Incremental QR OMP,187,5.1545,2,noise_floor
+Incremental QR OMP,188,9.4553,2,noise_floor
+Incremental QR OMP,189,6.257,2,noise_floor
+Incremental QR OMP,190,12.5935,2,noise_floor
+Incremental QR OMP,191,10.3309,2,noise_floor
+Incremental QR OMP,192,8.9769,2,noise_floor
+Incremental QR OMP,193,9.6522,2,noise_floor
+Incremental QR OMP,194,5.7562,2,noise_floor
+Incremental QR OMP,195,13.5372,2,noise_floor
+Incremental QR OMP,196,9.5499,2,noise_floor
+Incremental QR OMP,197,10.9255,2,noise_floor
+Incremental QR OMP,198,9.2061,2,noise_floor
+Incremental QR OMP,199,7.7359,2,noise_floor
+Incremental QR OMP,200,10.8356,2,noise_floor
+Incremental QR OMP,201,7.9575,2,noise_floor
+Incremental QR OMP,202,10.5308,2,noise_floor
+Incremental QR OMP,203,5.8622,2,noise_floor
+Incremental QR OMP,204,9.8768,2,noise_floor
+Incremental QR OMP,205,7.6669,2,noise_floor
+Incremental QR OMP,206,11.0452,2,noise_floor
+Incremental QR OMP,207,7.4197,2,noise_floor
+Incremental QR OMP,208,11.0505,2,noise_floor
+Incremental QR OMP,209,4.872,2,noise_floor
+Incremental QR OMP,210,8.5537,2,noise_floor
+Incremental QR OMP,211,7.3825,2,noise_floor
+Incremental QR OMP,212,11.0256,2,noise_floor
+Incremental QR OMP,213,8.8318,2,noise_floor
+Incremental QR OMP,214,7.0904,2,noise_floor
+Incremental QR OMP,215,4.4235,2,noise_floor
+Incremental QR OMP,216,6.411,2,noise_floor
+Incremental QR OMP,217,5.7025,2,noise_floor
+Incremental QR OMP,218,6.4152,2,noise_floor
+Incremental QR OMP,219,9.8801,2,noise_floor
+Incremental QR OMP,220,7.0,2,noise_floor
+Incremental QR OMP,221,7.8436,2,noise_floor
+Incremental QR OMP,222,4.0703,2,noise_floor
+Incremental QR OMP,223,3.7864,2,noise_floor
+Incremental QR OMP,224,7.6364,2,noise_floor
+Incremental QR OMP,225,4.5742,2,noise_floor
+Incremental QR OMP,226,7.1919,2,noise_floor
+Incremental QR OMP,227,9.6072,2,noise_floor
+Incremental QR OMP,228,7.3412,2,noise_floor
+Incremental QR OMP,229,7.4426,2,noise_floor
+Incremental QR OMP,230,3.7069,2,noise_floor
+Incremental QR OMP,231,3.6155,2,noise_floor
+Incremental QR OMP,232,7.4429,2,noise_floor
+Incremental QR OMP,233,4.3793,2,noise_floor
+Incremental QR OMP,234,8.8132,2,noise_floor
+Incremental QR OMP,235,7.8043,2,noise_floor
+Incremental QR OMP,236,8.7344,2,noise_floor
+Incremental QR OMP,237,5.9069,2,noise_floor
+Incremental QR OMP,238,4.0691,2,noise_floor
+Incremental QR OMP,239,5.5854,2,noise_floor
+Incremental QR OMP,240,6.142,2,noise_floor
+Incremental QR OMP,241,6.6858,2,noise_floor
+Incremental QR OMP,242,9.6982,2,noise_floor
+Incremental QR OMP,243,6.5465,2,noise_floor
+Incremental QR OMP,244,8.7665,2,noise_floor
+Incremental QR OMP,245,5.5922,2,noise_floor
+Incremental QR OMP,246,5.3193,2,noise_floor
+Incremental QR OMP,247,8.1754,2,noise_floor
+Incremental QR OMP,248,9.8334,2,noise_floor
+Incremental QR OMP,249,9.2341,2,noise_floor
+Incremental QR OMP,250,7.9582,2,noise_floor
+Incremental QR OMP,251,8.0603,2,noise_floor
+Incremental QR OMP,252,6.5518,2,noise_floor
+Incremental QR OMP,253,10.1981,2,noise_floor
+Incremental QR OMP,254,9.1848,2,noise_floor
+Incremental QR OMP,255,10.5801,2,noise_floor
+Incremental QR OMP,256,11.3458,2,noise_floor
+Incremental QR OMP,257,5.8044,2,noise_floor
+Incremental QR OMP,258,9.5635,2,noise_floor
+Incremental QR OMP,259,8.2203,2,noise_floor
+Incremental QR OMP,260,10.8857,2,noise_floor
+Incremental QR OMP,261,9.0398,2,noise_floor
+Incremental QR OMP,262,8.3094,2,noise_floor
+Incremental QR OMP,263,5.1079,2,noise_floor
+Incremental QR OMP,264,8.5632,2,noise_floor
+Incremental QR OMP,265,5.9023,2,noise_floor
+Incremental QR OMP,266,11.8964,2,noise_floor
+Incremental QR OMP,267,9.1892,2,noise_floor
+Incremental QR OMP,268,9.9576,2,noise_floor
+Incremental QR OMP,269,4.7875,2,noise_floor
+Incremental QR OMP,270,9.4479,2,noise_floor
+Incremental QR OMP,271,8.7458,2,noise_floor
+Incremental QR OMP,272,10.4092,2,noise_floor
+Incremental QR OMP,273,9.2062,2,noise_floor
+Incremental QR OMP,274,5.236,2,noise_floor
+Incremental QR OMP,275,3.6602,2,noise_floor
+Incremental QR OMP,276,4.22,2,noise_floor
+Incremental QR OMP,277,8.1907,2,noise_floor
+Incremental QR OMP,278,6.0281,2,noise_floor
+Incremental QR OMP,279,9.5595,2,noise_floor
+Incremental QR OMP,280,7.6313,2,noise_floor
+Incremental QR OMP,281,9.7169,2,noise_floor
+Incremental QR OMP,282,4.7207,2,noise_floor
+Incremental QR OMP,283,6.0144,2,noise_floor
+Incremental QR OMP,284,7.6686,2,noise_floor
+Incremental QR OMP,285,7.8504,2,noise_floor
+Incremental QR OMP,286,9.6337,2,noise_floor
+Incremental QR OMP,287,7.8305,2,noise_floor
+Incremental QR OMP,288,6.7133,2,noise_floor
+Incremental QR OMP,289,3.9562,2,noise_floor
+Incremental QR OMP,290,4.1772,2,noise_floor
+Incremental QR OMP,291,7.9379,2,noise_floor
+Incremental QR OMP,292,5.289,2,noise_floor
+Incremental QR OMP,293,10.9185,2,noise_floor
+Incremental QR OMP,294,6.2961,2,noise_floor
+Incremental QR OMP,295,8.9315,2,noise_floor
+Incremental QR OMP,296,3.9254,2,noise_floor
+Incremental QR OMP,297,3.6009,2,noise_floor
+Incremental QR OMP,298,5.1733,2,noise_floor
+Incremental QR OMP,299,6.7863,2,noise_floor
+Incremental QR OMP,300,5.7712,2,noise_floor
+Incremental QR OMP,301,10.6434,2,noise_floor
+Incremental QR OMP,302,6.5043,2,noise_floor
+Incremental QR OMP,303,8.3405,2,noise_floor
+Incremental QR OMP,304,3.8517,2,noise_floor
+Incremental QR OMP,305,4.6885,2,noise_floor
+Incremental QR OMP,306,7.9936,2,noise_floor
+Incremental QR OMP,307,4.5504,2,noise_floor
+Incremental QR OMP,308,8.6599,2,noise_floor
+Incremental QR OMP,309,8.7125,2,noise_floor
+Incremental QR OMP,310,8.866,2,noise_floor
+Incremental QR OMP,311,5.5625,2,noise_floor
+Incremental QR OMP,312,3.7051,2,noise_floor
+Incremental QR OMP,313,5.1389,2,noise_floor
+Incremental QR OMP,314,7.8036,2,noise_floor
+Incremental QR OMP,315,5.7177,2,noise_floor
+Incremental QR OMP,316,9.9644,2,noise_floor
+Incremental QR OMP,317,6.7172,2,noise_floor
+Incremental QR OMP,318,9.531,2,noise_floor
+Incremental QR OMP,319,3.8889,2,noise_floor
+Incremental QR OMP,320,3.7769,2,noise_floor
+Incremental QR OMP,321,8.1863,2,noise_floor
+Incremental QR OMP,322,4.5471,2,noise_floor
+Incremental QR OMP,323,8.651,2,noise_floor
+Incremental QR OMP,324,7.5946,2,noise_floor
+Incremental QR OMP,325,7.7696,2,noise_floor
+Incremental QR OMP,326,6.6847,2,noise_floor
+Incremental QR OMP,327,3.6179,2,noise_floor
+Incremental QR OMP,328,4.4294,2,noise_floor
+Incremental QR OMP,329,6.9879,2,noise_floor
+Incremental QR OMP,330,6.0315,2,noise_floor
+Incremental QR OMP,331,9.418,2,noise_floor
+Incremental QR OMP,332,7.1489,2,noise_floor
+Incremental QR OMP,333,8.9985,2,noise_floor
+Incremental QR OMP,334,4.4321,2,noise_floor
+Incremental QR OMP,335,3.7886,2,noise_floor
+Incremental QR OMP,336,6.1022,2,noise_floor
+Incremental QR OMP,337,6.0597,2,noise_floor
+Incremental QR OMP,338,6.4366,2,noise_floor
+Incremental QR OMP,339,10.0411,2,noise_floor
+Incremental QR OMP,340,6.4135,2,noise_floor
+Incremental QR OMP,341,8.6164,2,noise_floor
+Incremental QR OMP,342,3.9562,2,noise_floor
+Incremental QR OMP,343,4.0349,2,noise_floor
+Incremental QR OMP,344,8.1453,2,noise_floor
+Incremental QR OMP,345,4.5834,2,noise_floor
+Incremental QR OMP,346,9.1245,2,noise_floor
+Incremental QR OMP,347,8.4967,2,noise_floor
+Incremental QR OMP,348,6.7651,2,noise_floor
+Incremental QR OMP,349,6.1327,2,noise_floor
+Incremental QR OMP,350,3.8569,2,noise_floor
+Incremental QR OMP,351,4.6339,2,noise_floor
+Incremental QR OMP,352,7.0827,2,noise_floor
+Incremental QR OMP,353,4.5885,2,noise_floor
+Incremental QR OMP,354,11.1453,2,noise_floor
+Incremental QR OMP,355,6.952,2,noise_floor
+Incremental QR OMP,356,8.9196,2,noise_floor
+Incremental QR OMP,357,3.9215,2,noise_floor
+Incremental QR OMP,358,4.7895,2,noise_floor
+Incremental QR OMP,359,5.7409,2,noise_floor
+Incremental QR OMP,360,6.4938,2,noise_floor
+Incremental QR OMP,361,8.6036,2,noise_floor
+Incremental QR OMP,362,7.9783,2,noise_floor
+Incremental QR OMP,363,6.0068,2,noise_floor
+Incremental QR OMP,364,9.4584,2,noise_floor
+Incremental QR OMP,365,4.6277,2,noise_floor
+Incremental QR OMP,366,5.9085,2,noise_floor
+Incremental QR OMP,367,7.1409,2,noise_floor
+Incremental QR OMP,368,4.7322,2,noise_floor
+Incremental QR OMP,369,11.23,2,noise_floor
+Incremental QR OMP,370,7.7749,2,noise_floor
+Incremental QR OMP,371,8.6465,2,noise_floor
+Incremental QR OMP,372,3.9389,2,noise_floor
+Incremental QR OMP,373,6.7314,2,noise_floor
+Incremental QR OMP,374,7.3834,2,noise_floor
+Incremental QR OMP,375,9.4763,2,noise_floor
+Incremental QR OMP,376,8.9909,2,noise_floor
+Incremental QR OMP,377,10.1552,2,noise_floor
+Incremental QR OMP,378,4.2033,2,noise_floor
+Incremental QR OMP,379,3.6991,2,noise_floor
+Incremental QR OMP,380,4.946,2,noise_floor
+Incremental QR OMP,381,10.4448,2,noise_floor
+Incremental QR OMP,382,7.821,2,noise_floor
+Incremental QR OMP,383,9.9411,2,noise_floor
+Incremental QR OMP,384,9.972,2,noise_floor
+Incremental QR OMP,385,5.5843,2,noise_floor
+Incremental QR OMP,386,4.1174,2,noise_floor
+Incremental QR OMP,387,8.0564,2,noise_floor
+Incremental QR OMP,388,6.4433,2,noise_floor
+Incremental QR OMP,389,10.0356,2,noise_floor
+Incremental QR OMP,390,7.1425,2,noise_floor
+Incremental QR OMP,391,10.6568,2,noise_floor
+Incremental QR OMP,392,5.8798,2,noise_floor
+Incremental QR OMP,393,8.8187,2,noise_floor
+Incremental QR OMP,394,5.5208,2,noise_floor
+Incremental QR OMP,395,10.9184,2,noise_floor
+Incremental QR OMP,396,8.5509,2,noise_floor
+Incremental QR OMP,397,10.023,2,noise_floor
+Incremental QR OMP,398,5.4037,2,noise_floor
+Incremental QR OMP,399,5.6701,2,noise_floor
+Incremental QR OMP,400,6.1058,2,noise_floor
+Incremental QR OMP,401,6.1928,2,noise_floor
+Incremental QR OMP,402,9.7169,2,noise_floor
+Incremental QR OMP,403,7.0627,2,noise_floor
+Incremental QR OMP,404,7.5524,2,noise_floor
+Incremental QR OMP,405,3.7871,2,noise_floor
+Incremental QR OMP,406,3.6966,2,noise_floor
+Incremental QR OMP,407,4.9493,2,noise_floor
+Incremental QR OMP,408,6.8915,2,noise_floor
+Incremental QR OMP,409,5.6871,2,noise_floor
+Incremental QR OMP,410,10.0888,2,noise_floor
+Incremental QR OMP,411,6.6591,2,noise_floor
+Incremental QR OMP,412,9.279,2,noise_floor
+Incremental QR OMP,413,4.0241,2,noise_floor
+Incremental QR OMP,414,3.6448,2,noise_floor
+Incremental QR OMP,415,7.3438,2,noise_floor
+Incremental QR OMP,416,5.114,2,noise_floor
+Incremental QR OMP,417,7.5531,2,noise_floor
+Incremental QR OMP,418,9.2669,2,noise_floor
+Incremental QR OMP,419,7.6204,2,noise_floor
+Incremental QR OMP,420,6.1499,2,noise_floor
+Incremental QR OMP,421,4.0556,2,noise_floor
+Incremental QR OMP,422,3.6508,2,noise_floor
+Incremental QR OMP,423,7.1623,2,noise_floor
+Incremental QR OMP,424,6.0146,2,noise_floor
+Incremental QR OMP,425,8.3844,2,noise_floor
+Incremental QR OMP,426,8.2013,2,noise_floor
+Incremental QR OMP,427,8.7251,2,noise_floor
+Incremental QR OMP,428,8.1971,2,noise_floor
+Incremental QR OMP,429,3.923,2,noise_floor
+Incremental QR OMP,430,8.065,2,noise_floor
+Incremental QR OMP,431,5.8966,2,noise_floor
+Incremental QR OMP,432,11.585,2,noise_floor
+Incremental QR OMP,433,7.3514,2,noise_floor
+Incremental QR OMP,434,9.3929,2,noise_floor
+Incremental QR OMP,435,4.7724,2,noise_floor
+Incremental QR OMP,436,5.1228,2,noise_floor
+Incremental QR OMP,437,6.6219,2,noise_floor
+Incremental QR OMP,438,6.2393,2,noise_floor
+Incremental QR OMP,439,9.0813,2,noise_floor
+Incremental QR OMP,440,6.0478,2,noise_floor
+Incremental QR OMP,441,9.364,2,noise_floor
+Incremental QR OMP,442,4.317,2,noise_floor
+Incremental QR OMP,443,4.0506,2,noise_floor
+Incremental QR OMP,444,5.9272,2,noise_floor
+Incremental QR OMP,445,6.1689,2,noise_floor
+Incremental QR OMP,446,8.5296,2,noise_floor
+Incremental QR OMP,447,9.1602,2,noise_floor
+Incremental QR OMP,448,6.7755,2,noise_floor
+Incremental QR OMP,449,9.0492,2,noise_floor
+Incremental QR OMP,450,4.1991,2,noise_floor
+Incremental QR OMP,451,4.9052,2,noise_floor
+Incremental QR OMP,452,6.6628,2,noise_floor
+Incremental QR OMP,453,4.5214,2,noise_floor
+Incremental QR OMP,454,10.8204,2,noise_floor
+Incremental QR OMP,455,7.6166,2,noise_floor
+Incremental QR OMP,456,9.4107,2,noise_floor
+Incremental QR OMP,457,4.6638,2,noise_floor
+Incremental QR OMP,458,3.719,2,noise_floor
+Incremental QR OMP,459,8.2192,2,noise_floor
+Incremental QR OMP,460,6.4775,2,noise_floor
+Incremental QR OMP,461,9.8655,2,noise_floor
+Incremental QR OMP,462,6.2103,2,noise_floor
+Incremental QR OMP,463,8.7813,2,noise_floor
+Incremental QR OMP,464,3.8755,2,noise_floor
+Incremental QR OMP,465,3.8923,2,noise_floor
+Incremental QR OMP,466,4.3786,2,noise_floor
+Incremental QR OMP,467,7.4522,2,noise_floor
+Incremental QR OMP,468,5.792,2,noise_floor
+Incremental QR OMP,469,10.1784,2,noise_floor
+Incremental QR OMP,470,7.7078,2,noise_floor
+Incremental QR OMP,471,9.1227,2,noise_floor
+Incremental QR OMP,472,4.0557,2,noise_floor
+Incremental QR OMP,473,3.5098,2,noise_floor
+Incremental QR OMP,474,7.5261,2,noise_floor
+Incremental QR OMP,475,5.7556,2,noise_floor
+Incremental QR OMP,476,9.3874,2,noise_floor
+Incremental QR OMP,477,8.3466,2,noise_floor
+Incremental QR OMP,478,7.8859,2,noise_floor
+Incremental QR OMP,479,4.9728,2,noise_floor
+Incremental QR OMP,480,3.5036,2,noise_floor
+Incremental QR OMP,481,3.6143,2,noise_floor
+Incremental QR OMP,482,7.7355,2,noise_floor
+Incremental QR OMP,483,4.5993,2,noise_floor
+Incremental QR OMP,484,10.0805,2,noise_floor
+Incremental QR OMP,485,7.9925,2,noise_floor
+Incremental QR OMP,486,8.7371,2,noise_floor
+Incremental QR OMP,487,4.4097,2,noise_floor
+Incremental QR OMP,488,3.8279,2,noise_floor
+Incremental QR OMP,489,5.7784,2,noise_floor
+Incremental QR OMP,490,6.0955,2,noise_floor
+Incremental QR OMP,491,6.05,2,noise_floor
+Incremental QR OMP,492,9.5214,2,noise_floor
+Incremental QR OMP,493,6.7424,2,noise_floor
+Incremental QR OMP,494,8.7681,2,noise_floor
+Incremental QR OMP,495,4.1993,2,noise_floor
+Incremental QR OMP,496,3.8754,2,noise_floor
+Incremental QR OMP,497,6.2556,2,noise_floor
+Incremental QR OMP,498,6.4964,2,noise_floor
+Incremental QR OMP,499,7.113,2,noise_floor
+Incremental QR OMP,500,9.7531,2,noise_floor
+Incremental QR OMP,501,11.1196,2,noise_floor
+Incremental QR OMP,502,5.789,2,noise_floor
+Incremental QR OMP,503,3.8008,2,noise_floor
+Incremental QR OMP,504,7.4057,2,noise_floor
+Incremental QR OMP,505,6.175,2,noise_floor
+Incremental QR OMP,506,8.2807,2,noise_floor
+Incremental QR OMP,507,8.5891,2,noise_floor
+Incremental QR OMP,508,7.3517,2,noise_floor
+Incremental QR OMP,509,6.299,2,noise_floor
+Incremental QR OMP,510,3.9696,2,noise_floor
+Incremental QR OMP,511,5.8998,2,noise_floor
+Incremental QR OMP,512,7.4556,2,noise_floor
+Incremental QR OMP,513,7.2937,2,noise_floor
+Incremental QR OMP,514,10.9975,2,noise_floor
+Incremental QR OMP,515,8.215,2,noise_floor
+Incremental QR OMP,516,7.9938,2,noise_floor
+Incremental QR OMP,517,5.2743,2,noise_floor
+Incremental QR OMP,518,7.7614,2,noise_floor
+Incremental QR OMP,519,7.1179,2,noise_floor
+Incremental QR OMP,520,9.3827,2,noise_floor
+Incremental QR OMP,521,7.1417,2,noise_floor
+Incremental QR OMP,522,8.8537,2,noise_floor
+Incremental QR OMP,523,4.4462,2,noise_floor
+Incremental QR OMP,524,4.2597,2,noise_floor
+Incremental QR OMP,525,8.0664,2,noise_floor
+Incremental QR OMP,526,5.2168,2,noise_floor
+Incremental QR OMP,527,8.9481,2,noise_floor
+Incremental QR OMP,528,8.6305,2,noise_floor
+Incremental QR OMP,529,10.1611,2,noise_floor
+Incremental QR OMP,530,5.1792,2,noise_floor
+Incremental QR OMP,531,4.1149,2,noise_floor
+Incremental QR OMP,532,9.2517,2,noise_floor
+Incremental QR OMP,533,6.559,2,noise_floor
+Incremental QR OMP,534,13.3488,2,noise_floor
+Incremental QR OMP,535,10.1705,2,noise_floor
+Incremental QR OMP,536,10.0941,2,noise_floor
+Incremental QR OMP,537,9.9079,2,noise_floor
+Incremental QR OMP,538,7.4288,2,noise_floor
+Incremental QR OMP,539,10.2259,2,noise_floor
+Incremental QR OMP,540,6.5624,2,noise_floor
+Incremental QR OMP,541,10.9656,2,noise_floor
+Incremental QR OMP,542,5.2238,2,noise_floor
+Incremental QR OMP,543,7.7467,2,noise_floor
+Incremental QR OMP,544,5.5251,2,noise_floor
+Incremental QR OMP,545,7.8157,2,noise_floor
+Incremental QR OMP,546,8.6168,2,noise_floor
+Incremental QR OMP,547,8.4542,2,noise_floor
+Incremental QR OMP,548,8.147,2,noise_floor
+Incremental QR OMP,549,3.8553,2,noise_floor
+Incremental QR OMP,550,7.3438,2,noise_floor
+Incremental QR OMP,551,5.7937,2,noise_floor
+Incremental QR OMP,552,8.0726,2,noise_floor
+Incremental QR OMP,553,8.5319,2,noise_floor
+Incremental QR OMP,554,7.0943,2,noise_floor
+Incremental QR OMP,555,6.8377,2,noise_floor
+Incremental QR OMP,556,3.6935,2,noise_floor
+Incremental QR OMP,557,3.9187,2,noise_floor
+Incremental QR OMP,558,7.549,2,noise_floor
+Incremental QR OMP,559,4.9857,2,noise_floor
+Incremental QR OMP,560,10.6418,2,noise_floor
+Incremental QR OMP,561,7.7498,2,noise_floor
+Incremental QR OMP,562,8.9283,2,noise_floor
+Incremental QR OMP,563,4.1701,2,noise_floor
+Incremental QR OMP,564,3.8543,2,noise_floor
+Incremental QR OMP,565,5.6687,2,noise_floor
+Incremental QR OMP,566,6.2412,2,noise_floor
+Incremental QR OMP,567,7.1481,2,noise_floor
+Incremental QR OMP,568,10.2662,2,noise_floor
+Incremental QR OMP,569,7.3376,2,noise_floor
+Incremental QR OMP,570,10.0407,2,noise_floor
+Incremental QR OMP,571,3.9678,2,noise_floor
+Incremental QR OMP,572,7.0959,2,noise_floor
+Incremental QR OMP,573,5.0246,2,noise_floor
+Incremental QR OMP,574,7.8527,2,noise_floor
+Incremental QR OMP,575,10.5172,2,noise_floor
+Incremental QR OMP,576,8.5015,2,noise_floor
+Incremental QR OMP,577,6.0412,2,noise_floor
+Incremental QR OMP,578,3.6579,2,noise_floor
+Incremental QR OMP,579,6.8625,2,noise_floor
+Incremental QR OMP,580,5.8008,2,noise_floor
+Incremental QR OMP,581,9.0668,2,noise_floor
+Incremental QR OMP,582,11.2128,2,noise_floor
+Incremental QR OMP,583,10.638,2,noise_floor
+Incremental QR OMP,584,4.4426,2,noise_floor
+Incremental QR OMP,585,4.0399,2,noise_floor
+Incremental QR OMP,586,7.6152,2,noise_floor
+Incremental QR OMP,587,5.1604,2,noise_floor
+Incremental QR OMP,588,9.9523,2,noise_floor
+Incremental QR OMP,589,9.159,2,noise_floor
+Incremental QR OMP,590,9.2453,2,noise_floor
+Incremental QR OMP,591,4.1705,2,noise_floor
+Incremental QR OMP,592,3.957,2,noise_floor
+Incremental QR OMP,593,7.3396,2,noise_floor
+Incremental QR OMP,594,6.137,2,noise_floor
+Incremental QR OMP,595,8.94,2,noise_floor
+Incremental QR OMP,596,8.3671,2,noise_floor
+Incremental QR OMP,597,9.6249,2,noise_floor
+Incremental QR OMP,598,7.1396,2,noise_floor
+Incremental QR OMP,599,3.9413,2,noise_floor
+Incremental QR OMP,600,7.6406,2,noise_floor
+Incremental QR OMP,601,6.7798,2,noise_floor
+Incremental QR OMP,602,9.7713,2,noise_floor
+Incremental QR OMP,603,7.207,2,noise_floor
+Incremental QR OMP,604,8.3153,2,noise_floor
+Incremental QR OMP,605,5.292,2,noise_floor
+Incremental QR OMP,606,8.5299,2,noise_floor
+Incremental QR OMP,607,9.3505,2,noise_floor
+Incremental QR OMP,608,8.5253,2,noise_floor
+Incremental QR OMP,609,5.655,2,noise_floor
+Incremental QR OMP,610,3.8955,2,noise_floor
+Incremental QR OMP,611,5.2422,2,noise_floor
+Incremental QR OMP,612,6.9086,2,noise_floor
+Incremental QR OMP,613,6.4955,2,noise_floor
+Incremental QR OMP,614,10.0636,2,noise_floor
+Incremental QR OMP,615,7.0164,2,noise_floor
+Incremental QR OMP,616,8.5267,2,noise_floor
+Incremental QR OMP,617,3.8937,2,noise_floor
+Incremental QR OMP,618,3.6926,2,noise_floor
+Incremental QR OMP,619,7.5212,2,noise_floor
+Incremental QR OMP,620,4.6599,2,noise_floor
+Incremental QR OMP,621,9.3409,2,noise_floor
+Incremental QR OMP,622,8.3095,2,noise_floor
+Incremental QR OMP,623,8.7171,2,noise_floor
+Incremental QR OMP,624,5.1261,2,noise_floor
+Incremental QR OMP,625,3.804,2,noise_floor
+Incremental QR OMP,626,6.197,2,noise_floor
+Incremental QR OMP,627,7.9504,2,noise_floor
+Incremental QR OMP,628,9.022,2,noise_floor
+Incremental QR OMP,629,8.511,2,noise_floor
+Incremental QR OMP,630,11.5856,2,noise_floor
+Incremental QR OMP,631,5.7655,2,noise_floor
+Incremental QR OMP,632,3.6003,2,noise_floor
+Incremental QR OMP,633,8.1401,2,noise_floor
+Incremental QR OMP,634,5.1011,2,noise_floor
+Incremental QR OMP,635,10.5451,2,noise_floor
+Incremental QR OMP,636,7.57,2,noise_floor
+Incremental QR OMP,637,7.5653,2,noise_floor
+Incremental QR OMP,638,5.8749,2,noise_floor
+Incremental QR OMP,639,3.5035,2,noise_floor
+Incremental QR OMP,640,5.3481,2,noise_floor
+Incremental QR OMP,641,6.6588,2,noise_floor
+Incremental QR OMP,642,6.8336,2,noise_floor
+Incremental QR OMP,643,10.3852,2,noise_floor
+Incremental QR OMP,644,6.9606,2,noise_floor
+Incremental QR OMP,645,8.2769,2,noise_floor
+Incremental QR OMP,646,3.9255,2,noise_floor
+Incremental QR OMP,647,3.9459,2,noise_floor
+Incremental QR OMP,648,7.8138,2,noise_floor
+Incremental QR OMP,649,5.042,2,noise_floor
+Incremental QR OMP,650,12.4959,2,noise_floor
+Incremental QR OMP,651,7.8647,2,noise_floor
+Incremental QR OMP,652,8.8431,2,noise_floor
+Incremental QR OMP,653,4.5787,2,noise_floor
+Incremental QR OMP,654,4.4094,2,noise_floor
+Incremental QR OMP,655,7.3353,2,noise_floor
+Incremental QR OMP,656,6.6831,2,noise_floor
+Incremental QR OMP,657,10.7658,2,noise_floor
+Incremental QR OMP,658,8.0564,2,noise_floor
+Incremental QR OMP,659,8.5631,2,noise_floor
+Incremental QR OMP,660,4.0042,2,noise_floor
+Incremental QR OMP,661,5.0037,2,noise_floor
+Incremental QR OMP,662,7.4775,2,noise_floor
+Incremental QR OMP,663,4.9831,2,noise_floor
+Incremental QR OMP,664,11.9405,2,noise_floor
+Incremental QR OMP,665,6.9512,2,noise_floor
+Incremental QR OMP,666,10.2879,2,noise_floor
+Incremental QR OMP,667,5.4793,2,noise_floor
+Incremental QR OMP,668,8.0293,2,noise_floor
+Incremental QR OMP,669,5.9426,2,noise_floor
+Incremental QR OMP,670,10.7975,2,noise_floor
+Incremental QR OMP,671,7.5847,2,noise_floor
+Incremental QR OMP,672,8.8574,2,noise_floor
+Incremental QR OMP,673,4.093,2,noise_floor
+Incremental QR OMP,674,3.9357,2,noise_floor
+Incremental QR OMP,675,5.341,2,noise_floor
+Incremental QR OMP,676,6.3614,2,noise_floor
+Incremental QR OMP,677,9.2048,2,noise_floor
+Incremental QR OMP,678,10.1623,2,noise_floor
+Incremental QR OMP,679,10.3751,2,noise_floor
+Incremental QR OMP,680,4.8012,2,noise_floor
+Incremental QR OMP,681,3.8139,2,noise_floor
+Incremental QR OMP,682,6.4777,2,noise_floor
+Incremental QR OMP,683,7.9756,2,noise_floor
+Incremental QR OMP,684,10.871,2,noise_floor
+Incremental QR OMP,685,8.8807,2,noise_floor
+Incremental QR OMP,686,12.2368,2,noise_floor
+Incremental QR OMP,687,5.5112,2,noise_floor
+Incremental QR OMP,688,8.7046,2,noise_floor
+Incremental QR OMP,689,7.4643,2,noise_floor
+Incremental QR OMP,690,11.4324,2,noise_floor
+Incremental QR OMP,691,8.7238,2,noise_floor
+Incremental QR OMP,692,6.6243,2,noise_floor
+Incremental QR OMP,693,3.8278,2,noise_floor
+Incremental QR OMP,694,5.4261,2,noise_floor
+Incremental QR OMP,695,7.9768,2,noise_floor
+Incremental QR OMP,696,6.6983,2,noise_floor
+Incremental QR OMP,697,10.2333,2,noise_floor
+Incremental QR OMP,698,8.1469,2,noise_floor
+Incremental QR OMP,699,8.4601,2,noise_floor
+Incremental QR OMP,700,3.8164,2,noise_floor
+Incremental QR OMP,701,4.5435,2,noise_floor
+Incremental QR OMP,702,7.2288,2,noise_floor
+Incremental QR OMP,703,6.0551,2,noise_floor
+Incremental QR OMP,704,10.3206,2,noise_floor
+Incremental QR OMP,705,7.0531,2,noise_floor
+Incremental QR OMP,706,8.1543,2,noise_floor
+Incremental QR OMP,707,5.3194,2,noise_floor
+Incremental QR OMP,708,4.0698,2,noise_floor
+Incremental QR OMP,709,10.2804,2,noise_floor
+Incremental QR OMP,710,6.5886,2,noise_floor
+Incremental QR OMP,711,10.8435,2,noise_floor
+Incremental QR OMP,712,8.6378,2,noise_floor
+Incremental QR OMP,713,9.291,2,noise_floor
+Incremental QR OMP,714,4.6664,2,noise_floor
+Incremental QR OMP,715,9.2284,2,noise_floor
+Incremental QR OMP,716,6.6793,2,noise_floor
+Incremental QR OMP,717,10.9093,2,noise_floor
+Incremental QR OMP,718,9.4361,2,noise_floor
+Incremental QR OMP,719,8.1412,2,noise_floor
+Incremental QR OMP,720,4.7987,2,noise_floor
+Incremental QR OMP,721,8.5764,2,noise_floor
+Incremental QR OMP,722,8.3027,2,noise_floor
+Incremental QR OMP,723,10.7046,2,noise_floor
+Incremental QR OMP,724,7.0711,2,noise_floor
+Incremental QR OMP,725,9.0211,2,noise_floor
+Incremental QR OMP,726,3.8287,2,noise_floor
+Incremental QR OMP,727,4.0266,2,noise_floor
+Incremental QR OMP,728,7.6099,2,noise_floor
+Incremental QR OMP,729,5.8174,2,noise_floor
+Incremental QR OMP,730,10.6033,2,noise_floor
+Incremental QR OMP,731,6.7809,2,noise_floor
+Incremental QR OMP,732,8.5921,2,noise_floor
+Incremental QR OMP,733,3.8392,2,noise_floor
+Incremental QR OMP,734,3.735,2,noise_floor
+Incremental QR OMP,735,5.658,2,noise_floor
+Incremental QR OMP,736,6.2857,2,noise_floor
+Incremental QR OMP,737,7.8697,2,noise_floor
+Incremental QR OMP,738,10.2172,2,noise_floor
+Incremental QR OMP,739,12.4265,2,noise_floor
+Incremental QR OMP,740,6.7513,2,noise_floor
+Incremental QR OMP,741,5.4601,2,noise_floor
+Incremental QR OMP,742,6.7991,2,noise_floor
+Incremental QR OMP,743,6.3972,2,noise_floor
+Incremental QR OMP,744,10.2898,2,noise_floor
+Incremental QR OMP,745,7.8499,2,noise_floor
+Incremental QR OMP,746,8.4135,2,noise_floor
+Incremental QR OMP,747,4.8766,2,noise_floor
+Incremental QR OMP,748,5.2873,2,noise_floor
+Incremental QR OMP,749,7.9236,2,noise_floor
+Incremental QR OMP,750,7.6537,2,noise_floor
+Incremental QR OMP,751,10.3707,2,noise_floor
+Incremental QR OMP,752,8.3131,2,noise_floor
+Incremental QR OMP,753,8.1441,2,noise_floor
+Incremental QR OMP,754,4.4619,2,noise_floor
+Incremental QR OMP,755,8.5751,2,noise_floor
+Incremental QR OMP,756,6.9398,2,noise_floor
+Incremental QR OMP,757,9.5308,2,noise_floor
+Incremental QR OMP,758,7.3153,2,noise_floor
+Incremental QR OMP,759,8.0663,2,noise_floor
+Incremental QR OMP,760,3.9375,2,noise_floor
+Incremental QR OMP,761,4.2548,2,noise_floor
+Incremental QR OMP,762,4.8664,2,noise_floor
+Incremental QR OMP,763,6.4355,2,noise_floor
+Incremental QR OMP,764,7.162,2,noise_floor
+Incremental QR OMP,765,9.62,2,noise_floor
+Incremental QR OMP,766,7.0521,2,noise_floor
+Incremental QR OMP,767,8.5245,2,noise_floor
+Incremental QR OMP,768,4.3779,2,noise_floor
+Incremental QR OMP,769,4.0762,2,noise_floor
+Incremental QR OMP,770,8.1529,2,noise_floor
+Incremental QR OMP,771,5.1371,2,noise_floor
+Incremental QR OMP,772,10.8854,2,noise_floor
+Incremental QR OMP,773,7.3865,2,noise_floor
+Incremental QR OMP,774,9.4538,2,noise_floor
+Incremental QR OMP,775,4.1374,2,noise_floor
+Incremental QR OMP,776,3.7444,2,noise_floor
+Incremental QR OMP,777,7.9656,2,noise_floor
+Incremental QR OMP,778,7.2498,2,noise_floor
+Incremental QR OMP,779,11.6397,2,noise_floor
+Incremental QR OMP,780,9.533,2,noise_floor
+Incremental QR OMP,781,9.3189,2,noise_floor
+Incremental QR OMP,782,4.687,2,noise_floor
+Incremental QR OMP,783,8.0923,2,noise_floor
+Incremental QR OMP,784,5.8868,2,noise_floor
+Incremental QR OMP,785,10.4541,2,noise_floor
+Incremental QR OMP,786,10.7019,2,noise_floor
+Incremental QR OMP,787,9.5677,2,noise_floor
+Incremental QR OMP,788,4.1895,2,noise_floor
+Incremental QR OMP,789,6.5086,2,noise_floor
+Incremental QR OMP,790,7.2208,2,noise_floor
+Incremental QR OMP,791,11.6815,2,noise_floor
+Incremental QR OMP,792,7.5794,2,noise_floor
+Incremental QR OMP,793,9.8556,2,noise_floor
+Incremental QR OMP,794,3.9419,2,noise_floor
+Incremental QR OMP,795,3.7462,2,noise_floor
+Incremental QR OMP,796,7.3101,2,noise_floor
+Incremental QR OMP,797,5.3228,2,noise_floor
+Incremental QR OMP,798,8.8168,2,noise_floor
+Incremental QR OMP,799,10.266,2,noise_floor
+Incremental QR OMP,800,10.0713,2,noise_floor
+Incremental QR OMP,801,4.4881,2,noise_floor
+Incremental QR OMP,802,4.4343,2,noise_floor
+Incremental QR OMP,803,7.7663,2,noise_floor
+Incremental QR OMP,804,5.2968,2,noise_floor
+Incremental QR OMP,805,10.2341,2,noise_floor
+Incremental QR OMP,806,8.5581,2,noise_floor
+Incremental QR OMP,807,8.3418,2,noise_floor
+Incremental QR OMP,808,5.6066,2,noise_floor
+Incremental QR OMP,809,4.0436,2,noise_floor
+Incremental QR OMP,810,7.9841,2,noise_floor
+Incremental QR OMP,811,5.3766,2,noise_floor
+Incremental QR OMP,812,10.9083,2,noise_floor
+Incremental QR OMP,813,9.483,2,noise_floor
+Incremental QR OMP,814,9.7481,2,noise_floor
+Incremental QR OMP,815,4.6711,2,noise_floor
+Incremental QR OMP,816,6.9472,2,noise_floor
+Incremental QR OMP,817,8.3853,2,noise_floor
+Incremental QR OMP,818,10.7348,2,noise_floor
+Incremental QR OMP,819,6.7676,2,noise_floor
+Incremental QR OMP,820,9.8808,2,noise_floor
+Incremental QR OMP,821,6.3431,2,noise_floor
+Incremental QR OMP,822,4.6567,2,noise_floor
+Incremental QR OMP,823,8.8179,2,noise_floor
+Incremental QR OMP,824,7.7309,2,noise_floor
+Incremental QR OMP,825,9.7186,2,noise_floor
+Incremental QR OMP,826,8.4048,2,noise_floor
+Incremental QR OMP,827,8.9763,2,noise_floor
+Incremental QR OMP,828,4.2667,2,noise_floor
+Incremental QR OMP,829,7.2101,2,noise_floor
+Incremental QR OMP,830,5.5124,2,noise_floor
+Incremental QR OMP,831,7.6441,2,noise_floor
+Incremental QR OMP,832,8.7968,2,noise_floor
+Incremental QR OMP,833,8.0205,2,noise_floor
+Incremental QR OMP,834,7.4847,2,noise_floor
+Incremental QR OMP,835,4.1204,2,noise_floor
+Incremental QR OMP,836,5.3071,2,noise_floor
+Incremental QR OMP,837,7.0496,2,noise_floor
+Incremental QR OMP,838,6.4158,2,noise_floor
+Incremental QR OMP,839,10.3376,2,noise_floor
+Incremental QR OMP,840,7.0314,2,noise_floor
+Incremental QR OMP,841,8.9537,2,noise_floor
+Incremental QR OMP,842,4.1276,2,noise_floor
+Incremental QR OMP,843,6.3402,2,noise_floor
+Incremental QR OMP,844,8.7391,2,noise_floor
+Incremental QR OMP,845,8.9939,2,noise_floor
+Incremental QR OMP,846,8.4543,2,noise_floor
+Incremental QR OMP,847,8.9733,2,noise_floor
+Incremental QR OMP,848,7.4068,2,noise_floor
+Incremental QR OMP,849,3.9246,2,noise_floor
+Incremental QR OMP,850,8.5521,2,noise_floor
+Incremental QR OMP,851,7.3476,2,noise_floor
+Incremental QR OMP,852,9.78,2,noise_floor
+Incremental QR OMP,853,7.0235,2,noise_floor
+Incremental QR OMP,854,8.4163,2,noise_floor
+Incremental QR OMP,855,3.8798,2,noise_floor
+Incremental QR OMP,856,3.733,2,noise_floor
+Incremental QR OMP,857,5.8912,2,noise_floor
+Incremental QR OMP,858,6.4064,2,noise_floor
+Incremental QR OMP,859,7.2653,2,noise_floor
+Incremental QR OMP,860,9.7858,2,noise_floor
+Incremental QR OMP,861,7.4573,2,noise_floor
+Incremental QR OMP,862,7.0013,2,noise_floor
+Incremental QR OMP,863,3.8428,2,noise_floor
+Incremental QR OMP,864,3.7367,2,noise_floor
+Incremental QR OMP,865,7.8618,2,noise_floor
+Incremental QR OMP,866,5.2117,2,noise_floor
+Incremental QR OMP,867,10.8469,2,noise_floor
+Incremental QR OMP,868,8.1967,2,noise_floor
+Incremental QR OMP,869,8.9731,2,noise_floor
+Incremental QR OMP,870,4.0811,2,noise_floor
+Incremental QR OMP,871,4.0465,2,noise_floor
+Incremental QR OMP,872,6.1076,2,noise_floor
+Incremental QR OMP,873,5.3306,2,noise_floor
+Incremental QR OMP,874,7.1414,2,noise_floor
+Incremental QR OMP,875,9.9284,2,noise_floor
+Incremental QR OMP,876,7.595,2,noise_floor
+Incremental QR OMP,877,7.6491,2,noise_floor
+Incremental QR OMP,878,3.752,2,noise_floor
+Incremental QR OMP,879,3.6279,2,noise_floor
+Incremental QR OMP,880,7.8509,2,noise_floor
+Incremental QR OMP,881,4.8934,2,noise_floor
+Incremental QR OMP,882,11.0453,2,noise_floor
+Incremental QR OMP,883,8.2,2,noise_floor
+Incremental QR OMP,884,9.6133,2,noise_floor
+Incremental QR OMP,885,4.2768,2,noise_floor
+Incremental QR OMP,886,4.0003,2,noise_floor
+Incremental QR OMP,887,8.9926,2,noise_floor
+Incremental QR OMP,888,5.293,2,noise_floor
+Incremental QR OMP,889,11.0745,2,noise_floor
+Incremental QR OMP,890,8.1614,2,noise_floor
+Incremental QR OMP,891,9.5699,2,noise_floor
+Incremental QR OMP,892,4.8232,2,noise_floor
+Incremental QR OMP,893,4.8652,2,noise_floor
+Incremental QR OMP,894,7.1069,2,noise_floor
+Incremental QR OMP,895,6.6135,2,noise_floor
+Incremental QR OMP,896,10.1239,2,noise_floor
+Incremental QR OMP,897,6.8309,2,noise_floor
+Incremental QR OMP,898,8.7181,2,noise_floor
+Incremental QR OMP,899,3.8896,2,noise_floor
+Incremental QR OMP,900,3.5389,2,noise_floor
+Incremental QR OMP,901,7.894,2,noise_floor
+Incremental QR OMP,902,6.6531,2,noise_floor
+Incremental QR OMP,903,12.7261,2,noise_floor
+Incremental QR OMP,904,7.3064,2,noise_floor
+Incremental QR OMP,905,9.8606,2,noise_floor
+Incremental QR OMP,906,4.7596,2,noise_floor
+Incremental QR OMP,907,7.55,2,noise_floor
+Incremental QR OMP,908,6.1964,2,noise_floor
+Incremental QR OMP,909,9.1334,2,noise_floor
+Incremental QR OMP,910,8.5274,2,noise_floor
+Incremental QR OMP,911,7.7737,2,noise_floor
+Incremental QR OMP,912,5.8244,2,noise_floor
+Incremental QR OMP,913,4.4376,2,noise_floor
+Incremental QR OMP,914,5.8382,2,noise_floor
+Incremental QR OMP,915,6.5753,2,noise_floor
+Incremental QR OMP,916,9.898,2,noise_floor
+Incremental QR OMP,917,9.3349,2,noise_floor
+Incremental QR OMP,918,8.7983,2,noise_floor
+Incremental QR OMP,919,8.293,2,noise_floor
+Incremental QR OMP,920,4.0369,2,noise_floor
+Incremental QR OMP,921,8.152,2,noise_floor
+Incremental QR OMP,922,6.5594,2,noise_floor
+Incremental QR OMP,923,11.9192,2,noise_floor
+Incremental QR OMP,924,16.0055,2,noise_floor
+Incremental QR OMP,925,8.0624,2,noise_floor
+Incremental QR OMP,926,9.5748,2,noise_floor
+Incremental QR OMP,927,9.6811,2,noise_floor
+Incremental QR OMP,928,10.1334,2,noise_floor
+Incremental QR OMP,929,9.1927,2,noise_floor
+Incremental QR OMP,930,4.8485,2,noise_floor
+Incremental QR OMP,931,4.6889,2,noise_floor
+Incremental QR OMP,932,8.0218,2,noise_floor
+Incremental QR OMP,933,5.5123,2,noise_floor
+Incremental QR OMP,934,11.3075,2,noise_floor
+Incremental QR OMP,935,8.264,2,noise_floor
+Incremental QR OMP,936,8.8021,2,noise_floor
+Incremental QR OMP,937,4.1466,2,noise_floor
+Incremental QR OMP,938,3.681,2,noise_floor
+Incremental QR OMP,939,7.2397,2,noise_floor
+Incremental QR OMP,940,5.762,2,noise_floor
+Incremental QR OMP,941,12.0167,2,noise_floor
+Incremental QR OMP,942,8.1345,2,noise_floor
+Incremental QR OMP,943,9.21,2,noise_floor
+Incremental QR OMP,944,3.8717,2,noise_floor
+Incremental QR OMP,945,3.663,2,noise_floor
+Incremental QR OMP,946,8.0345,2,noise_floor
+Incremental QR OMP,947,7.0718,2,noise_floor
+Incremental QR OMP,948,13.9422,2,noise_floor
+Incremental QR OMP,949,10.5122,2,noise_floor
+Incremental QR OMP,950,9.211,2,noise_floor
+Incremental QR OMP,951,9.2416,2,noise_floor
+Incremental QR OMP,952,5.6495,2,noise_floor
+Incremental QR OMP,953,12.2251,2,noise_floor
+Incremental QR OMP,954,7.3731,2,noise_floor
+Incremental QR OMP,955,9.1132,2,noise_floor
+Incremental QR OMP,956,4.4846,2,noise_floor
+Incremental QR OMP,957,3.9758,2,noise_floor
+Incremental QR OMP,958,7.5889,2,noise_floor
+Incremental QR OMP,959,4.9285,2,noise_floor
+Incremental QR OMP,960,10.1617,2,noise_floor
+Incremental QR OMP,961,8.2452,2,noise_floor
+Incremental QR OMP,962,8.6372,2,noise_floor
+Incremental QR OMP,963,5.5916,2,noise_floor
+Incremental QR OMP,964,3.5399,2,noise_floor
+Incremental QR OMP,965,5.5107,2,noise_floor
+Incremental QR OMP,966,6.5535,2,noise_floor
+Incremental QR OMP,967,7.0012,2,noise_floor
+Incremental QR OMP,968,10.184,2,noise_floor
+Incremental QR OMP,969,7.9399,2,noise_floor
+Incremental QR OMP,970,6.7903,2,noise_floor
+Incremental QR OMP,971,3.772,2,noise_floor
+Incremental QR OMP,972,3.6109,2,noise_floor
+Incremental QR OMP,973,7.8626,2,noise_floor
+Incremental QR OMP,974,4.6465,2,noise_floor
+Incremental QR OMP,975,11.8708,2,noise_floor
+Incremental QR OMP,976,7.4028,2,noise_floor
+Incremental QR OMP,977,8.9833,2,noise_floor
+Incremental QR OMP,978,4.0333,2,noise_floor
+Incremental QR OMP,979,4.7197,2,noise_floor
+Incremental QR OMP,980,9.2402,2,noise_floor
+Incremental QR OMP,981,5.3162,2,noise_floor
+Incremental QR OMP,982,10.0938,2,noise_floor
+Incremental QR OMP,983,8.8087,2,noise_floor
+Incremental QR OMP,984,10.3022,2,noise_floor
+Incremental QR OMP,985,4.0649,2,noise_floor
+Incremental QR OMP,986,3.8036,2,noise_floor
+Incremental QR OMP,987,8.9156,2,noise_floor
+Incremental QR OMP,988,8.0715,2,noise_floor
+Incremental QR OMP,989,9.8252,2,noise_floor
+Incremental QR OMP,990,7.2739,2,noise_floor
+Incremental QR OMP,991,7.5046,2,noise_floor
+Incremental QR OMP,992,4.0046,2,noise_floor
+Incremental QR OMP,993,4.2542,2,noise_floor
+Incremental QR OMP,994,7.7837,2,noise_floor
+Incremental QR OMP,995,5.1645,2,noise_floor
+Incremental QR OMP,996,11.9321,2,noise_floor
+Incremental QR OMP,997,7.1013,2,noise_floor
+Incremental QR OMP,998,9.4406,2,noise_floor
+Incremental QR OMP,999,4.2958,2,noise_floor

@@ -1,0 +1,88 @@
+{
+  "schema_version": "stage3_fixedrd_counterexample_v1",
+  "run_id": "stage3_fixedrd_counterexample_20260726T121951766690Z",
+  "generated_utc": "2026-07-26T12:19:53.692996+00:00",
+  "protocol_version": "rg_lg_somp_mvp_v6",
+  "scenario": {
+    "snr_db": 15.0,
+    "path_count": 4,
+    "rho_gain": 0.95,
+    "pilot_ratio": 0.25,
+    "frames_per_track": 32,
+    "jump_frame": 16,
+    "jump_path_index": 1,
+    "minimum_jump_distance_samples": 10.0,
+    "drift": "Uniform[-1/q, +1/q] samples per frame, reflected",
+    "seeds": [
+      17,
+      31,
+      53,
+      73,
+      107
+    ],
+    "local_radius_fine_cells": 4,
+    "expanded_radius_fine_cells": 12,
+    "radius_in_samples": 1.0
+  },
+  "tracks": [
+    {
+      "seed": 17,
+      "jump_distance_samples": 32.60223111844756,
+      "jump_distance_fine_cells": 130.40892447379025,
+      "jump_target_distance_to_surviving_paths_samples": 6.370845989458886,
+      "fixed_rd_recall_diag_before_jump_mean": 1.0,
+      "fixed_rd_recall_diag_after_jump_mean": 0.890625,
+      "fixed_rd_jumped_path_lost_frames": 6,
+      "frames_after_jump": 16
+    },
+    {
+      "seed": 31,
+      "jump_distance_samples": 26.08159782348345,
+      "jump_distance_fine_cells": 104.3263912939338,
+      "jump_target_distance_to_surviving_paths_samples": 54.85662545594505,
+      "fixed_rd_recall_diag_before_jump_mean": 1.0,
+      "fixed_rd_recall_diag_after_jump_mean": 0.75,
+      "fixed_rd_jumped_path_lost_frames": 16,
+      "frames_after_jump": 16
+    },
+    {
+      "seed": 53,
+      "jump_distance_samples": 53.1607124292599,
+      "jump_distance_fine_cells": 212.6428497170396,
+      "jump_target_distance_to_surviving_paths_samples": 25.172361545749865,
+      "fixed_rd_recall_diag_before_jump_mean": 1.0,
+      "fixed_rd_recall_diag_after_jump_mean": 0.703125,
+      "fixed_rd_jumped_path_lost_frames": 16,
+      "frames_after_jump": 16
+    },
+    {
+      "seed": 73,
+      "jump_distance_samples": 95.60370028164175,
+      "jump_distance_fine_cells": 382.414801126567,
+      "jump_target_distance_to_surviving_paths_samples": 43.026739420108726,
+      "fixed_rd_recall_diag_before_jump_mean": 1.0,
+      "fixed_rd_recall_diag_after_jump_mean": 0.640625,
+      "fixed_rd_jumped_path_lost_frames": 16,
+      "frames_after_jump": 16
+    },
+    {
+      "seed": 107,
+      "jump_distance_samples": 19.880980154882337,
+      "jump_distance_fine_cells": 79.52392061952935,
+      "jump_target_distance_to_surviving_paths_samples": 10.949948903446284,
+      "fixed_rd_recall_diag_before_jump_mean": 0.9833333333333333,
+      "fixed_rd_recall_diag_after_jump_mean": 0.8125,
+      "fixed_rd_jumped_path_lost_frames": 12,
+      "frames_after_jump": 16
+    }
+  ],
+  "median_after_jump": {
+    "full_somp_nmse_db": -24.038765548644925,
+    "fixed_rd_nmse_db": -10.815577299569599
+  },
+  "notes": [
+    "Demonstration precheck for 03 \u00a729 item 4; not a Stage-3 gate.",
+    "Fixed-RD-SOMP: anchor frame full search, then strictly local candidates from its own previous support; no scout/monitor/reset.",
+    "The across-frame gain chain continues the per-block AR(1) recursion; move it into src with tests when the E1 event generator is built."
+  ]
+}

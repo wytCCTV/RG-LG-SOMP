@@ -1,0 +1,379 @@
+{
+  "authoritative_identity": {
+    "authoritative_files": {
+      "blue_1.mat": {
+        "md5": "6776481ad636e40b1d6038fa37121fb7",
+        "size_bytes": 206132594
+      },
+      "blue_noise.mat": {
+        "md5": "039ffcd3d74cb87f418b052933e0b750",
+        "size_bytes": 155097
+      }
+    },
+    "authority": {
+      "api_url": "https://zenodo.org/api/records/21287414",
+      "doi": "10.5281/zenodo.21287414",
+      "license": "CC-BY-4.0",
+      "metadata_retrieved_utc": "2026-07-22T09:57:31.0941571Z",
+      "record_id": "21287414",
+      "record_url": "https://zenodo.org/records/21287414",
+      "title": "Underwater Acoustic Channel Repository",
+      "version": "1.0"
+    },
+    "identity_checks": {
+      "all_authoritative_fields_match": true,
+      "blue_1_md5_matches": true,
+      "blue_1_size_matches": true,
+      "blue_noise_md5_matches": true,
+      "blue_noise_size_matches": true
+    },
+    "identity_method": "exact file size plus authoritative MD5 for both files",
+    "observed_files": {
+      "blue_1.mat": {
+        "md5": "6776481ad636e40b1d6038fa37121fb7",
+        "size_bytes": 206132594
+      },
+      "blue_noise.mat": {
+        "md5": "039ffcd3d74cb87f418b052933e0b750",
+        "size_bytes": 155097
+      }
+    },
+    "obsolete_document_conflict": {
+      "obsolete_documented_md5": {
+        "blue_1.mat": "6baaf95f392f0eb92498b85eda185e6f",
+        "blue_noise.mat": "354346005399358e36d0494ad9336c76"
+      },
+      "reason": "Older local prose and a bundled quick-start cite this superseded record/checksum pair. It is retained only for audit history and is not an accepted Gate-0 identity candidate.",
+      "record_id": "19643731",
+      "status": "obsolete"
+    },
+    "resolution_status": "authoritative_record_verified"
+  },
+  "checks": {
+    "authoritative_zenodo_21287414_identity": true,
+    "channel_numeric_values_finite": true,
+    "channel_required_datasets": true,
+    "cross_correlation_finite_nonzero": true,
+    "fixed_array_index_zero": true,
+    "fixed_replay_start_in_range": true,
+    "input_file_hashes_unchanged_during_verification": true,
+    "input_files_exist": true,
+    "main_repo_commit_and_dirty_state_recorded": true,
+    "metadata_and_axis_consistency": true,
+    "noise_numeric_values_finite": true,
+    "noise_output_finite": true,
+    "noise_output_nonzero_power": true,
+    "noise_required_datasets": true,
+    "noise_seed_reproducible": true,
+    "noise_shape_matches_replay": true,
+    "official_unpack_finite": true,
+    "official_unpack_nonzero_power": true,
+    "official_unpack_shape_delay_one_time": true,
+    "physical_cpu_and_ram_recorded": true,
+    "received_waveform_finite_nonzero": true,
+    "replay_diagnostics_panel_labels_present": true,
+    "replay_diagnostics_source_csv_written": true,
+    "replay_diagnostics_svg_pdf_png_written": true,
+    "replay_diagnostics_svg_text_editable": true,
+    "replay_output_finite": true,
+    "replay_output_nonzero_power": true,
+    "replay_shape_is_samples_by_one": true,
+    "replay_strictly_deterministic": true,
+    "script_and_config_hashes_recorded": true,
+    "thread_configuration_recorded": true,
+    "waterfall_source_csv_written": true,
+    "waterfall_svg_pdf_png_written": true,
+    "waterfall_svg_text_editable": true,
+    "welch_psd_finite_nonzero": true,
+    "welch_psd_majority_energy_within_fc_plus_minus_r": true,
+    "welch_psd_peak_within_fc_plus_minus_r": true
+  },
+  "data_snapshot": {
+    "fc_hz": 13000.0,
+    "fs_delay_hz": 9765.625,
+    "fs_time_hz": 48.828125,
+    "h_hat_shape": [
+      2553,
+      12,
+      320
+    ],
+    "noise_Fs_hz": 48000.0,
+    "noise_R_hz": 4882.8125,
+    "noise_alpha": 2.0,
+    "noise_fc_hz": 13000.0
+  },
+  "execution": {
+    "completed_utc": "2026-07-22T10:08:35+00:00",
+    "elapsed_seconds": 19.174081200000728,
+    "exit_code": 0,
+    "started_utc": "2026-07-22T10:08:16+00:00"
+  },
+  "figures": {
+    "cir_waterfall": {
+      "contract": {
+        "archetype": "single hero image plate plus quantitative color scale",
+        "backend": "Python/matplotlib exclusively",
+        "core_conclusion": "The local Blue file yields a finite, structured time-varying CIR through the official unpack interface for hydrophone 0.",
+        "evidence_role": "Gate-0 measured-data integrity and replay readiness",
+        "final_height_mm": 108.0,
+        "final_width_mm": 183.0,
+        "source_data": "gate0_cir_waterfall_source.csv"
+      },
+      "exports": {
+        "pdf": {
+          "file": "gate0_cir_waterfall.pdf",
+          "size_bytes": 73170
+        },
+        "png": {
+          "file": "gate0_cir_waterfall.png",
+          "size_bytes": 259677
+        },
+        "svg": {
+          "file": "gate0_cir_waterfall.svg",
+          "size_bytes": 106881
+        }
+      },
+      "qa": {
+        "all_exports_nonempty": true,
+        "no_rainbow_colormap": true,
+        "raster_resolution_dpi": 600,
+        "svg_contains_editable_text": true
+      }
+    },
+    "official_replay_diagnostics": {
+      "contract": {
+        "archetype": "quantitative grid",
+        "backend": "Python/matplotlib exclusively",
+        "core_conclusion": "The fixed official replay is finite and nonzero, has a detectable correlation peak, and concentrates its Welch peak and majority energy inside fc±R.",
+        "evidence_chain": {
+          "panel_a": "received waveform integrity",
+          "panel_b": "cross-correlation detectability",
+          "panel_c": "carrier-band spectral consistency"
+        },
+        "final_height_mm": 160.0,
+        "final_width_mm": 183.0,
+        "source_data": "gate0_replay_diagnostics_source.csv"
+      },
+      "exports": {
+        "pdf": {
+          "file": "gate0_replay_diagnostics.pdf",
+          "size_bytes": 95386
+        },
+        "png": {
+          "file": "gate0_replay_diagnostics.png",
+          "size_bytes": 680055
+        },
+        "svg": {
+          "file": "gate0_replay_diagnostics.svg",
+          "size_bytes": 131503
+        }
+      },
+      "qa": {
+        "all_exports_nonempty": true,
+        "no_rainbow_colormap": true,
+        "panel_labels_present": true,
+        "raster_resolution_dpi": 600,
+        "svg_contains_editable_text": true
+      }
+    }
+  },
+  "gate": {
+    "failed_checks": [],
+    "name": "Gate 0 — environment and measured-data readiness",
+    "status": "PASS",
+    "warning_count": 1
+  },
+  "generated_utc": "2026-07-22T10:08:35+00:00",
+  "manifests": {
+    "data": "data_manifest.json",
+    "environment": "environment_manifest.json"
+  },
+  "replay_diagnostics_source": {
+    "file": "gate0_replay_diagnostics_source.csv",
+    "metrics": {
+      "band_lower_hz": 8117.1875,
+      "band_upper_hz": 17882.8125,
+      "correlation_peak_lag_samples": 1235,
+      "correlation_peak_magnitude": 398.61508522466187,
+      "correlation_peak_to_rms": 10.140307118093753,
+      "in_band_energy_fraction": 0.9999996256102639,
+      "psd_peak_frequency_hz": 13441.40625
+    },
+    "panels": [
+      "received_waveform",
+      "cross_correlation",
+      "welch_psd"
+    ],
+    "protocol": {
+      "R_hz": 4882.8125,
+      "fc_hz": 13000.0,
+      "fs_hz": 48000.0,
+      "psd_band_definition": "one-sided Welch; accepted band is fc-R through fc+R",
+      "welch_nfft": 8192,
+      "welch_nperseg": 2048,
+      "welch_window": "hann"
+    },
+    "rows": 13740
+  },
+  "run_id": "gate0_20260722T100816765573Z_33f05f16",
+  "schema_version": "gate0_verification_summary_v2",
+  "smoke": {
+    "checks": {
+      "cross_correlation_finite_nonzero": true,
+      "fixed_array_index_zero": true,
+      "fixed_replay_start_in_range": true,
+      "noise_output_finite": true,
+      "noise_output_nonzero_power": true,
+      "noise_seed_reproducible": true,
+      "noise_shape_matches_replay": true,
+      "official_unpack_finite": true,
+      "official_unpack_nonzero_power": true,
+      "official_unpack_shape_delay_one_time": true,
+      "received_waveform_finite_nonzero": true,
+      "replay_output_finite": true,
+      "replay_output_nonzero_power": true,
+      "replay_shape_is_samples_by_one": true,
+      "replay_strictly_deterministic": true,
+      "welch_psd_finite_nonzero": true,
+      "welch_psd_majority_energy_within_fc_plus_minus_r": true,
+      "welch_psd_peak_within_fc_plus_minus_r": true
+    },
+    "noise": {
+      "determinism": {
+        "array_equal": true,
+        "max_abs_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "same_shape": true
+      },
+      "summary": {
+        "all_finite": true,
+        "dtype": "float64",
+        "finite_count": 4060,
+        "mean_square_power": 1.2075256908533765,
+        "nonfinite_count": 0,
+        "peak_absolute_value": 3.8629911860087707,
+        "shape": [
+          4060,
+          1
+        ],
+        "total_values": 4060
+      }
+    },
+    "probe_input": {
+      "all_finite": true,
+      "dtype": "float64",
+      "finite_count": 2484,
+      "mean_square_power": 0.29114803895629987,
+      "nonfinite_count": 0,
+      "peak_absolute_value": 1.671963549393982,
+      "shape": [
+        2484
+      ],
+      "total_values": 2484
+    },
+    "protocol": {
+      "array_index": 0,
+      "carrier_hz": 13000.0,
+      "generator": "numpy.random.default_rng",
+      "leading_and_trailing_padding_s": 0.01,
+      "maximum_start_exclusive": 509774,
+      "modulation": "deterministic_seeded_bpsk_probe",
+      "noise_rng_note": "The official noisegen API uses NumPy's legacy global RNG. The global state was saved, seeded immediately before each smoke call, and restored.",
+      "noise_seed": 20260722,
+      "passband_sample_rate_hz": 48000.0,
+      "power_contract": "No replay-output normalization and no arbitrary 0.05 noise multiplier; reported values are unscaled smoke-test powers, not a target SNR.",
+      "replay_start": 10000,
+      "seed": 20260722,
+      "symbol_count": 127,
+      "symbol_rate_hz": 4000.0,
+      "unpack_fs_time_hz": 5.0
+    },
+    "replay": {
+      "determinism": {
+        "array_equal": true,
+        "max_abs_difference": 0.0,
+        "relative_l2_difference": 0.0,
+        "same_shape": true
+      },
+      "summary": {
+        "all_finite": true,
+        "dtype": "float64",
+        "finite_count": 4060,
+        "mean_square_power": 0.1450765165273771,
+        "nonfinite_count": 0,
+        "peak_absolute_value": 1.9752789129288701,
+        "shape": [
+          4060,
+          1
+        ],
+        "total_values": 4060
+      }
+    },
+    "replay_diagnostics": {
+      "checks": {
+        "cross_correlation_finite_nonzero": true,
+        "received_waveform_finite_nonzero": true,
+        "welch_psd_finite_nonzero": true,
+        "welch_psd_majority_energy_within_fc_plus_minus_r": true,
+        "welch_psd_peak_within_fc_plus_minus_r": true
+      },
+      "metrics": {
+        "band_lower_hz": 8117.1875,
+        "band_upper_hz": 17882.8125,
+        "correlation_peak_lag_samples": 1235,
+        "correlation_peak_magnitude": 398.61508522466187,
+        "correlation_peak_to_rms": 10.140307118093753,
+        "in_band_energy_fraction": 0.9999996256102639,
+        "psd_peak_frequency_hz": 13441.40625
+      },
+      "protocol": {
+        "R_hz": 4882.8125,
+        "fc_hz": 13000.0,
+        "fs_hz": 48000.0,
+        "psd_band_definition": "one-sided Welch; accepted band is fc-R through fc+R",
+        "welch_nfft": 8192,
+        "welch_nperseg": 2048,
+        "welch_window": "hann"
+      }
+    },
+    "unpack": {
+      "summary": {
+        "all_finite": true,
+        "dtype": "complex128",
+        "finite_count": 100608,
+        "mean_square_power": 0.0010500343527883077,
+        "nonfinite_count": 0,
+        "peak_absolute_value": 0.44398253481049915,
+        "shape": [
+          384,
+          1,
+          262
+        ],
+        "total_values": 100608
+      }
+    }
+  },
+  "terminology": {
+    "h_hat": "replay-reference estimated CIR, not physical ground truth",
+    "reported_power": "unscaled smoke-test mean-square power, not target SNR"
+  },
+  "warnings": [
+    {
+      "code": "OBSOLETE_LOCAL_DOC_RECORD_19643731",
+      "gate_blocking": false,
+      "message": "Older local prose and a bundled quick-start cite this superseded record/checksum pair. It is retained only for audit history and is not an accepted Gate-0 identity candidate."
+    }
+  ],
+  "waterfall_source": {
+    "display_floor_db": -40.0,
+    "fs_delay_hz": 9765.625,
+    "fs_time_hz": 5.0,
+    "relative_db_reference": "global CIR magnitude peak",
+    "rows": 100608,
+    "shape_delay_array_time": [
+      384,
+      1,
+      262
+    ]
+  }
+}

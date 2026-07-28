@@ -1,0 +1,4 @@
+algorithm,median_ms,p95_ms,minimum_ms,maximum_ms,measured_runs
+Reference OMP,6.7206,10.459195,3.3393,13.3768,1000
+Precomputed Gram OMP,2.09675,4.254825,1.1802,6.4512,1000
+Incremental QR OMP,7.62585,11.371294999999998,3.5035,16.0055,1000

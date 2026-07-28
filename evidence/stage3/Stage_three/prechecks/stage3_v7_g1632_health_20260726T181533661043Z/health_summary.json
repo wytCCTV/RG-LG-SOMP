@@ -1,0 +1,68 @@
+{
+  "schema_version": "stage3_v7_g1632_health_v1",
+  "run_id": "stage3_v7_g1632_health_20260726T181533661043Z",
+  "generated_utc": "2026-07-26T18:15:40.198564+00:00",
+  "purpose": "close the deviation-audit gaps: v7 claim-scale (G=1632) health prerequisites never before executed; report-only except the frozen on-grid admission",
+  "scale": {
+    "q": 8,
+    "G": 1632,
+    "scout_stride": 31,
+    "scout_offset": 1
+  },
+  "seed_streams": "SeedSequence suffixes 50/51 (fresh)",
+  "ongrid_admission": {
+    "frames": 250,
+    "per_rho_mean_recall_pm1": {
+      "rho=0.8": 1.0,
+      "rho=0.95": 1.0
+    },
+    "threshold": 0.9,
+    "prerequisite_pass": true,
+    "absolute_failures": 0
+  },
+  "dual_oracle": {
+    "frames": 250,
+    "basis_mismatch_gap_db": {
+      "median": 3.0468577315965533,
+      "p90": 5.0587920948737315
+    },
+    "search_gap_db": {
+      "median": 2.842170943040401e-14,
+      "p90": 1.976835245423022,
+      "negative_fraction": 0.216
+    },
+    "q4_reference": "registered q=4 precheck: basis approx 6.7 dB median, search approx 0",
+    "recall_half_cell_mean": 0.854,
+    "recall_one_cell_mean": 0.993,
+    "grid_collision_frames": 0
+  },
+  "scout_audit": {
+    "bound_samples": 1.9375,
+    "min_distance_median": 0.28437876248815996,
+    "min_distance_p90": 0.8344458404208835,
+    "min_distance_max": 1.532049672201893,
+    "max_below_bound": true,
+    "mod_q_class_counts": [
+      143,
+      128,
+      109,
+      125,
+      117,
+      144,
+      124,
+      110
+    ],
+    "mod_q_chisquare_p": 0.19315251219629517,
+    "fractional_residual_chisquare_p": 0.5416188343523306,
+    "per_mod_q_class_mean_scout_distance": {
+      "0": 0.36555268672747926,
+      "1": 0.3556784965563054,
+      "2": 0.36358822161754906,
+      "3": 0.41495011982070484,
+      "4": 0.36503713198300025,
+      "5": 0.40176523804122866,
+      "6": 0.3740465637024044,
+      "7": 0.40632616990010073
+    }
+  }
+}

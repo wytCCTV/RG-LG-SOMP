@@ -1,0 +1,92 @@
+{
+  "schema": "stage3_h2_precheck_v1",
+  "created_utc": "2026-07-26T08:22:59.750327+00:00",
+  "config_path": "C:\\Users\\shuaijie\\OneDrive\\桌面\\channel_estimation_analysis\\uwa-rg-lg-somp\\configs\\mvp.yaml",
+  "protocol_version": "rg_lg_somp_mvp_v6",
+  "limits": {
+    "candidate_count_necessary_condition": 0.35,
+    "h2_latency_ratio": 0.6
+  },
+  "timing_scope": "small fixed-K workload; precomputation setup excluded; not a formal Stage-3 claim",
+  "period_convention": "one full frame per R_force frames; max non-full run R_force-1",
+  "off_grid_stride_rule": {
+    "requirement": "gcd(scout_stride, fractional_oversampling) == 1",
+    "fractional_oversampling": 4
+  },
+  "machine": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:12:53) [MSC v.1942 64 bit (AMD64)]",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "arguments": {
+    "lengths": [
+      204
+    ],
+    "radii": [
+      4
+    ],
+    "scout_strides": [
+      15
+    ],
+    "force_periods": [
+      16
+    ],
+    "expanded_radii": [
+      12
+    ],
+    "expansion_rates": [
+      0.0
+    ],
+    "warmup_runs": 30,
+    "measured_runs": 100,
+    "workload_kmax": 4,
+    "seed": 20260726
+  },
+  "per_length": [
+    {
+      "length": 204,
+      "grid_size": 816,
+      "oversampling": 4,
+      "nfft": 1024,
+      "n_active": 512,
+      "pilot_ratio": 0.25,
+      "n_pilots": 128,
+      "n_fit": 102,
+      "n_monitor": 26,
+      "temporal_blocks": 4,
+      "path_count": 4,
+      "fixed_iterations": 4,
+      "full_median_ms": 2.3719,
+      "gram_reset_median_ms": 2.05445,
+      "reference_reset_median_ms": 7.67615,
+      "all_gram_setup_ms": 17.272,
+      "fit_gram_setup_ms": 14.2757,
+      "all_gram_bytes": 10653696,
+      "fit_gram_bytes": 10653696,
+      "all_gram_mib": 10.16015625,
+      "fit_gram_mib": 10.16015625,
+      "setup_in_online_timing": false,
+      "decision_timing_order": "rotating_interleaved_full_reset_local_within_each_cycle",
+      "support": [
+        64,
+        292,
+        524,
+        752
+      ],
+      "reported_radius": 4,
+      "reported_scout_stride": 15,
+      "local_only_ratio_at_reported_radius": 0.42634596736793284,
+      "local_scout_ratio_at_reported_grid": 0.48381044732071327
+    }
+  ],
+  "candidate_count_necessary_condition_and_h2_gram_rows_at_zero_expansion": 1,
+  "h1_status": "unknown_requires_dynamic_routing_experiment",
+  "h4_status": "unknown_requires_event_experiment"
+}

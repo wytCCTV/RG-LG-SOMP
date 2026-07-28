@@ -1,0 +1,22 @@
+== v7_g1632 ==
+  gate1_mean_candidate_ratio: 0.1893  CI95=[0.1654, 0.2158]
+  gate2_median_latency_ratio: 0.4404  CI95=[0.4186, 0.4662]
+  gate3a_median_delta_same_db: 0.0000  CI95=[0.0000, 0.0000]
+  gate4a_absolute_failure_rate: 0.0000  CI95=[0.0000, 0.0000]
+  gate4b_anchored_disaster_rate: 0.0100  CI95=[0.0020, 0.0200]
+  gate6_fixed_rd_anchored_disaster_rate: 0.1580  CI95=[0.0250, 0.3100]
+  gate3b_median_delta_anchor_db: -1.5985  CI95=[-1.8740, -1.2887]
+  RG-LG lat p50/p95/p99: 2.462 6.517 10.5944
+  连续失锁 max(RG-LG/Fixed-RD): 3 / 25
+  恢复帧数: {'jump': [0, 0, 1, 5], 'birth': [0, 0], 'death': [0, 1], 'multi': [0, 0]}
+== v8_g816 ==
+  gate1_mean_candidate_ratio: 0.2117  CI95=[0.1942, 0.2308]
+  gate2_median_latency_ratio: 0.6870  CI95=[0.6638, 0.7114]
+  gate3a_median_delta_same_db: 0.0000  CI95=[0.0000, 0.0000]
+  gate4a_absolute_failure_rate: 0.0000  CI95=[0.0000, 0.0000]
+  gate4b_anchored_disaster_rate: 0.0070  CI95=[0.0030, 0.0120]
+  gate6_fixed_rd_anchored_disaster_rate: 0.1550  CI95=[0.0250, 0.2980]
+  RG-LG lat p50/p95/p99: 2.6275 5.1649 9.4987
+  连续失锁 max(RG-LG/Fixed-RD): 1 / 25
+  恢复帧数: {'jump': [0, 0, 0, 2], 'birth': [0, 0], 'death': [0, 0], 'multi': [0, 1]}
+saved: Stage_Output/Stage_three/prechecks/stage3_v7v8_report_supplements_20260726T181306726690Z\supplements.json

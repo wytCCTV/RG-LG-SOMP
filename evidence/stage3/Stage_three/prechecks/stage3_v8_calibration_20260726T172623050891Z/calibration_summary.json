@@ -1,0 +1,77 @@
+{
+  "schema_version": "stage3_v8_calibration_v1",
+  "run_id": "stage3_v8_calibration_20260726T172623050891Z",
+  "smoke": false,
+  "generated_utc": "2026-07-26T17:26:37.326855+00:00",
+  "protocol": "rg_lg_somp_mvp_v8_escalation",
+  "preregistration": "docs/protocol_v8_escalation.md",
+  "calibration_seeds": [
+    211,
+    223,
+    227,
+    229,
+    233
+  ],
+  "track_mix_per_seed_rho": [
+    "drift",
+    "drift",
+    "drift",
+    "drift",
+    "jump",
+    "jump",
+    "death",
+    "multi"
+  ],
+  "probe_frames": 1200,
+  "event_frames": 40,
+  "rescue_event_frames": 30,
+  "death_event_frames": 10,
+  "state_noise_multiplier": {
+    "value": 1.129133,
+    "quantile": 0.99,
+    "rule": "pooled full-chain + local-chain healthy refit ratios (pre-run amendment 1 in protocol doc)",
+    "healthy_frames": 1160,
+    "old_1p10_reject_rate_on_pooled": 0.06508620689655173,
+    "new_reject_rate_on_pooled": 0.010344827586206896,
+    "full_chain": {
+      "p50": 1.0535417898655575,
+      "p99": 1.0990303921895028,
+      "reject_at_1p10": 0.0
+    },
+    "local_chain": {
+      "p50": 1.054609600060902,
+      "p99": 1.136416951879974,
+      "reject_at_1p10": 0.13017241379310346
+    }
+  },
+  "tau_monitor_candidates": {
+    "q0.8": 1.220113566540258,
+    "q0.85": 1.2429790939293879,
+    "q0.9": 1.2721846106897712,
+    "q0.95": 1.3247164080189995,
+    "q0.975": 1.3717457560972768,
+    "q0.99": 1.4260977203372447
+  },
+  "selected": {
+    "tau_monitor": 1.426098,
+    "tau_monitor_quantile": "q0.99",
+    "tau_scout": 1.5,
+    "false_accept_rate_absolute_label": 0.0,
+    "conjunction_far_report_only": 0.15151515151515152,
+    "rescue_event_recall": 0.9333333333333333,
+    "death_escalation_rate_report_only": 0.0,
+    "accepted_median_delta_db": 0.0,
+    "expected_candidate_ratio": 0.15211090686274512,
+    "probe_escalation_rate": 0.04500000000000004
+  },
+  "boundary_audit": {
+    "boundary_hit_rate": 0.3725,
+    "note": "boundary demoted to audit-only in the v8 predicate"
+  },
+  "written_to": "C:\\Users\\shuaijie\\OneDrive\\\u684c\u9762\\channel_estimation_analysis\\uwa-rg-lg-somp\\configs\\v8_escalation.yaml",
+  "notes": [
+    "probe design mirrors calibrate_stage3_router.py bit-for-bit (same SeedSequence prefixes 0/1)",
+    "at G=816 the anchor is the same-scale full: delta_anchor == delta_same",
+    "mvp.yaml untouched; v6 verdicts unchanged"
+  ]
+}

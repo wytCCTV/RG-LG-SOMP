@@ -1,0 +1,76 @@
+{
+  "schema_version": "stage3_tau_calibration_v1",
+  "run_id": "stage3_tau_calibration_20260726T132323687213Z",
+  "generated_utc": "2026-07-26T13:23:32.028071+00:00",
+  "calibration_seeds": [
+    211,
+    223,
+    227,
+    229,
+    233
+  ],
+  "track_mix_per_seed_rho": [
+    "drift",
+    "drift",
+    "drift",
+    "drift",
+    "jump",
+    "jump",
+    "death",
+    "multi"
+  ],
+  "probe_frames": 1200,
+  "event_frames": 40,
+  "monitor_quantile_grid": [
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975,
+    0.99
+  ],
+  "tau_monitor_candidates": {
+    "q0.8": 1.220113566540258,
+    "q0.85": 1.2429790939293879,
+    "q0.9": 1.2721846106897712,
+    "q0.95": 1.3247164080189995,
+    "q0.975": 1.3717457560972768,
+    "q0.99": 1.4260977203372447
+  },
+  "tau_scout_grid": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5
+  ],
+  "selected": {
+    "tau_monitor": 1.3247164080189995,
+    "tau_monitor_quantile": "q0.95",
+    "tau_scout": 1.5,
+    "false_accept_rate": 0.0,
+    "event_recall": 0.875,
+    "accepted_median_delta_db": 0.0,
+    "expected_candidate_ratio": 0.5066758578431372
+  },
+  "absolute_failure_rates": {
+    "local": 0.004166666666666667,
+    "full": 0.0,
+    "unsafe_abs_or_rel_frames": 33
+  },
+  "scout_audit_calibration_seeds": {
+    "min_distance_median_samples": 0.26618101896703195,
+    "min_distance_p90_samples": 0.7387436979578355,
+    "min_distance_max_samples": 1.5003194969392908,
+    "event_frame_median_samples": 0.290719723725573,
+    "scout_score_max_observed": 0.21859017542483972,
+    "tau_scout_identifiability_note": "if all grid values are feasible and tied, the calibration set never approached the scout channel; tie-break takes the largest (most conservative) value"
+  },
+  "latency_constraint_evidence": "\u00a711.3 item 5 (median CPU latency below full-SOMP) is argued by proxy: expected candidate ratio is monotone in latency and the frozen H2 precheck measured reset latency ratio 0.50771<=0.60 at the same (radius,stride,R_force) candidate; no wall-clock timing is claimed here - E1 \u00a717 will measure it.",
+  "assumptions": [
+    "Escalated frames are costed as a FULL search (candidate ratio 1) - conservative for the H1 objective.",
+    "The probe local chain uses the previous-frame full-SOMP support as support_prev (healthy-tracking approximation).",
+    "Both CFR NMSEs use the all-pilot refit output convention."
+  ],
+  "written_to": "C:\\Users\\shuaijie\\OneDrive\\\u684c\u9762\\channel_estimation_analysis\\uwa-rg-lg-somp\\configs\\mvp.yaml"
+}

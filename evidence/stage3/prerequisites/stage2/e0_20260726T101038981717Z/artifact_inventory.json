@@ -1,0 +1,132 @@
+{
+  "e0_baseline_health.csv": {
+    "exists": true,
+    "sha256": "37b8c366148da19b7d5d4e7cef7890748ca96b3f12ed07c337edda4fd13e7018",
+    "size_bytes": 4075
+  },
+  "e0_baseline_health_by_path_count.csv": {
+    "exists": true,
+    "sha256": "4f051d2a314fe0eb1f491e4dc74e8fcd5df525ef86bd8a6fccd2724094be08c1",
+    "size_bytes": 17399
+  },
+  "e0_condition_aggregate.csv": {
+    "exists": true,
+    "sha256": "7151f791f53de762a37307382b1b39e5eb2fbfbc9e4a28e3c5e38979e112d730",
+    "size_bytes": 8756
+  },
+  "e0_config_resolved.json": {
+    "exists": true,
+    "sha256": "bcb19367c06067f729d45d7cf2bac4418f22125aab49137eb5ed57e835faa8b4",
+    "size_bytes": 2574
+  },
+  "e0_failure.json": {
+    "exists": false,
+    "sha256": null,
+    "size_bytes": null
+  },
+  "e0_frame_results.csv": {
+    "exists": true,
+    "sha256": "dc3617f77bda74dbed103b3f4b427156059fc7bba54596a6b174af55bdbe16a7",
+    "size_bytes": 3440296
+  },
+  "e0_hierarchical_bootstrap_summary.csv": {
+    "exists": true,
+    "sha256": "85dc5d804dae39856aaab5799a7c3f6d192edf553dddf6ce281697ca766d7e90",
+    "size_bytes": 3395
+  },
+  "e0_noiseless_support_sweep.csv": {
+    "exists": true,
+    "sha256": "5ce11362f87ef243f0a2d1d046e41745823b4a42e5dbb767abdaeb2864449178",
+    "size_bytes": 64946
+  },
+  "e0_pairing_audit.csv": {
+    "exists": true,
+    "sha256": "5984a2df18e00211027ea57138822acb93c300b93352bc3ba0b61cb0503795e3",
+    "size_bytes": 99986
+  },
+  "e0_pilot_dictionary_health.csv": {
+    "exists": true,
+    "sha256": "002891f2b923ef609ee024f1377fe63e2c1490c96d233c158598e9c559e8c65f",
+    "size_bytes": 379
+  },
+  "e0_seed_aggregate.csv": {
+    "exists": true,
+    "sha256": "94fffac923bd91c3eb9a5664f6f724a52383c9f275448951906d638f158f2ffa",
+    "size_bytes": 34214
+  },
+  "e0_summary.json": {
+    "exists": true,
+    "sha256": "d57484d18f7fb2ce2a45e32cd5a272ffdf2d05ce88695c8e9e5b6e6702e14cd7",
+    "size_bytes": 22989
+  },
+  "environment_manifest.json": {
+    "exists": true,
+    "sha256": "28d17fce759d2cb8395b5c001fd49122d6189766c4ead157656cc8edd34dd0c4",
+    "size_bytes": 814
+  },
+  "mvp_snapshot.yaml": {
+    "exists": true,
+    "sha256": "f5184ebec623eb93fc4a95b806e4b012a9e0d6a7ff53ae09f75cb7f40847012c",
+    "size_bytes": 1572
+  },
+  "omp_timing_samples.csv": {
+    "exists": true,
+    "sha256": "7affcde0832b20453c86581742b168432fd7dddd22d97231188a4f04f83da7a7",
+    "size_bytes": 131637
+  },
+  "omp_timing_summary.csv": {
+    "exists": true,
+    "sha256": "cff1941e4a18e83d0b46e2012603f871d5be41c5b8975c3e6c3ba278ae0fa636",
+    "size_bytes": 241
+  },
+  "requirements-lock.txt": {
+    "exists": true,
+    "sha256": "a82c34edb32fd91e7641513b28ab3f26a33c8597da60a8368717be75f6cd912e",
+    "size_bytes": 573
+  },
+  "run_e0.log": {
+    "exists": true,
+    "sha256": "8b5ffc88061abcfb8c18a8db59809dada9eb799c7c86d8f395d9e4cb0a891aad",
+    "size_bytes": 3070
+  },
+  "run_e0_source_snapshot.py": {
+    "exists": true,
+    "sha256": "61faa0e5a616af347102939435d99b08bcec6bcc73f986c2b02dfec50ce81f5e",
+    "size_bytes": 134536
+  },
+  "runtime_source_manifest.json": {
+    "exists": true,
+    "sha256": "9012fea5c4326fe4e13dfc8b189a6401c405a32fc1722d1ae96cd20c6fdc3665",
+    "size_bytes": 2866
+  },
+  "runtime_source_snapshot.zip": {
+    "exists": true,
+    "sha256": "a4bf10050763a60ada411498cbb4eb8cfa97f3e1658e791341227a5e066a70dc",
+    "size_bytes": 53209
+  },
+  "stage2_e0_report.md": {
+    "exists": true,
+    "sha256": "cfac29e6c547ea4440fab105d4f43cb9d9cd3846b016c7d2d7a834e30663ecb1",
+    "size_bytes": 11377
+  },
+  "stage2_e0_results.pdf": {
+    "exists": true,
+    "sha256": "48669e7af1dd3dafcea65c349b84c6b4b2f430cf265220126e594f278ecc6bd4",
+    "size_bytes": 57840
+  },
+  "stage2_e0_results.png": {
+    "exists": true,
+    "sha256": "88e4b8afe3513590302755ba685ff43da8653276e782ab8d70d434ee48076f2f",
+    "size_bytes": 589563
+  },
+  "stage2_e0_results.svg": {
+    "exists": true,
+    "sha256": "40ae60529dd4e98b3d1638d327ffdf7c3710657b1ce53e1476eb48d13326fb8e",
+    "size_bytes": 63543
+  },
+  "stage2_figure_source.csv": {
+    "exists": true,
+    "sha256": "14bdf048ffb1a71d33d78cafb432ed3bb634e0a5d269a0a8c0c9f533f71c6fb5",
+    "size_bytes": 4391
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "baseline_health": {
+    "all_pass": true,
+    "checks": {
+      "all_stage3_core_k_strata_meet_health": true,
+      "boundary_strata_are_report_only": true,
+      "stage3_core_evaluation_complete": true
+    },
+    "configured_path_strata": 40,
+    "disaster_threshold_db": -5.0,
+    "evaluated_admissible_path_strata": 2,
+    "evaluated_boundary_path_strata": 38,
+    "evaluated_cells": 8,
+    "evaluated_path_strata": 40,
+    "expected_admissible_path_strata": 2,
+    "expected_boundary_path_strata": 38,
+    "failed_admissible_path_strata": 0,
+    "failed_boundary_path_strata_report_only": 25,
+    "failed_cells": 6,
+    "failed_path_strata": 25,
+    "full_somp_kmax_stop_fraction": 0.005,
+    "full_somp_stop_reason_counts": {
+      "kmax": 5,
+      "noise_floor": 995
+    },
+    "hard_gate_state": "PASS",
+    "interpretation": "Only path-count-resolved strata in the frozen Stage-3 admissibility core enter the hard gate. Every other generated SNR/K/pilot stratum is retained as an explicit applicability boundary and may fail its diagnostic criteria without changing the gate. Active-band CFR is the blocking metric; CIR and median oracle gap remain diagnostics.",
+    "maximum_disaster_rate": 0.05,
+    "maximum_p90_oracle_gap_db": 1.5,
+    "minimum_frames_per_health_stratum": 15,
+    "minimum_mean_support_recall_pm1": 0.9,
+    "minimum_path_power_fraction_quantiles": {
+      "0.0": 0.002750289596358826,
+      "0.1": 0.01394479799876672,
+      "0.5": 0.043594239348591836,
+      "0.9": 0.10162971950873072,
+      "1.0": 0.2036545890551182
+    },
+    "missing_configured_path_strata_report_only": 0,
+    "missing_evaluated_admissible_path_strata": [],
+    "missing_observed_admissible_path_strata": [],
+    "observed_admissible_path_strata": 2,
+    "observed_boundary_path_strata": 38,
+    "observed_configured_path_strata": 40,
+    "primary_metric": "active_band_frequency_nmse",
+    "stage3_admissibility_core": {
+      "maximum_path_count": 4,
+      "minimum_snr_db": 15.0,
+      "pilot_ratio": 0.25,
+      "rho_scope": "all_configured"
+    },
+    "statistical_evaluation_available": true,
+    "unexpected_path_strata": 0
+  },
+  "completed_utc": "2026-07-26T10:12:04.645128+00:00",
+  "config": {
+    "path": "C:\\Users\\shuaijie\\OneDrive\\桌面\\channel_estimation_analysis\\uwa-rg-lg-somp\\configs\\mvp.yaml",
+    "sha256": "f5184ebec623eb93fc4a95b806e4b012a9e0d6a7ff53ae09f75cb7f40847012c"
+  },
+  "data_accounting": {
+    "condition_frames": 1000,
+    "methods": [
+      "Block-OMP",
+      "DFT-LS-minnorm",
+      "Full-SOMP",
+      "Oracle-support-LS",
+      "Pilot-LS-linear"
+    ],
+    "pairing": "Within each base frame, every method shares channel, active-band standard noise, the frozen one-quarter pilot sequence, and target-SNR scale. The scale is computed once from the complete active band before the pilot subset is selected.",
+    "raw_method_rows": 5000
+  },
+  "elapsed_seconds": 85.66340770001989,
+  "environment": {
+    "executable": "D:\\miniconda\\envs\\uwa\\python.exe",
+    "logical_cpu_count": 12,
+    "packages": {
+      "matplotlib": "3.11.1",
+      "numpy": "2.4.6",
+      "pandas": "3.0.3",
+      "psutil": "7.2.2",
+      "yaml": "6.0.3"
+    },
+    "physical_cpu_count": 6,
+    "platform": "Windows-10-10.0.26200-SP0",
+    "plot_backend": {
+      "backend": "Agg",
+      "pdf_fonttype": 42,
+      "svg_fonttype": "none"
+    },
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:12:53) [MSC v.1942 64 bit (AMD64)]",
+    "ram_bytes": 8404717568,
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "figure": {
+    "contract": {
+      "archetype": "four-panel quantitative evidence plate",
+      "backend": "Python/matplotlib only",
+      "core_conclusion": "The Stage-2 baseline chain is numerically consistent, while Full-SOMP improves with SNR at the frozen one-quarter pilot density.",
+      "primary_metric": "active-band frequency-response NMSE",
+      "source_data": "stage2_figure_source.csv",
+      "uncertainty": "95% percentile intervals from an outer-seed/inner-circular-frame-block hierarchical bootstrap"
+    },
+    "exports": {
+      "pdf": {
+        "file": "stage2_e0_results.pdf",
+        "sha256": "48669e7af1dd3dafcea65c349b84c6b4b2f430cf265220126e594f278ecc6bd4",
+        "size_bytes": 57840
+      },
+      "png": {
+        "file": "stage2_e0_results.png",
+        "sha256": "88e4b8afe3513590302755ba685ff43da8653276e782ab8d70d434ee48076f2f",
+        "size_bytes": 589563
+      },
+      "svg": {
+        "file": "stage2_e0_results.svg",
+        "sha256": "40ae60529dd4e98b3d1638d327ffdf7c3710657b1ce53e1476eb48d13326fb8e",
+        "size_bytes": 63543
+      }
+    },
+    "qa": {
+      "all_exports_nonempty": true,
+      "central_estimates_within_bootstrap_ci_tolerance": true,
+      "no_rainbow_colormap": true,
+      "pdf_magic_valid": true,
+      "png_dpi": 600,
+      "svg_contains_editable_text": true,
+      "svg_text_tag_count": 75
+    }
+  },
+  "frozen_parameters": {
+    "active_subcarriers": 512,
+    "base_channel_frames": 250,
+    "birth_probability_configured_but_not_applicable_to_e0": [
+      0.0,
+      0.05
+    ],
+    "effective_cir_length": 204,
+    "effective_cir_length_status": "blue1_single_file_preliminary_pending_blue1_to10",
+    "fractional_oversampling": 4,
+    "frames_per_cell_per_seed": 25,
+    "grid_size": 816,
+    "hierarchical_bootstrap_inner_block_length_frames": 5,
+    "hierarchical_bootstrap_replicates": 5000,
+    "hierarchical_bootstrap_seed": 20260722,
+    "kmax": 8,
+    "max_condition_number": 100000000.0,
+    "min_relative_improvement": 0.0001,
+    "nfft": 1024,
+    "noise_residual_multiplier": 1.1,
+    "path_count": [
+      4,
+      8
+    ],
+    "pilot_pattern": "comb",
+    "pilot_ratios": [
+      0.25
+    ],
+    "protocol_version": "rg_lg_somp_mvp_v6",
+    "residual_stop": null,
+    "rho_gain": [
+      0.8,
+      0.95
+    ],
+    "seed_list": [
+      17,
+      31,
+      53,
+      73,
+      107
+    ],
+    "snr_db": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "temporal_blocks": 4
+  },
+  "gate": {
+    "absolute_baseline_health_pass": true,
+    "absolute_baseline_health_scope": "STAGE3_ADMISSIBILITY_CORE_K_STRATA_ONLY",
+    "absolute_baseline_health_status": "PASS",
+    "blocking_checks": {
+      "absolute_baseline_health_pass": true,
+      "figure_qa_pass": true,
+      "frozen_condition_pairing_pass": true,
+      "hard_noiseless_pass": true,
+      "pilot_dictionary_health_pass": true,
+      "timing_implementation_consistency_pass": true
+    },
+    "boundary_strata_role": "REPORT_ONLY",
+    "figure_qa_pass": true,
+    "frozen_condition_pairing_pass": true,
+    "hard_noiseless_pass": true,
+    "name": "Gate E0 - Stage-2 baseline correctness",
+    "paired_trend_expectations_pass": true,
+    "paired_trend_expectations_role": "FULL_GRID_REPORT_ONLY",
+    "pilot_dictionary_health_pass": true,
+    "report_only_checks": {
+      "paired_trend_expectations_pass": true
+    },
+    "status": "PASS_WITH_BOUNDARY",
+    "timing_implementation_consistency_pass": true
+  },
+  "git": {
+    "branch": "main",
+    "commit": "c620b6a6aad3dc945c55ac3b82835bc88c2c462a",
+    "dirty": true,
+    "status_short": [
+      "M configs/mvp.yaml",
+      " M scripts/verify_step1.py",
+      " D src/rglg/__pycache__/__init__.cpython-311.pyc",
+      " D src/rglg/__pycache__/__init__.cpython-313.pyc",
+      " M src/rglg/estimators/__init__.py",
+      " D src/rglg/estimators/__pycache__/__init__.cpython-311.pyc",
+      " D src/rglg/estimators/__pycache__/ls.cpython-311.pyc",
+      " M src/rglg/estimators/ls.py",
+      " D src/rglg/signal/__pycache__/__init__.cpython-311.pyc",
+      " D src/rglg/signal/__pycache__/__init__.cpython-313.pyc",
+      " D src/rglg/signal/__pycache__/dictionary.cpython-311.pyc",
+      " D src/rglg/signal/__pycache__/dictionary.cpython-313.pyc",
+      " D src/rglg/signal/__pycache__/monitor.cpython-311.pyc",
+      " D src/rglg/signal/__pycache__/operators.cpython-311.pyc",
+      " D src/rglg/signal/__pycache__/operators.cpython-313.pyc",
+      " D src/rglg/signal/__pycache__/pilots.cpython-311.pyc",
+      " D src/rglg/signal/__pycache__/pilots.cpython-313.pyc",
+      " M src/rglg/signal/pilots.py",
+      " D src/rglg/utils/__pycache__/__init__.cpython-311.pyc",
+      " D src/rglg/utils/__pycache__/__init__.cpython-313.pyc",
+      " D src/rglg/utils/__pycache__/fft.cpython-311.pyc",
+      " D src/rglg/utils/__pycache__/fft.cpython-313.pyc",
+      " D tests/__pycache__/__init__.cpython-311.pyc",
+      " D tests/__pycache__/__init__.cpython-313.pyc",
+      " D tests/__pycache__/conftest.cpython-311-pytest-9.1.1.pyc",
+      " D tests/__pycache__/conftest.cpython-311.pyc",
+      " D tests/__pycache__/conftest.cpython-313.pyc",
+      " D tests/__pycache__/test_dictionary.cpython-311-pytest-9.1.1.pyc",
+      " D tests/__pycache__/test_dictionary.cpython-311.pyc",
+      " D tests/__pycache__/test_dictionary.cpython-313.pyc",
+      " D tests/__pycache__/test_fft.cpython-311-pytest-9.1.1.pyc",
+      " D tests/__pycache__/test_fft.cpython-311.pyc",
+      " D tests/__pycache__/test_fft.cpython-313.pyc",
+      " D tests/__pycache__/test_imports.cpython-311-pytest-9.1.1.pyc",
+      " D tests/__pycache__/test_imports.cpython-311.pyc",
+      " D tests/__pycache__/test_monitor.cpython-311-pytest-9.1.1.pyc",
+      " D tests/__pycache__/test_monitor.cpython-311.pyc",
+      " D tests/__pycache__/test_operators.cpython-311-pytest-9.1.1.pyc",
+      " D tests/__pycache__/test_operators.cpython-311.pyc",
+      " D tests/__pycache__/test_operators.cpython-313.pyc",
+      " D tests/__pycache__/test_pilots.cpython-311-pytest-9.1.1.pyc",
+      " D tests/__pycache__/test_pilots.cpython-311.pyc",
+      " D tests/__pycache__/test_pilots.cpython-313.pyc",
+      " M tests/test_dictionary.py",
+      " M tests/test_imports.py",
+      " M tests/test_pilots.py",
+      "?? scripts/calibrate_blue_cir_window.py",
+      "?? scripts/precheck_stage3_feasibility.py",
+      "?? scripts/run_e0.py",
+      "?? scripts/verify_data.py",
+      "?? src/rglg/estimators/greedy.py",
+      "?? src/rglg/metrics.py",
+      "?? src/rglg/signal/synthetic.py",
+      "?? tests/test_calibrate_blue_cir_window.py",
+      "?? tests/test_e0_v6_health.py",
+      "?? tests/test_greedy.py",
+      "?? tests/test_ls.py",
+      "?? tests/test_metrics.py",
+      "?? tests/test_synthetic.py",
+      "?? tests/test_verify_data.py"
+    ]
+  },
+  "hierarchical_bootstrap": {
+    "condition_summary_rows": 20,
+    "inner_block_length_frames": 5,
+    "method": "outer seed + inner circular moving-frame-block percentile",
+    "replicates": 5000,
+    "seed": 20260722
+  },
+  "mode": "full",
+  "noiseless_gate": {
+    "checks": {
+      "crossfield_fixed_k_fixture_coefficients_match": true,
+      "crossfield_fixed_k_fixture_support_matches": true,
+      "four_block_somp_exact_support": true,
+      "full_pilot_short_cir_ls_recovery": true,
+      "full_somp_equals_explicit_all_candidates": true,
+      "identity_channel_demodulation_numerical": true,
+      "incremental_qr_omp_equals_reference": true,
+      "incremental_qr_somp_equals_reference": true,
+      "precomputed_omp_equals_reference": true,
+      "precomputed_somp_equals_reference": true,
+      "sparse_pilot_omp_exact_support": true,
+      "sparse_pilot_omp_physical_coefficient_recovery": true
+    },
+    "fixture": {
+      "note": "A deterministic, separated, on-grid fixture makes exact support recovery a hard numerical assertion; it is not a theorem for all coherent overcomplete dictionaries.",
+      "path_amplitudes": [
+        1.0,
+        0.4,
+        0.16,
+        0.064
+      ],
+      "pilot_ratio": 0.25,
+      "support": [
+        32,
+        200,
+        480,
+        760
+      ],
+      "temporal_blocks": 4
+    },
+    "measurements": {
+      "identity_max_abs_error": 6.753223014464258e-16,
+      "omp_physical_relative_error": 6.055309493188853e-16,
+      "reference_crossfield_somp_max_abs_difference": 3.552713678800501e-15,
+      "reference_incremental_qr_omp_max_abs_difference": 0.0,
+      "reference_precomputed_omp_max_abs_difference": 0.0,
+      "short_cir_ls_relative_error": 2.5046594037827184e-11
+    }
+  },
+  "noiseless_support_sweep": {
+    "all_pass": true,
+    "block_omp_cases": 400,
+    "boundary": "This controlled simple-sparse family implements E0's numerical hard gate; it is not a universal guarantee for arbitrary coherent supports, random relative phases, K=5..8, or vanishing paths.",
+    "checks": {
+      "100_controlled_on_grid_frames_present": true,
+      "all_noiseless_coefficients_accurate": true,
+      "all_noiseless_residuals_accurate": true,
+      "block_omp_exact_support_all_blocks_at_pilot_quarter": true,
+      "full_somp_exact_support_all_100_frames_at_pilot_quarter": true
+    },
+    "controlled_base_frames": 100,
+    "design": "One explicitly recoverable four-path integer-grid fixture translated through 100 distinct delay positions, with a seeded global phase, four temporal blocks, and the frozen one-quarter comb pilots.",
+    "full_somp_cases": 100,
+    "maximum_coefficient_relative_error": 1.4084563597970942e-15,
+    "maximum_relative_residual": 1.431803639895678e-15,
+    "recovery_cases": 500
+  },
+  "pairing_audit": {
+    "all_pass": true,
+    "audit_rows": 1000,
+    "checks": {
+      "active_band_scale_matches_snr_formula": true,
+      "all_methods_per_base_frame_snr": true,
+      "one_frozen_pilot_ratio_per_base_frame_snr": true,
+      "single_active_band_reference_per_base_frame_snr": true,
+      "single_noise_scale_per_base_frame_snr": true
+    },
+    "maximum_noise_scale_spread": 0.0,
+    "maximum_scale_formula_abs_error": 1.1102230246251565e-16,
+    "realized_pilot_snr_range_db": [
+      -0.4065146939209532,
+      15.505148243563688
+    ]
+  },
+  "pilot_dictionary_health": {
+    "all_pass": true,
+    "checks": {
+      "pilot_0.25_all_far_coherence": true,
+      "pilot_0.25_fit_far_coherence": true
+    },
+    "far_exclusion_samples": 4.0,
+    "interpretation": "Global mutual coherence is dominated by deliberately adjacent fractional-delay atoms. The blocking metric excludes the local neighbourhood and detects distant near-alias sidelobes.",
+    "maximum_allowed_far_coherence": 0.4,
+    "worst_far_coherence": 0.2431178142242182
+  },
+  "run_id": "e0_20260726T101038981717Z",
+  "runtime_source_snapshot": {
+    "archive": {
+      "file": "runtime_source_snapshot.zip",
+      "sha256": "a4bf10050763a60ada411498cbb4eb8cfa97f3e1658e791341227a5e066a70dc",
+      "size_bytes": 53209
+    },
+    "created_utc": "2026-07-26T10:10:39.299327+00:00",
+    "file_count": 16,
+    "files": {
+      "configs/mvp.yaml": {
+        "sha256": "f5184ebec623eb93fc4a95b806e4b012a9e0d6a7ff53ae09f75cb7f40847012c",
+        "size_bytes": 1572
+      },
+      "scripts/run_e0.py": {
+        "sha256": "61faa0e5a616af347102939435d99b08bcec6bcc73f986c2b02dfec50ce81f5e",
+        "size_bytes": 134536
+      },
+      "src/rglg/__init__.py": {
+        "sha256": "86456c004912dc234de2d7a863e2ebea0323295db55e1e703e07c0074a3ecd09",
+        "size_bytes": 91
+      },
+      "src/rglg/estimators/__init__.py": {
+        "sha256": "cb4de195583848624cc884fb46a4a046fa12e4e56c0c33ccba4c57d679e1b995",
+        "size_bytes": 769
+      },
+      "src/rglg/estimators/greedy.py": {
+        "sha256": "3b4b80da7a3de3680099e8d560755f597da9232ee312334f3953a3cac551c114",
+        "size_bytes": 26336
+      },
+      "src/rglg/estimators/ls.py": {
+        "sha256": "0f1fea55f2f2321a6d5fd1b690a43b51e32c63acca7dc8e4f162dbe772e00a86",
+        "size_bytes": 9541
+      },
+      "src/rglg/metrics.py": {
+        "sha256": "ea7a3f74f908aff8b84ca136f010478fee1d8c1944095c7bd103fecfd128f24b",
+        "size_bytes": 2682
+      },
+      "src/rglg/signal/__init__.py": {
+        "sha256": "4413dc0b3424319fc903c5ab95a70590679ab4c02d9680c7885c8b7ae37ec18b",
+        "size_bytes": 155
+      },
+      "src/rglg/signal/dictionary.py": {
+        "sha256": "1ef7ec092623366eaf7bf8a82479690e8f8b9e4c4710e740063e652c887766ec",
+        "size_bytes": 7363
+      },
+      "src/rglg/signal/monitor.py": {
+        "sha256": "ea72a735f79a63cbca60ef95c08d7d7bddcbfce41adadd6da98d048978eadf37",
+        "size_bytes": 1770
+      },
+      "src/rglg/signal/operators.py": {
+        "sha256": "33135f75306997f867203d3978c4c4140532127b1c8082f4f45c90b3351b9c8e",
+        "size_bytes": 2769
+      },
+      "src/rglg/signal/pilots.py": {
+        "sha256": "f0442f166cf2c14d16b5a0cd5d1652b9fad3ff9839dd664f52438bb97b2f052b",
+        "size_bytes": 8123
+      },
+      "src/rglg/signal/synthetic.py": {
+        "sha256": "f26bee049a1b6016823d74ac274bca017d958782ebf13c77432aeba9b1fcad43",
+        "size_bytes": 4485
+      },
+      "src/rglg/utils/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "src/rglg/utils/fft.py": {
+        "sha256": "41fa8fd348b91796674b410095b3cfb3abedd0fc22334c61e250a0d62c1c72c8",
+        "size_bytes": 1008
+      },
+      "workspace/requirements-lock.txt": {
+        "sha256": "a82c34edb32fd91e7641513b28ab3f26a33c8597da60a8368717be75f6cd912e",
+        "size_bytes": 573
+      }
+    },
+    "schema_version": "stage2_e0_v6",
+    "scope": "all local Python sources imported from rglg plus runner/config/lock"
+  },
+  "schema_version": "stage2_e0_v6",
+  "started_utc": "2026-07-26T10:10:38.981717+00:00",
+  "statistical_expectations": {
+    "checks": {
+      "all_method_outputs_finite": true,
+      "block_omp_better_than_dft_ls_minnorm_paired_mean": true,
+      "block_omp_better_than_linear_pilot_ls_paired_mean": true,
+      "full_somp_15db_better_than_0db_paired_mean": true,
+      "full_somp_not_worse_than_block_omp_paired_mean": true
+    },
+    "diagnostics": {
+      "strictly_monotonic_cell_fraction": 1.0
+    },
+    "full_somp_snr_cells": [
+      {
+        "endpoint_improvement_db": -19.094810676843135,
+        "global_nmse_db": [
+          -8.61686886760457,
+          -15.479253793352118,
+          -22.500499989137253,
+          -27.711679544447705
+        ],
+        "pilot_ratio": 0.25,
+        "rho_gain": 0.8,
+        "snr_db": [
+          0.0,
+          5.0,
+          10.0,
+          15.0
+        ],
+        "strictly_decreasing": true
+      },
+      {
+        "endpoint_improvement_db": -17.982579209990366,
+        "global_nmse_db": [
+          -9.027179708503983,
+          -14.818642663337332,
+          -21.624177765737876,
+          -27.00975891849435
+        ],
+        "pilot_ratio": 0.25,
+        "rho_gain": 0.95,
+        "snr_db": [
+          0.0,
+          5.0,
+          10.0,
+          15.0
+        ],
+        "strictly_decreasing": true
+      }
+    ],
+    "interpretation": "Noisy finite-sample trends are paired statistical expectations, not mathematical identities. Hard E0 assertions remain the noiseless and implementation-consistency checks. Confidence intervals use the frozen outer-seed/inner-circular-frame-block hierarchical bootstrap.",
+    "paired_effects": {
+      "block_omp_minus_dft_ls_minnorm": {
+        "bootstrap": {
+          "inner_block_length_frames": 5,
+          "method": "outer seed + inner circular moving-frame-block percentile",
+          "replicates": 5000,
+          "seed": 20260722
+        },
+        "hierarchical_bootstrap_95_ci_lower_db": -11.754372254597635,
+        "hierarchical_bootstrap_95_ci_upper_db": -11.046615712343085,
+        "left_minus_right_mean_db": -11.38090810378204,
+        "paired_condition_frames": 1000,
+        "random_effect_unit": "seed",
+        "random_effect_units": 5
+      },
+      "block_omp_minus_pilot_ls_linear": {
+        "bootstrap": {
+          "inner_block_length_frames": 5,
+          "method": "outer seed + inner circular moving-frame-block percentile",
+          "replicates": 5000,
+          "seed": 20260722
+        },
+        "hierarchical_bootstrap_95_ci_lower_db": -15.443940430806293,
+        "hierarchical_bootstrap_95_ci_upper_db": -14.977449404929791,
+        "left_minus_right_mean_db": -15.21054631105402,
+        "paired_condition_frames": 1000,
+        "random_effect_unit": "seed",
+        "random_effect_units": 5
+      },
+      "full_somp_15db_minus_0db": {
+        "bootstrap": {
+          "inner_block_length_frames": 5,
+          "method": "outer seed + inner circular moving-frame-block percentile",
+          "replicates": 5000,
+          "seed": 20260722
+        },
+        "hierarchical_bootstrap_95_ci_lower_db": -19.321955690878394,
+        "hierarchical_bootstrap_95_ci_upper_db": -18.53459260002287,
+        "left_minus_right_mean_db": -18.949695185304833,
+        "paired_condition_frames": 250,
+        "random_effect_unit": "seed",
+        "random_effect_units": 5
+      },
+      "full_somp_minus_block_omp": {
+        "bootstrap": {
+          "inner_block_length_frames": 5,
+          "method": "outer seed + inner circular moving-frame-block percentile",
+          "replicates": 5000,
+          "seed": 20260722
+        },
+        "hierarchical_bootstrap_95_ci_lower_db": -2.0835647252918985,
+        "hierarchical_bootstrap_95_ci_upper_db": -1.8193387560540266,
+        "left_minus_right_mean_db": -1.952035921651469,
+        "paired_condition_frames": 1000,
+        "random_effect_unit": "seed",
+        "random_effect_units": 5
+      }
+    }
+  },
+  "timing": {
+    "consistency": {
+      "Incremental QR OMP": {
+        "coefficient_allclose_1e_11": true,
+        "coefficient_max_abs_difference": 0.0,
+        "support_equal": true
+      },
+      "Precomputed Gram OMP": {
+        "coefficient_allclose_1e_11": true,
+        "coefficient_max_abs_difference": 0.0,
+        "support_equal": true
+      }
+    },
+    "cpu_threads": 1,
+    "measured_runs": 1000,
+    "noise_residual_multiplier": 1.1,
+    "noise_variance": 0.10416639999999996,
+    "online_measurement_includes": "correlation search, stopping checks, coefficient construction, and GreedyResult allocation",
+    "precomputed_gram_bytes": 10653696,
+    "precomputed_gram_mib": 10.16015625,
+    "precomputed_setup_ms_single_measurement": 27.8653,
+    "qiao_boundary": "The exact Gram and incremental-QR variants are engineering analogues. They are not a reproduction of Qiao's approximate per-path gain update.",
+    "warmup_runs": 100
+  }
+}

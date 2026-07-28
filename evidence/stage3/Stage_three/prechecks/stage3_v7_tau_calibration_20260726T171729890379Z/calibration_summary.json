@@ -1,0 +1,74 @@
+{
+  "schema_version": "stage3_v7_tau_calibration_v1",
+  "run_id": "stage3_v7_tau_calibration_20260726T171729890379Z",
+  "smoke": false,
+  "generated_utc": "2026-07-26T17:17:58.456850+00:00",
+  "protocol": "rg_lg_somp_mvp_v7_aperture",
+  "preregistration": "docs/protocol_v7_aperture.md",
+  "calibration_seeds": [
+    211,
+    223,
+    227,
+    229,
+    233
+  ],
+  "track_mix_per_seed_rho": [
+    "drift",
+    "drift",
+    "drift",
+    "drift",
+    "jump",
+    "jump",
+    "death",
+    "multi"
+  ],
+  "probe_frames": 1200,
+  "event_frames": 40,
+  "rescue_event_frames": 30,
+  "death_event_frames": 10,
+  "scale": {
+    "q": 8,
+    "G": 1632,
+    "radius_cells": 8,
+    "scout_stride": 31,
+    "scout_offset": 1
+  },
+  "anchor": {
+    "q": 4,
+    "G": 816,
+    "recipe": "full_somp_precomputed + all-pilot refit"
+  },
+  "tau_monitor_candidates": {
+    "q0.8": 1.18156683541888,
+    "q0.85": 1.2035693983183666,
+    "q0.9": 1.2360115785247925,
+    "q0.95": 1.2769077533378268,
+    "q0.975": 1.3130677569166502,
+    "q0.99": 1.3650402150719
+  },
+  "selected": {
+    "tau_monitor": 1.36504,
+    "tau_monitor_quantile": "q0.99",
+    "tau_scout": 1.5,
+    "false_accept_rate_absolute_label": 0.0,
+    "conjunction_far_report_only": 0.030303030303030304,
+    "rescue_event_recall": 0.9333333333333333,
+    "death_escalation_rate_report_only": 0.0,
+    "accepted_median_delta_anchor_db": -2.0847964751729933,
+    "expected_candidate_ratio": 0.1830330882352941
+  },
+  "label_report": {
+    "absolute_failure_local_rate": 0.004166666666666667,
+    "absolute_failure_full_rate": 0.0,
+    "same_scale_gt3_rate": 0.08416666666666667,
+    "anchored_gt3_rate": 0.0275,
+    "conjunction_rate": 0.0275,
+    "median_delta_anchor_db": -1.852583745464699
+  },
+  "written_to": "C:\\Users\\shuaijie\\OneDrive\\\u684c\u9762\\channel_estimation_analysis\\uwa-rg-lg-somp\\configs\\v7_aperture.yaml",
+  "notes": [
+    "probe design mirrors precheck_stage3_g1632_tau_precision.py Part A bit-for-bit (same SeedSequence prefixes 0/1)",
+    "anchor timing is NOT measured anywhere - it is an instrument",
+    "mvp.yaml untouched; v6 verdicts unchanged"
+  ]
+}

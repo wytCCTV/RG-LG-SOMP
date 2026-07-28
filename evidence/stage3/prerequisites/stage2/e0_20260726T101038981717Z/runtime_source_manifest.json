@@ -1,0 +1,77 @@
+{
+  "archive": {
+    "file": "runtime_source_snapshot.zip",
+    "sha256": "a4bf10050763a60ada411498cbb4eb8cfa97f3e1658e791341227a5e066a70dc",
+    "size_bytes": 53209
+  },
+  "created_utc": "2026-07-26T10:10:39.299327+00:00",
+  "file_count": 16,
+  "files": {
+    "configs/mvp.yaml": {
+      "sha256": "f5184ebec623eb93fc4a95b806e4b012a9e0d6a7ff53ae09f75cb7f40847012c",
+      "size_bytes": 1572
+    },
+    "scripts/run_e0.py": {
+      "sha256": "61faa0e5a616af347102939435d99b08bcec6bcc73f986c2b02dfec50ce81f5e",
+      "size_bytes": 134536
+    },
+    "src/rglg/__init__.py": {
+      "sha256": "86456c004912dc234de2d7a863e2ebea0323295db55e1e703e07c0074a3ecd09",
+      "size_bytes": 91
+    },
+    "src/rglg/estimators/__init__.py": {
+      "sha256": "cb4de195583848624cc884fb46a4a046fa12e4e56c0c33ccba4c57d679e1b995",
+      "size_bytes": 769
+    },
+    "src/rglg/estimators/greedy.py": {
+      "sha256": "3b4b80da7a3de3680099e8d560755f597da9232ee312334f3953a3cac551c114",
+      "size_bytes": 26336
+    },
+    "src/rglg/estimators/ls.py": {
+      "sha256": "0f1fea55f2f2321a6d5fd1b690a43b51e32c63acca7dc8e4f162dbe772e00a86",
+      "size_bytes": 9541
+    },
+    "src/rglg/metrics.py": {
+      "sha256": "ea7a3f74f908aff8b84ca136f010478fee1d8c1944095c7bd103fecfd128f24b",
+      "size_bytes": 2682
+    },
+    "src/rglg/signal/__init__.py": {
+      "sha256": "4413dc0b3424319fc903c5ab95a70590679ab4c02d9680c7885c8b7ae37ec18b",
+      "size_bytes": 155
+    },
+    "src/rglg/signal/dictionary.py": {
+      "sha256": "1ef7ec092623366eaf7bf8a82479690e8f8b9e4c4710e740063e652c887766ec",
+      "size_bytes": 7363
+    },
+    "src/rglg/signal/monitor.py": {
+      "sha256": "ea72a735f79a63cbca60ef95c08d7d7bddcbfce41adadd6da98d048978eadf37",
+      "size_bytes": 1770
+    },
+    "src/rglg/signal/operators.py": {
+      "sha256": "33135f75306997f867203d3978c4c4140532127b1c8082f4f45c90b3351b9c8e",
+      "size_bytes": 2769
+    },
+    "src/rglg/signal/pilots.py": {
+      "sha256": "f0442f166cf2c14d16b5a0cd5d1652b9fad3ff9839dd664f52438bb97b2f052b",
+      "size_bytes": 8123
+    },
+    "src/rglg/signal/synthetic.py": {
+      "sha256": "f26bee049a1b6016823d74ac274bca017d958782ebf13c77432aeba9b1fcad43",
+      "size_bytes": 4485
+    },
+    "src/rglg/utils/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    "src/rglg/utils/fft.py": {
+      "sha256": "41fa8fd348b91796674b410095b3cfb3abedd0fc22334c61e250a0d62c1c72c8",
+      "size_bytes": 1008
+    },
+    "workspace/requirements-lock.txt": {
+      "sha256": "a82c34edb32fd91e7641513b28ab3f26a33c8597da60a8368717be75f6cd912e",
+      "size_bytes": 573
+    }
+  },
+  "schema_version": "stage2_e0_v6",
+  "scope": "all local Python sources imported from rglg plus runner/config/lock"
+}

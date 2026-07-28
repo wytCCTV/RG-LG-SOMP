@@ -1,0 +1,98 @@
+{
+  "config_sha256": "f5184ebec623eb93fc4a95b806e4b012a9e0d6a7ff53ae09f75cb7f40847012c",
+  "mvp": {
+    "baseline_health": {
+      "disaster_threshold_db": -5.0,
+      "far_coherence_exclusion_samples": 4,
+      "max_disaster_rate": 0.05,
+      "max_far_coherence": 0.4,
+      "max_p90_oracle_gap_db": 1.5,
+      "min_mean_support_recall_pm1": 0.9,
+      "minimum_frames_per_health_stratum": 15,
+      "primary_metric": "active_band_frequency_nmse",
+      "stage3_admissibility_core": {
+        "maximum_path_count": 4,
+        "minimum_snr_db": 15,
+        "pilot_ratio": 0.25,
+        "rho_scope": "all_configured"
+      }
+    },
+    "dictionary": {
+      "effective_cir_length": 204,
+      "effective_cir_length_status": "blue1_single_file_preliminary_pending_blue1_to10",
+      "fractional_oversampling": 4,
+      "normalize_columns": true
+    },
+    "ofdm": {
+      "active_subcarriers": 512,
+      "fs_baseband_hz": 8000,
+      "modulation": "qpsk",
+      "monitor_fraction_of_pilots": 0.2,
+      "nfft": 1024,
+      "pilot_indexing": "numpy_raw_bins_in_signed_frequency_order",
+      "pilot_pattern": "comb",
+      "pilot_ratios": [
+        0.25
+      ],
+      "temporal_blocks": 4
+    },
+    "proposed": {
+      "expanded_radius": 12,
+      "force_full_period": 16,
+      "local_radius": 4,
+      "max_expansions": 1,
+      "scout_offset": 1,
+      "scout_stride": 15,
+      "tau_monitor": null,
+      "tau_scout": null
+    },
+    "protocol_version": "rg_lg_somp_mvp_v6",
+    "seed_list": [
+      17,
+      31,
+      53,
+      73,
+      107
+    ],
+    "somp": {
+      "kmax": 8,
+      "max_condition_number": "1.0e8",
+      "min_relative_improvement": 0.0001,
+      "noise_residual_multiplier": 1.1,
+      "residual_stop": null
+    },
+    "synthetic": {
+      "birth_probability": [
+        0.0,
+        0.05
+      ],
+      "frames_per_cell_per_seed": 25,
+      "path_count_max": 8,
+      "path_count_min": 4,
+      "rho_gain": [
+        0.8,
+        0.95
+      ],
+      "snr_db": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "stage3_requires_off_grid_truth": true
+    },
+    "timing": {
+      "cpu_threads": 1,
+      "measured_runs": 1000,
+      "warmup_runs": 100
+    }
+  },
+  "schema_version": "stage2_e0_v6",
+  "stage2_analysis": {
+    "bootstrap_inner_block_length_frames": 5,
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260722,
+    "run_isolation": "output_root/runs/run_id",
+    "snr_reference": "measured_full_active_band"
+  }
+}

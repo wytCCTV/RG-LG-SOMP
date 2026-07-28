@@ -1,0 +1,63 @@
+{
+  "schema_version": "stage3_e5_scale_sweep_v1",
+  "run_id": "stage3_e5_scale_sweep_20260726T140952730737Z",
+  "generated_utc": "2026-07-26T14:10:13.473453+00:00",
+  "condition": {
+    "rho": 0.95,
+    "snr_db": 15.0,
+    "k": 4,
+    "frames_per_G": 200
+  },
+  "physical_scaling": {
+    "radius_samples": 1,
+    "expanded_samples": 3,
+    "scout_spacing_samples": [
+      3.75,
+      3.875,
+      3.8125,
+      3.85
+    ]
+  },
+  "aggregates": [
+    {
+      "q": 4,
+      "G": 816,
+      "median_latency_ratio": 1.0544580192357682,
+      "mean_candidate_ratio": 0.38060661764705883,
+      "median_delta_db": 0.0,
+      "relative_disaster_rate": 0.005,
+      "full_median_latency_ms": 2.3082,
+      "router_median_latency_ms": 2.4339
+    },
+    {
+      "q": 8,
+      "G": 1632,
+      "median_latency_ratio": 0.8623009212397658,
+      "mean_candidate_ratio": 0.2135355392156863,
+      "median_delta_db": 0.0,
+      "relative_disaster_rate": 0.12,
+      "full_median_latency_ms": 3.90235,
+      "router_median_latency_ms": 3.365
+    },
+    {
+      "q": 16,
+      "G": 3264,
+      "median_latency_ratio": 0.7906132078982427,
+      "mean_candidate_ratio": 0.18931985294117645,
+      "median_delta_db": 1.5434125230358937,
+      "relative_disaster_rate": 0.31,
+      "full_median_latency_ms": 6.71795,
+      "router_median_latency_ms": 5.3113
+    },
+    {
+      "q": 20,
+      "G": 4080,
+      "median_latency_ratio": 0.7404961014826485,
+      "mean_candidate_ratio": 0.16513725490196077,
+      "median_delta_db": 0.4984359848452016,
+      "relative_disaster_rate": 0.13,
+      "full_median_latency_ms": 7.4259,
+      "router_median_latency_ms": 5.49885
+    }
+  ]
+}

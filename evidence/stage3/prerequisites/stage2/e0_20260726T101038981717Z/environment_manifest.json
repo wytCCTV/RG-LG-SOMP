@@ -1,0 +1,28 @@
+{
+  "executable": "D:\\miniconda\\envs\\uwa\\python.exe",
+  "logical_cpu_count": 12,
+  "packages": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "psutil": "7.2.2",
+    "yaml": "6.0.3"
+  },
+  "physical_cpu_count": 6,
+  "platform": "Windows-10-10.0.26200-SP0",
+  "plot_backend": {
+    "backend": "Agg",
+    "pdf_fonttype": 42,
+    "svg_fonttype": "none"
+  },
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:12:53) [MSC v.1942 64 bit (AMD64)]",
+  "ram_bytes": 8404717568,
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  }
+}

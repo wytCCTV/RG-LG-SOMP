@@ -1,0 +1,43 @@
+== A. q8 conjunction 口径统计(v7 gate4b 预估用) ==
+conjunction unsafe 总数 35(非事件 6,占全部帧 0.0292)
+  q0.8(1.178): conjunction-FAR=0.086, 升级率=0.313, boundary_hit 率=0.087
+  q0.85(1.200): conjunction-FAR=0.086, 升级率=0.263, boundary_hit 率=0.087
+  q0.9(1.228): conjunction-FAR=0.086, 升级率=0.219, boundary_hit 率=0.087
+  q0.95(1.275): conjunction-FAR=0.114, 升级率=0.166, boundary_hit 率=0.087
+  q0.975(1.315): conjunction-FAR=0.114, 升级率=0.137, boundary_hit 率=0.087
+  q0.99(1.365): conjunction-FAR=0.143, 升级率=0.119, boundary_hit 率=0.087
+
+== B. q8 绝对失败帧明细(FAR 标签核) ==
+ kind  frame  is_event  monitor_residual  boundary_hit  nmse_local_db  delta_cfr_db
+ jump      8      True         29.175081         False      -4.641288     19.182907
+multi      8      True         34.228295         False      -2.845755     21.825417
+multi      8      True         28.070491         False      -4.716941     22.303365
+ jump      8      True         33.957503         False      -4.646502     22.345251
+multi      8      True         25.311157         False      -4.810717     18.500030
+
+== C. q4 绝对口径 + v8 谓词(无 boundary)可行性 ==
+q4 绝对失败帧 5:
+ kind  frame  is_event  monitor_residual  boundary_hit  nmse_local_db  delta_cfr_db
+multi      8      True         28.096139         False      -3.930493     19.031303
+multi      8      True         46.268731         False      -1.816651     21.869270
+multi      8      True         14.577867         False      -4.273456     21.791145
+ jump      8      True         34.405607         False      -3.998616     20.252794
+multi      8      True         26.143535         False      -2.907859     22.359397
+  q0.8(1.220): FAR(abs)=0.000 recall(剔death)=0.967 medΔ=0.000 E[cand]=0.373 升级率=0.294
+  q0.85(1.243): FAR(abs)=0.000 recall(剔death)=0.933 medΔ=0.000 E[cand]=0.324 升级率=0.238
+  q0.9(1.272): FAR(abs)=0.000 recall(剔death)=0.933 medΔ=0.000 E[cand]=0.270 升级率=0.177
+  q0.95(1.325): FAR(abs)=0.000 recall(剔death)=0.933 medΔ=0.000 E[cand]=0.210 升级率=0.110
+  q0.975(1.372): FAR(abs)=0.000 recall(剔death)=0.933 medΔ=0.000 E[cand]=0.177 升级率=0.072
+  q0.99(1.426): FAR(abs)=0.000 recall(剔death)=0.933 medΔ=0.000 E[cand]=0.152 升级率=0.045
+
+== D. death 事件帧全明细(两个尺度,召回语义证据) ==
+[q8] death 事件帧 10:Δ_same 分布 p50=0.000 max=2.902; 绝对失败 0; monitor p50=1.115 max=1.263
+[q4] death 事件帧 10:Δ_same 分布 p50=0.042 max=1.164; 绝对失败 0; monitor p50=1.229 max=1.323
+
+== E. q8 死亡轨道事件后帧(stale 支持是否有害) ==
+death 轨道 f>8 帧 70:Δ_same p50=0.000 p90=3.484 max=6.032; 绝对失败 0
+
+== F. e1@816 v8 预估:monitor-only 升级率与候选比 ==
+local 帧候选比 p50=0.1140
+monitor>tau(1.3247) 帧数(全部 mode,含扩后复测):108
+事件帧 monitor 分布:p50=1.20 min=0.963

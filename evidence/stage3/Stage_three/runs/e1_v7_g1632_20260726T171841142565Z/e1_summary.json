@@ -1,0 +1,111 @@
+{
+  "schema_version": "stage3_e1_v7_g1632_v1",
+  "run_id": "e1_v7_g1632_20260726T171841142565Z",
+  "smoke": false,
+  "generated_utc": "2026-07-26T17:19:21.973778+00:00",
+  "protocol": "rg_lg_somp_mvp_v7_aperture",
+  "preregistration": "docs/protocol_v7_aperture.md",
+  "frames_main_track": 1000,
+  "scale": {
+    "q": 8,
+    "G": 1632,
+    "radius_cells": 8,
+    "scout_stride": 31
+  },
+  "tau": {
+    "tau_monitor": 1.36504,
+    "tau_scout": 1.5,
+    "calibration_run_id": "stage3_v7_tau_calibration_20260726T171729890379Z"
+  },
+  "gates": {
+    "1_mean_candidate_ratio": 0.18933394607843138,
+    "2_median_latency_ratio": 0.4404214593656643,
+    "3a_median_delta_same_db": 0.0,
+    "3b_median_delta_anchor_db": -1.5985333713660719,
+    "4a_absolute_failure_rate": 0.0,
+    "4b_anchored_disaster_rate": 0.01,
+    "5_rescue_event_recall": 1.0,
+    "6_fixed_rd_anchored_disaster_rate": 0.158
+  },
+  "verdict": {
+    "gate1_atom_ratio<=0.35": true,
+    "gate2_latency<=0.60xfull": true,
+    "gate3a_median_delta_same<=0.5dB": true,
+    "gate3b_median_delta_anchor<=0.5dB": true,
+    "gate4a_absolute_failure<=2%": true,
+    "gate4b_anchored_disaster<=2%": true,
+    "gate5_rescue_recall>=80%": true,
+    "gate6_rglg_disaster<fixed_rd": true
+  },
+  "status": "PASS",
+  "dual_aperture_report": {
+    "Full-SOMP": {
+      "absolute_failure_rate": 0.0,
+      "same_scale_gt3_rate": 0.0,
+      "anchored_gt3_rate": 0.004,
+      "anchored_disaster_rate": 0.0,
+      "median_delta_anchor_db": -2.4533589611352724,
+      "p90_delta_anchor_db": 0.04292507890960701,
+      "median_nmse_db": -26.430510866461965,
+      "median_latency_ms": 5.5901
+    },
+    "Fixed-RD-SOMP": {
+      "absolute_failure_rate": 0.051,
+      "same_scale_gt3_rate": 0.16,
+      "anchored_gt3_rate": 0.161,
+      "anchored_disaster_rate": 0.158,
+      "median_delta_anchor_db": -1.8788724296369779,
+      "p90_delta_anchor_db": 15.489718751296133,
+      "median_nmse_db": -26.118967434532447,
+      "median_latency_ms": 2.33055
+    },
+    "Periodic-RD-SOMP": {
+      "absolute_failure_rate": 0.018,
+      "same_scale_gt3_rate": 0.066,
+      "anchored_gt3_rate": 0.068,
+      "anchored_disaster_rate": 0.065,
+      "median_delta_anchor_db": -2.22780211016722,
+      "p90_delta_anchor_db": 0.9890409449829607,
+      "median_nmse_db": -26.31914315450593,
+      "median_latency_ms": 2.1757
+    },
+    "RG-LG-SOMP": {
+      "absolute_failure_rate": 0.0,
+      "same_scale_gt3_rate": 0.093,
+      "anchored_gt3_rate": 0.019,
+      "anchored_disaster_rate": 0.01,
+      "median_delta_anchor_db": -1.5985333713660719,
+      "p90_delta_anchor_db": 0.8234861869151916,
+      "median_nmse_db": -25.701934394186594,
+      "median_latency_ms": 2.462
+    },
+    "Oracle-RD-SOMP": {
+      "absolute_failure_rate": 0.0,
+      "same_scale_gt3_rate": 0.0,
+      "anchored_gt3_rate": 0.004,
+      "anchored_disaster_rate": 0.0,
+      "median_delta_anchor_db": -2.4977917315804437,
+      "p90_delta_anchor_db": 0.0,
+      "median_nmse_db": -26.502646353589093,
+      "median_latency_ms": 1.97895
+    }
+  },
+  "death_escalation_rate_report_only": 0.0,
+  "router_mode_counts": {
+    "local": 802,
+    "full": 118,
+    "expanded": 80
+  },
+  "escalation_trigger_breakdown": {
+    "boundary_hit": 87,
+    "monitor_gt_tau": 19,
+    "scout_hit": 0
+  },
+  "state_inherit_false_frames": 40,
+  "hard_fallback_frames": 0,
+  "notes": [
+    "anchor computed outside all timers; anchor latency untracked",
+    "recall_diag tolerance is 1/q=0.125 samples - stricter than G=816 runs, not cross-scale comparable",
+    "v6 verdicts unchanged; mvp.yaml untouched"
+  ]
+}

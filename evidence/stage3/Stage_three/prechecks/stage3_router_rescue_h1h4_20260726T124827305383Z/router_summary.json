@@ -1,0 +1,60 @@
+{
+  "schema_version": "stage3_router_rescue_h1h4_v1",
+  "run_id": "stage3_router_rescue_h1h4_20260726T124827305383Z",
+  "generated_utc": "2026-07-26T12:48:47.612107+00:00",
+  "tau": {
+    "tau_monitor": 1.426098,
+    "tau_scout": 1.5
+  },
+  "rescue": {
+    "tracks": 5,
+    "escalated_at_jump_frame": 4,
+    "router_recall_diag_after_jump": 0.99375,
+    "median_nmse_after_jump_db": {
+      "Full-SOMP": -24.038765548644925,
+      "Fixed-RD-SOMP": -10.815577299569599,
+      "RG-LG-SOMP": -23.637228445296316
+    }
+  },
+  "h1h4": {
+    "seeds": [
+      307,
+      311,
+      313,
+      317,
+      331
+    ],
+    "track_mix": [
+      "drift",
+      "drift",
+      "drift",
+      "drift",
+      "jump",
+      "jump",
+      "death",
+      "multi"
+    ],
+    "frames": 1280,
+    "event_frames": 40,
+    "H1_mean_candidate_ratio": 0.341717409620098,
+    "H1_target": 0.35,
+    "H1_pass_precheck": true,
+    "H4_relative_disaster_rate": 0.009375,
+    "H4_disaster_target": 0.02,
+    "H4_pass_precheck": true,
+    "H4_event_escalation_recall": 0.875,
+    "H4_recall_target": 0.8,
+    "H4_recall_pass_precheck": true,
+    "fixed_rd_relative_disaster_rate": 0.17890625,
+    "router_disaster_below_fixed_rd": true,
+    "router_mode_counts": {
+      "local": 615,
+      "expanded": 365,
+      "full": 300
+    }
+  },
+  "notes": [
+    "Precheck volumes, not the formal 1000-frame E1 statistics.",
+    "Rescue tracks regenerate the Fixed-RD counterexample streams bit-identically (same SeedSequence layout)."
+  ]
+}

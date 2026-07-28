@@ -1,0 +1,128 @@
+{
+  "schema_version": "stage3_offgrid_precheck_v1",
+  "run_id": "stage3_offgrid_track_20260726T121220010624Z",
+  "generated_utc": "2026-07-26T12:12:21.575501+00:00",
+  "protocol_version": "rg_lg_somp_mvp_v6",
+  "core_condition": {
+    "pilot_ratio": 0.25,
+    "snr_db": 15.0,
+    "path_count": 4,
+    "rho_gain": [
+      0.8,
+      0.95
+    ],
+    "seeds": [
+      17,
+      31,
+      53,
+      73,
+      107
+    ],
+    "frames_per_seed_rho": 25,
+    "temporal_blocks": 4,
+    "minimum_separation_samples": 4.0
+  },
+  "random_streams": {
+    "channel": "SeedSequence([seed, rho_index, frame_index, 0])",
+    "noise": "SeedSequence([seed, rho_index, frame_index, 1])",
+    "delays": "SeedSequence([seed, rho_index, frame_index, 2])",
+    "ongrid_sanity_delays": "SeedSequence([seed, rho_index, frame_index, 3])"
+  },
+  "somp_controls": {
+    "kmax": 8,
+    "residual_stop": null,
+    "noise_residual_multiplier": 1.1,
+    "min_relative_improvement": 0.0001,
+    "max_condition_number": 100000000.0
+  },
+  "support_tolerances_samples": {
+    "hard": 0.125,
+    "diagnostic": 0.25
+  },
+  "aggregates": [
+    {
+      "rho_gain": 0.8,
+      "frames": 125,
+      "nmse_full_db_median": -23.768549223219345,
+      "nmse_full_db_p90": -22.302533529168066,
+      "nmse_continuous_oracle_db_median": -30.01311886965983,
+      "nmse_continuous_oracle_db_p90": -28.739651147875566,
+      "nmse_grid_oracle_db_median": -23.05467393032947,
+      "nmse_grid_oracle_db_p90": -20.85645901478835,
+      "basis_mismatch_gap_db_median": 6.753848967869349,
+      "basis_mismatch_gap_db_p90": 9.382075858568042,
+      "search_gap_db_median": -1.0658141036401503e-14,
+      "search_gap_db_p90": 0.22548620135720568,
+      "support_recall_hard_mean": 0.922,
+      "support_recall_diag_mean": 1.0,
+      "support_precision_diag_mean": 0.8909714285714286,
+      "kmax_stop_fraction": 0.0
+    },
+    {
+      "rho_gain": 0.95,
+      "frames": 125,
+      "nmse_full_db_median": -23.707049854768265,
+      "nmse_full_db_p90": -22.007864218699368,
+      "nmse_continuous_oracle_db_median": -29.96976279615454,
+      "nmse_continuous_oracle_db_p90": -28.69470519932199,
+      "nmse_grid_oracle_db_median": -23.22077895705756,
+      "nmse_grid_oracle_db_p90": -20.810639342932564,
+      "basis_mismatch_gap_db_median": 6.6878164064302545,
+      "basis_mismatch_gap_db_p90": 9.8333513161276,
+      "search_gap_db_median": -1.0658141036401503e-14,
+      "search_gap_db_p90": 7.958078640513149e-14,
+      "support_recall_hard_mean": 0.94,
+      "support_recall_diag_mean": 1.0,
+      "support_precision_diag_mean": 0.9054095238095239,
+      "kmax_stop_fraction": 0.0
+    }
+  ],
+  "ongrid_sanity": {
+    "frames": 20,
+    "oracle_coincidence_failures": 0,
+    "max_abs_basis_mismatch_gap_db": 6.394884621840902e-14
+  },
+  "audits": {
+    "pooled_true_delay_count": 1000,
+    "mod_q_counts": [
+      234,
+      262,
+      266,
+      238
+    ],
+    "mod_q_chisquare_pvalue": 0.36180502749753174,
+    "fractional_residual_histogram_8bin": [
+      115,
+      111,
+      132,
+      139,
+      124,
+      127,
+      125,
+      127
+    ],
+    "fractional_residual_chisquare_pvalue": 0.7327230835638652,
+    "scout": {
+      "stride": 15,
+      "offset": 1,
+      "gcd_stride_q": 1,
+      "offset_mod_q": 1,
+      "atom_count": 55,
+      "truth_distance_median_samples": 0.868992514571147,
+      "truth_distance_p90_samples": 1.6754151651075142,
+      "truth_distance_max_samples": 1.870225523476698,
+      "worst_case_half_cell_samples": 1.875,
+      "mean_distance_by_mod_q_class": {
+        "0": 0.9053326920454395,
+        "1": 0.9139823178901437,
+        "2": 0.9203032149788754,
+        "3": 0.8250301755079219
+      }
+    }
+  },
+  "notes": [
+    "No off-grid gate threshold is frozen here; calibration must do that separately (03 \u00a720.1).",
+    "CIR-domain NMSE is undefined against continuous-delay truth and is intentionally absent; active-band CFR is the primary metric.",
+    "All-pilot estimation as in E0; the fit/monitor split enters only with the Stage-3 router."
+  ]
+}
